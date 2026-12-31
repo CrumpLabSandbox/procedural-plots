@@ -1,0 +1,4 @@
+{"id":"siege-survival-05","codes":["disaster","contact+death","undertake","plan","obstacle","undertake","mistake","fight","attempt.win","protect","settle"],"ending":"win.cost","twist":"none"}
+{"id":"siege-survival-10","codes":["uprising","threaten","deceive","everyday","illness","give","interrupt+punish","disaster","find.thing+destroy","tell.explain","leave"],"ending":"lose","twist":"none"}
+{"id":"siege-survival-15","codes":["uprising","everyday","find.thing","bargain","plan","deceive","mistake","plan","escape","sacrifice+death","settle"],"ending":"win.cost","twist":"none"}
+{"id":"siege-survival-20","codes":["disaster+protect","deceive","give","capture","illness+teach","undertake","give","give","protect","protect+kill","tell.explain"],"ending":"win.cost","twist":"enemy"}

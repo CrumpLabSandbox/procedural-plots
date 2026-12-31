@@ -1,0 +1,4 @@
+{"id":"mountain-guide-05","codes":["loss","bargain","travel","find.thing","kill","persuade","bargain+tell.explain","attempt.fail","death","hide+tell.explain"],"ending":"mixed","twist":"none"}
+{"id":"mountain-guide-10","codes":["undertake","obstacle","fight","travel","disaster+find.person","protect","find.truth","destroy","deceive+escape","arrive"],"ending":"win","twist":"none"}
+{"id":"mountain-guide-15","codes":["tell.warn","undertake","omen","tell.explain","find.evidence","find.truth","deceive","tell.confess","ritual","loss"],"ending":"mixed","twist":"self"}
+{"id":"mountain-guide-20","codes":["deceive","bargain","deceive","tell.warn","disaster+capture","find.thing","protect","persuade","institution","deceive"],"ending":"win","twist":"none"}

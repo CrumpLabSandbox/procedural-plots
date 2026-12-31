@@ -1,0 +1,4 @@
+{"id":"famine-05","codes":["disaster+undertake","accuse","sacrifice","illness","bargain","expose","give+destroy","undertake","find.thing","death"],"ending":"win.cost","twist":"none"}
+{"id":"famine-10","codes":["disaster","find.truth","tell.explain","find.truth","bargain","expose","uprising+death","confront","find.thing","leave","death"],"ending":"win.cost","twist":"rule"}
+{"id":"famine-15","codes":["find.evidence","find.evidence","find.evidence+hide","search","hide","arrive","tell.explain","expose","tell.confess+persuade","punish+death","settle"],"ending":"win.cost","twist":"none"}
+{"id":"famine-20","codes":["disaster+give","find.evidence","undertake","find.truth","vanish","find.thing","find.person+find.thing","persuade","refuse","give","settle"],"ending":"win","twist":"nothing"}

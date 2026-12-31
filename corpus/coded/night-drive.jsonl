@@ -1,0 +1,4 @@
+{"id":"night-drive-05","codes":["omen","omen","omen","tell.explain","attempt.fail","attempt.fail","persuade","tell.confess","reconcile","omen","settle"],"ending":"better","twist":"self"}
+{"id":"night-drive-10","codes":["fight","attempt.fail","tell.warn","tell.warn","fight","leave","find.evidence","find.person+escape","find.truth","death.found","grieve+tell.confess"],"ending":"lose","twist":"enemy"}
+{"id":"night-drive-15","codes":["find.person","tell.explain","search","deceive","persuade","obstacle","give","interrupt","give","escape+loss","settle"],"ending":"win.cost","twist":"enemy"}
+{"id":"night-drive-20","codes":["give","tell.explain","disbelieve","omen","escape","find.evidence","find.evidence","find.evidence","threaten+capture","accident","protect"],"ending":"lose","twist":"identity"}
