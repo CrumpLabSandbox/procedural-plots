@@ -1,0 +1,4 @@
+{"id":"art-theft-05","codes":["bargain","refuse+steal","accuse","find.evidence","find.truth","tell.confess","resolve","deceive+sacrifice","punish","settle"],"ending":"win.cost","twist":"culprit"}
+{"id":"art-theft-10","codes":["institution","persuade","recruit+deceive","make","interrupt+protect","attempt.win","search","find.truth+threaten","refuse","settle"],"ending":"win","twist":"none"}
+{"id":"art-theft-15","codes":["everyday","threaten","make","steal","omen","omen","accuse+fight","tell.explain","tell.explain","teach+death"],"ending":"mixed","twist":"known"}
+{"id":"art-theft-20","codes":["everyday","undertake","find.thing","find.person","tell.explain","deceive","accuse+undertake","obstacle+protect","sacrifice","death","settle"],"ending":"win.cost","twist":"none"}

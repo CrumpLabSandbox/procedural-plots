@@ -1,0 +1,4 @@
+{"id":"doll-horror-05","codes":["bargain","omen","bargain","find.truth","tell.explain","refuse+omen","find.truth","give","destroy+leave","settle"],"ending":"win","twist":"enemy"}
+{"id":"doll-horror-10","codes":["gain","omen","make","omen","omen","attempt.fail","find.truth","sacrifice","attempt.win","settle","settle"],"ending":"mixed","twist":"rule"}
+{"id":"doll-horror-15","codes":["bargain","make","ritual+omen","omen","bargain","find.truth","contact+tell.explain","tell.explain","make+ritual","recover+death"],"ending":"win","twist":"none"}
+{"id":"doll-horror-20","codes":["bargain","illness","find.evidence","illness","refuse","steal","destroy+recover","obstacle","destroy+leave","settle"],"ending":"win.cost","twist":"none"}

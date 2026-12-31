@@ -1,0 +1,4 @@
+{"id":"overland-caravan-05","codes":["undertake","bargain","find.person","accident","grieve+bargain","find.truth","disaster+destroy","sacrifice","arrive","refuse+bargain","settle+teach"],"ending":"better","twist":"none"}
+{"id":"overland-caravan-10","codes":["travel","disguise","find.evidence","deceive+tell.explain","hide","refuse","plan","attempt.fail","protect+deceive","deceive","settle"],"ending":"win","twist":"other: the wedding is really a funeral pyre"}
+{"id":"overland-caravan-15","codes":["undertake","find.truth","uprising","refuse","bargain","institution","steal","obstacle","arrive","loss","sacrifice+bond"],"ending":"better","twist":"none"}
+{"id":"overland-caravan-20","codes":["undertake","find.thing","refuse","disaster","bargain+tell.warn","travel","tell.confess","tell.explain","death+quarrel","tell.confess+quarrel","arrive+give"],"ending":"win.cost","twist":"known"}
