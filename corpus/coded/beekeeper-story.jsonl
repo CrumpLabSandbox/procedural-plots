@@ -1,0 +1,4 @@
+{"id":"beekeeper-story-05","codes":["illness","bargain","teach","attempt.fail","refuse","undertake","protect","attempt.win+illness","ritual+reconcile","gain"],"ending":"win","twist":"none"}
+{"id":"beekeeper-story-10","codes":["hide","arrive","bond+tell.explain","tell.explain","deceive","illness","overhear","protect","bargain","deceive","find.truth+protect"],"ending":"mixed","twist":"enemy"}
+{"id":"beekeeper-story-15","codes":["everyday","institution","arrive","obstacle","find.truth","institution","obstacle","refuse","persuade","sacrifice+death","gain"],"ending":"win.cost","twist":"none"}
+{"id":"beekeeper-story-20","codes":["everyday","find.truth","persuade","bond","find.evidence","find.truth","loss","deceive","refuse+loss","give+settle","gain+love.declare"],"ending":"win.cost","twist":"other: a friend's kindness was spoiling the results"}

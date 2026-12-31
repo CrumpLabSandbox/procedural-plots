@@ -1,0 +1,4 @@
+{"id":"train-journey-05","codes":["undertake","protect+teach","threaten+sacrifice","tell.explain","fight+illness","leave","obstacle","find.person","escape","settle+give"],"ending":"win","twist":"none"}
+{"id":"train-journey-10","codes":["undertake","loss","travel+refuse","tell.explain","find.person","attempt.win","refuse","sacrifice","escape","loss"],"ending":"win.cost","twist":"none"}
+{"id":"train-journey-15","codes":["travel","disguise","bond","deceive","tell.warn+resolve","interrupt+tell.confess","capture","give+attempt.win","escape","love.declare+find.truth","settle"],"ending":"win","twist":"fake"}
+{"id":"train-journey-20","codes":["find.evidence","undertake","disguise","tell.confess","persuade","expose+recruit","arrive+bond","find.truth","punish","settle"],"ending":"win","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"trapped-underground-05","codes":["refuse+disaster","capture","obstacle","bond","bargain","contact","find.evidence+protect","protect","give","leave+give"],"ending":"win","twist":"none"}
+{"id":"trapped-underground-10","codes":["undertake","illness","tell.explain","obstacle","give+travel","find.truth","death.found","attempt.win","protect","gain"],"ending":"win.cost","twist":"rule"}
+{"id":"trapped-underground-15","codes":["capture","protect","tell.explain","attempt.win","find.truth","sacrifice","sacrifice","sacrifice+death","escape+make","make"],"ending":"win.cost","twist":"none"}
+{"id":"trapped-underground-20","codes":["disaster+capture","contact+protect","tell.confess","persuade","find.person","persuade","death.found","tell.explain","protect+reconcile","contact","tell.explain"],"ending":"win","twist":"other: the voice belonged to a man already dead"}

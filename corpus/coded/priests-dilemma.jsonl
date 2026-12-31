@@ -1,0 +1,4 @@
+{"id":"priests-dilemma-05","codes":["find.truth","hide","deceive+tell.warn","refuse","protect","institution","tell.explain+deceive","tell.confess","bargain","bond","punish+tell.confess"],"ending":"lose","twist":"none"}
+{"id":"priests-dilemma-10","codes":["find.thing","obstacle","hide","deceive","search","find.truth","refuse","resolve","steal","settle"],"ending":"mixed","twist":"none"}
+{"id":"priests-dilemma-15","codes":["threaten","undertake","betray+loss","deceive","mistake","recover+find.truth","tell.confess","recruit+deceive","find.truth","institution","tell.confess"],"ending":"win.cost","twist":"ally"}
+{"id":"priests-dilemma-20","codes":["accident","plan","arrive","steal","obstacle","tell.confess+tell.explain","obstacle","deceive","ritual","hide+settle"],"ending":"win","twist":"fake"}
