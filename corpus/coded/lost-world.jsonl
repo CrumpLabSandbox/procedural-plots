@@ -1,0 +1,4 @@
+{"id":"lost-world-05","codes":["find.evidence","bargain","tell.warn","plan","attempt.fail","capture","attempt.win","protect","attempt.fail+death","hide+leave"],"ending":"win","twist":"none"}
+{"id":"lost-world-10","codes":["accident","arrive","find.thing","teach+plan","find.thing","steal+destroy","disaster+protect","attempt.win","loss","refuse"],"ending":"better","twist":"none"}
+{"id":"lost-world-15","codes":["arrive+find.evidence","steal+hide","death","leave","birth","fight","institution","uprising","reconcile","disaster"],"ending":"win.cost","twist":"none"}
+{"id":"lost-world-20","codes":["threaten","deceive","death+arrive","arrive+bond","tell.warn","persuade","deceive+death","fight+death","sacrifice","refuse"],"ending":"win.cost","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"range-war-05","codes":["undertake","kill+find.evidence","disguise","teach+find.truth","find.truth","refuse","kill","find.evidence","confront+tell.confess","punish+expose","punish+gain"],"ending":"lose","twist":"motive"}
+{"id":"range-war-10","codes":["undertake","obstacle","tell.confess","institution","threaten","bargain","refuse+protect","institution+travel","travel","institution","loss"],"ending":"win.cost","twist":"none"}
+{"id":"range-war-15","codes":["arrive","obstacle","destroy+bargain","persuade","attempt.fail","plan","attempt.win","threaten","bond","bargain","leave+make"],"ending":"win.cost","twist":"none"}
+{"id":"range-war-20","codes":["institution","everyday","everyday","threaten","threaten","refuse","loss","obstacle","arrive","reconcile","bargain"],"ending":"win","twist":"none"}

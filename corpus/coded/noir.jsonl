@@ -1,0 +1,4 @@
+{"id":"noir-05","codes":["death.found","mistake","mistake+tell.confess","disguise","tell.explain","find.evidence","bargain+expose","kill","death","expose+kill","leave+disguise"],"ending":"win.cost","twist":"none"}
+{"id":"noir-10","codes":["undertake","bargain","bargain","find.person+tell.explain","persuade","death.found+find.evidence","find.truth","attempt.win","destroy+kill","gain"],"ending":"win.cost","twist":"ally"}
+{"id":"noir-15","codes":["betray","arrive","bargain","bargain","betray","overhear","deceive+sacrifice","protect","find.truth","deceive","kill"],"ending":"better","twist":"none"}
+{"id":"noir-20","codes":["steal","find.truth","threaten","tell.explain","obstacle","betray+kill","kill+deceive","death","loss","settle"],"ending":"reversal","twist":"fake"}

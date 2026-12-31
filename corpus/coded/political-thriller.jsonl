@@ -1,0 +1,4 @@
+{"id":"political-thriller-05","codes":["tell.explain","tell.explain","threaten","find.truth","find.truth","tell.confess","punish","expose","attempt.win","loss"],"ending":"win.cost","twist":"none"}
+{"id":"political-thriller-10","codes":["everyday","undertake","threaten+death","tell.explain","find.evidence","find.truth","threaten","tell.confess","persuade","tell.confess","punish"],"ending":"better","twist":"fake"}
+{"id":"political-thriller-15","codes":["find.evidence","find.evidence","find.truth","illness+arrive","disbelieve","find.truth","obstacle","deceive","kill","death+find.truth","bargain+punish"],"ending":"win.cost","twist":"ally"}
+{"id":"political-thriller-20","codes":["undertake","tell.explain","deceive","kill","protect","tell.explain","tell.explain","obstacle","attempt.win","expose","refuse"],"ending":"win","twist":"none"}

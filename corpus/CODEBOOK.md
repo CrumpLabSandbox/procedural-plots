@@ -13,7 +13,7 @@ Give every point one main code: **what changes, or what the sentence exists to t
 | `find.person` | Someone sought, lost or hidden is found. | Honora finds Declan at the Gagnon farm. | Finding a body: death.found. |
 | `find.thing` | Something valuable, sought or strange is found or reached. | They find the skiff empty with his money bag floating beside it. | If it matters only as a clue: find.evidence. |
 | `overhear` | Someone learns something by overhearing, spying, watching or recording. | Bridie overhears a man say the woman will be dead by Friday. |  |
-| `tell.explain` | Someone gives another person information, history or rules they didn't have. | Dawn tells him that every ninth man leaves town after Whitsun. | About the speaker's own wrongdoing or hidden feeling: tell.confess. |
+| `tell.explain` | Someone gives another person information, history or rules they didn't have. | Dawn tells him that every ninth man leaves town after Whitsun. | About the speaker's own wrongdoing or hidden feeling: tell.confess. Forced to say something: `threaten`, or `deceive` if the point is that it is false. |
 | `tell.confess` | Someone admits their own secret, guilt or hidden feeling. | Rewi admits that he had seen the baby and said nothing. | Declaring love openly for the first time: love.declare. |
 | `tell.warn` | Someone warns or forbids, or states a taboo. | Emrys begs her not to walk its street until the rain comes. | A warning meant to coerce: threaten. |
 | `expose` | Someone makes another person's secret or wrongdoing public, or proves it to those with power. | Suzanne shows the guild her pattern book. | Private discovery: find.truth. |
@@ -112,6 +112,8 @@ In an ensemble, judge by the group. Use `culprit` only if someone else was suspe
 - `open`: the outcome is left unsettled
 - `reversal`: a final irony turns the result round
 
+A lead who dies is `win.cost` if the death achieves what they wanted, `better` if they made peace or put something right, and `lose` otherwise. In a story of several generations, judge the last one, against what the family wanted.
+
 **twist**, the most important reveal that changes the meaning of earlier points. Judge by what the reader knows: a reveal that only surprises a character is `none`. If a thing, not a person, proves to be something else, use `fake` if it is false or worthless, and otherwise `other`. A loss, death or danger that was falsely reported is also `fake`, unless a person thought dead proves alive (`alive`).
 
 - `none`
@@ -132,4 +134,4 @@ In an ensemble, judge by the group. Use `culprit` only if someone else was suspe
 
 ## Coded file format
 
-One JSON object per outline, in order: `{"id": "...", "codes": ["...", ...], "ending": "...", "twist": "...", "rare": "..."}`. `rare` is the least expected event in the plot, in 4 to 12 words with no names, put generally enough to happen in another story: "a town votes to forget one of its dead". Leave it empty if nothing stands out. (The pilot was coded before this field was added.) `codes` has exactly one string per point. For `other`, write `other: a few words`.
+One JSON object per outline, in order: `{"id": "...", "codes": ["...", ...], "ending": "...", "twist": "...", "rare": "..."}`. `rare` is the least expected event in the plot, in 4 to 12 words with no names, put generally enough to happen in another story: "a town votes to forget one of its dead". Leave it empty if nothing stands out. An event that is odd in life but usual in its genre, such as an absurd rule in a satire or a ghost in a haunted house, doesn't count. (The pilot was coded before this field was added.) `codes` has exactly one string per point. For `other`, write `other: a few words`.

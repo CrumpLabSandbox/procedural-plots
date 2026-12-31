@@ -1,0 +1,4 @@
+{"id":"court-intrigue-05","codes":["omen","undertake","bargain","overhear","hide","persuade","tell.confess","gain","expose","expose"],"ending":"win.cost","twist":"culprit"}
+{"id":"court-intrigue-10","codes":["find.evidence","tell.warn","tell.explain","bargain","accuse","tell.warn","expose","tell.confess","punish","leave+transform"],"ending":"better","twist":"known"}
+{"id":"court-intrigue-15","codes":["everyday","tell.explain","threaten+give","persuade","make","find.truth","threaten+refuse","refuse","institution","institution","make"],"ending":"mixed","twist":"motive"}
+{"id":"court-intrigue-20","codes":["institution","everyday","undertake","attempt.win","bargain","tell.explain","attempt.win","institution","loss","gain+leave"],"ending":"win.cost","twist":"none"}
