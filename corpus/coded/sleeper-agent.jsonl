@@ -1,0 +1,4 @@
+{"id":"sleeper-agent-05","codes":["find.evidence","accuse","find.evidence","overhear","tell.explain","apologise+give","destroy","find.truth","escape","find.thing"],"ending":"lose","twist":"culprit"}
+{"id":"sleeper-agent-10","codes":["everyday","plan+hide","refuse","mistake+overhear","deceive","find.truth+death","loss","loss","find.truth","tell.confess"],"ending":"better","twist":"known"}
+{"id":"sleeper-agent-15","codes":["contact","institution","find.evidence+tell.explain","deceive+capture","arrive+tell.warn","tell.explain","protect","kill+mistake","tell.confess+punish","leave"],"ending":"mixed","twist":"ally"}
+{"id":"sleeper-agent-20","codes":["unrestrained","find.thing","find.truth","tell.explain","capture+unrestrained","obstacle","find.truth","persuade","attempt.win+teach","settle"],"ending":"win","twist":"self"}

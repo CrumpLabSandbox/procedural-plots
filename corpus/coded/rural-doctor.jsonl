@@ -1,0 +1,4 @@
+{"id":"rural-doctor-05","codes":["refuse","obstacle","attempt.win","gain","search","find.evidence","threaten","recover","gain"],"ending":"win","twist":"none"}
+{"id":"rural-doctor-10","codes":["disaster+persuade","recruit","protect","arrive+refuse","protect","sacrifice","protect","death+recover","settle","ritual+grieve"],"ending":"win.cost","twist":"none"}
+{"id":"rural-doctor-15","codes":["arrive+persuade","everyday","find.evidence","protect+hide","tell.confess","hide","tell.explain","bond","resolve","settle"],"ending":"better","twist":"known"}
+{"id":"rural-doctor-20","codes":["institution","everyday","attempt.fail","loss","birth+disaster","travel","death+birth","confront","institution","undertake+leave"],"ending":"mixed","twist":"none"}

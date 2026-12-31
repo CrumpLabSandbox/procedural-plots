@@ -1,0 +1,4 @@
+{"id":"wonder-tale-05","codes":["bargain","attempt.fail","bargain","sacrifice+make","arrive+quarrel","omen","persuade","attempt.win","accident+loss","settle+recover"],"ending":"mixed","twist":"none"}
+{"id":"wonder-tale-10","codes":["birth+omen","hide+search","love.declare+omen","tell.explain","refuse+persuade","threaten","deceive","kill","transform","settle"],"ending":"win","twist":"none"}
+{"id":"wonder-tale-15","codes":["find.thing+omen","protect","tell.warn","gain+quarrel","betray+steal","mistake+institution","disguise","find.truth","give+escape","refuse+settle"],"ending":"better","twist":"none"}
+{"id":"wonder-tale-20","codes":["quarrel","bond+quarrel","bond","bargain","attempt.fail+fight","find.truth","attempt.win","refuse","threaten+gain","settle"],"ending":"win","twist":"other: the mountain is a sleeping dragon"}

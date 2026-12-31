@@ -1,0 +1,4 @@
+{"id":"jury-story-05","codes":["everyday","accuse","make","institution","find.evidence","find.truth","illness+recruit","expose","institution","punish"],"ending":"win","twist":"culprit"}
+{"id":"jury-story-10","codes":["accuse","institution","persuade","refuse+capture","recruit","threaten","illness+persuade","resolve+betray","punish+death","illness"],"ending":"lose","twist":"none"}
+{"id":"jury-story-15","codes":["deceive","overhear","tell.explain","find.evidence","tell.confess","threaten","bargain+punish","refuse+expose","punish+gain","make"],"ending":"reversal","twist":"identity"}
+{"id":"jury-story-20","codes":["accuse","undertake","quarrel","tell.confess","bargain","expose","institution","loss","find.person+loss","protect"],"ending":"better","twist":"self"}

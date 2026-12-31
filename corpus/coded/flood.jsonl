@@ -1,0 +1,4 @@
+{"id":"flood-05","codes":["find.evidence","mistake","tell.warn","punish+recruit","find.evidence+hide","undertake","attempt.fail+disaster","protect","disaster+death","deceive+expose"],"ending":"lose","twist":"none"}
+{"id":"flood-10","codes":["recruit+disaster","disaster","escape+protect","steal","illness","obstacle","sacrifice","find.truth+punish","death","give+settle"],"ending":"mixed","twist":"none"}
+{"id":"flood-15","codes":["omen","search","institution","omen+protect","accuse+capture","disaster","escape","steal","arrive+persuade","settle+gain"],"ending":"win.cost","twist":"none"}
+{"id":"flood-20","codes":["deceive","disaster","escape","loss","search","bargain+refuse","arrive+find.truth","expose","tell.confess+accuse","death.found+institution"],"ending":"mixed","twist":"none"}

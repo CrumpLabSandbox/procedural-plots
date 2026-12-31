@@ -1,0 +1,4 @@
+{"id":"war-of-the-gods-05","codes":["institution","uprising+capture","uprising","destroy","death","escape+hide","deceive","death","other: a council talks until it forgets its purpose","settle"],"ending":"win.cost","twist":"none"}
+{"id":"war-of-the-gods-10","codes":["fight","protect","tell.explain","accuse+loss","institution","punish+transform","bargain","destroy+fight","loss+escape","sacrifice+leave"],"ending":"win.cost","twist":"ally"}
+{"id":"war-of-the-gods-15","codes":["capture","disaster","illness","fight+death","resolve","bond","tell.explain","protect+fight","transform","settle"],"ending":"win","twist":"enemy"}
+{"id":"war-of-the-gods-20","codes":["gain","loss+fight","everyday","steal+death","attempt.fail","confront","tell.confess","attempt.win","protect","gain+settle"],"ending":"win.cost","twist":"none"}
