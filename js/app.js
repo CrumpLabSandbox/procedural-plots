@@ -123,7 +123,7 @@ function render() {
   const parts = [
     el('h2', {}, plot.title),
     el('p', { class: 'logline' }, plot.logline),
-    el('p', { class: 'meta' }, `${plot.genre.subgenre} (${plot.genre.label}). World: ${plot.world.label}. ${plot.structure.label} structure. Theme: ${plot.theme}. Tone: ${plot.tone}.`),
+    el('p', { class: 'meta' }, `${plot.genre.subgenre} (${plot.genre.label}). World: ${plot.world.label}. ${plot.structure.label} structure. Theme: ${plot.theme}. Tone: ${plot.tone}. Told by ${plot.narrator}.`),
     el('div', { class: 'actions' },
       el('button', { type: 'button', onclick: copyLink }, 'Copy link'),
       el('button', { type: 'button', onclick: () => download('json', JSON.stringify(plot, null, 2)) }, 'Download JSON'),
@@ -151,7 +151,10 @@ function castCard(c) {
     el('h4', {}, `${c.first} ${c.last}`),
     el('p', { class: 'role' }, `${c.role}, ${c.pronouns.subject}/${c.pronouns.object}`),
     el('p', {}, `${c.age}, ${article(c.job)}. ${c.traits.join(', ').replace(/^./, x => x.toUpperCase())}.`),
-    el('dl', {}, row('Wants', c.want), row('Fears', c.fear), row('Looks', c.look), row('Skill', c.skill), row('Habit', c.habit), row('Voice', c.speech)),
+    el('dl', {}, row('Wants', c.want), row('Fears', c.fear), row('Looks', c.look), row('Carries', c.possession), row('Known for', c.reputation)),
+    el('details', {},
+      el('summary', {}, 'More'),
+      el('dl', {}, row('Years ago', c.wound), row('Believes', `that ${c.belief}`), row('Will never', c.line), row('Skill', c.skill), row('Habit', c.habit), row('Under stress', c.tell), row('Voice', c.speech))),
     el('button', { type: 'button', class: 'small', 'aria-label': `Reroll ${c.first}`, onclick: () => reroll(c.id) }, 'Reroll character'));
 }
 
@@ -161,6 +164,7 @@ function sceneCard(s, name) {
     el('header', {},
       el('h4', {}, `${n}. ${s.place[0].toUpperCase()}${s.place.slice(1)}`),
       el('span', { class: 'role' }, s.present.map(id => name[id]).join(', '))),
+    (s.weather || s.sound) && el('p', { class: 'air' }, s.weather ? `${s.weather}.` : `Somewhere, ${s.sound}.`),
     s.events.map(e => (e.family === 'twist'
       ? el('p', { class: 'events twist' }, el('strong', {}, 'Twist: '), e.text)
       : el('p', { class: 'events' }, e.text))),

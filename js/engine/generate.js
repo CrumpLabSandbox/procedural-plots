@@ -4,16 +4,17 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 4;
+export const VERSION = 5;
 
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = ['events', 'grammar', 'worlds', 'characters', 'names', 'jobs', 'rarity', 'origins', ...WORLD_FILES];
+export const BANK_FILES = ['events', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'origins', ...WORLD_FILES];
 
 export function prepare(raw) {
   const worlds = { ...raw.worlds.worlds };
   for (const file of WORLD_FILES) for (const { id, ...world } of raw[file]) worlds[id] = world;
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
-  return { ...raw.worlds, worlds, ...raw.grammar, characters: { ...raw.characters, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
+  for (const [id, year] of Object.entries(raw.eras.worlds)) worlds[id].year = year;
+  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, from: raw.eras.from, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
 }
 
 // options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, castSize, chaos, rare,
@@ -30,8 +31,14 @@ export function generate(bank, options = {}) {
   const genre = bank.genres.find(g => g.id === options.genre) ?? stream('genre').pick(suited(bank.genres, g => suits(bank, options.world, g)));
   const subgenre = genre.subgenres.includes(options.subgenre) ? options.subgenre
     : stream('subgenre').pick(suited(genre.subgenres, s => suits(bank, options.world, genre, s)));
+  const families = { ...genre.families, ...bank.subgenreFamilies[subgenre] };
   const worldId = bank.worlds[options.world] ? options.world : pickWorld(bank, genre, subgenre, stream('world'));
   const world = bank.worlds[worldId];
+  // Leaves out what the world would not have, such as cameras in ancient China.
+  const fitting = (list, name) => list.filter(x => !(bank.from[name]?.[x] > world.year));
+  // Impossible things need a world or a genre that allows them.
+  const uncanny = ['fantasy', 'mythic'].includes(world.kind) || families.uncanny > 0.5;
+  const things = name => fitting(bank.things[name], name).filter(x => uncanny || !bank.things.uncanny.includes(x));
   const setting = stream('setting').pick(world.settings);
   const conflict = bank.conflicts.find(c => c.id === options.conflict) ??
     stream('conflict').weighted(bank.conflicts, c => genre.conflicts[c.id] ?? 0.1);
@@ -40,16 +47,17 @@ export function generate(bank, options = {}) {
   const lengthId = bank.lengths[options.length] ? options.length : 'standard';
   const length = bank.lengths[lengthId];
   const twistCount = options.twists ?? length.twists;
-  const theme = stream('theme').pick(bank.themes);
-  const tone = stream('tone').pick(bank.tones);
+  const theme = stream('theme').pick(bank.things.themes);
+  const tone = stream('tone').pick(bank.things.tones);
   const endings = options.ending ? { win: 0, lose: 0, mixed: 0, [options.ending]: 1 } : genre.endings ?? { win: 1.3, mixed: 1.2, lose: 1 };
 
   const castSize = options.castSize ?? { short: 5, standard: 6, long: 8 }[lengthId];
-  const cast = makeCast(bank.characters, world, conflict, castSize, stream);
+  const people = Object.fromEntries(Object.entries(bank.characters).map(([k, v]) => [k, fitting(v, k)]));
+  const cast = makeCast(people, world, conflict, castSize, stream);
   const [protagonist, antagonist] = [cast[0].id, cast[1].id];
   const third = conflict.needs.some(n => ['victim', 'beloved', 'missing'].includes(n)) ? cast[2].id : null;
 
-  const objects = stream('objects').sample(bank.objects, 3).map((text, i) => ({ id: `o${i}`, text }));
+  const objects = stream('objects').sample(things('objects'), 3).map((text, i) => ({ id: `o${i}`, text }));
   const places = stream('places').sample(world.places, { short: 4, standard: 6, long: 9 }[lengthId]);
 
   // Starting state
@@ -68,7 +76,7 @@ export function generate(bank, options = {}) {
   for (const c of cast.slice(castSize - lateArrivals)) add(`offstage(${c.id})`);
 
   const names = Object.fromEntries(cast.map(c => [c.id, c.first]));
-  const secrets = makeSecrets(bank.secretTexts, conflict, cast, names, roles, state, stream('secrets'));
+  const secrets = makeSecrets({ ...bank.secretTexts, other: things('secrets') }, conflict, cast, names, roles, state, stream('secrets'));
   for (const s of secrets) {
     if (s.about) { add(`about(${s.id},${s.about})`); add(`knows(${s.about},${s.id})`); }
     if (s.main) add(`mainSecret(${s.id})`);
@@ -103,6 +111,11 @@ export function generate(bank, options = {}) {
   const plan = planScenes(structure, length.scenes);
   const twistScenes = placeTwists(plan, structure, twistCount, stream('twists'));
 
+  // Each part of the story has its weather, and some scenes have a sound.
+  const labels = [...new Set(plan.map(p => p.label))];
+  const skies = bank.noWeather.includes(worldId) ? [] : stream('weather').sample(things('weathers'), labels.length);
+  const sounds = stream('sounds').sample(things('sounds'), 40);
+
   const scenes = [];
   const used = {};
   const plants = [];
@@ -110,7 +123,7 @@ export function generate(bank, options = {}) {
   let place = null;
 
   const context = (phase, extra = {}) => ({
-    phase, last, used, chaos, rare, conflict: conflict.id, endings, genre, transitions: bank.transitions, target: bank.tensionTargets[phase], ...extra,
+    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, target: bank.tensionTargets[phase], ...extra,
   });
 
   const runScene = (phase, label, { mode = 'open', count = 1, twist = false } = {}) => {
@@ -130,6 +143,8 @@ export function generate(bank, options = {}) {
       if (mode === 'climax') break;
     }
     if (!scene.events.length) return null;
+    if (scenes.at(-1)?.label !== label && skies[labels.indexOf(label)]) scene.weather = skies[labels.indexOf(label)];
+    else if (rng.chance(0.25)) scene.sound = sounds[n];
 
     const talkers = scene.present.filter(id => state.available(id));
     if (talkers.length >= 2 && mode !== 'epilogue' && !scene.events.some(e => e.tension >= 2.5) && rng.chance(0.6)) converse(scene, talkers, rng);
@@ -244,6 +259,7 @@ export function generate(bank, options = {}) {
   plantClues(plants, scenes, stream('clues'));
 
   const seen = new Set([...story.key, ...scenes.flatMap(s => s.present)]);
+  const plain = cast[0].traits.find(t => !t.includes(' '));
   const climax = scenes.flatMap(s => s.events).find(e => e.outcome);
   const premise = fill(conflict.premise, slots(Object.fromEntries(Object.entries(roles).filter(([v, id]) =>
     id && (v !== 'O' || story.mainObject) && (v !== 'S' || conflict.needs.includes('secret'))))));
@@ -257,7 +273,8 @@ export function generate(bank, options = {}) {
     structure: { id: structure.id, label: structure.label },
     conflict: { id: conflict.id, label: conflict.label },
     theme, tone, premise,
-    logline: `${article(cast[0].traits[0])} ${cast[0].job} in ${setting}. ${premise}`.replace(/^./, c => c.toUpperCase()),
+    narrator: stream('narrator').pick(things('narrators')),
+    logline: `${article(plain ? `${plain} ${cast[0].job}` : cast[0].job)} in ${setting}. ${premise}`.replace(/^./, c => c.toUpperCase()),
     ending: climax?.outcome ?? null,
     cast: cast.filter(c => seen.has(c.id)),
     secrets, objects, places,
@@ -288,6 +305,7 @@ function pickWorld(bank, genre, subgenre, rng) {
 
 function makeCast(bank, world, conflict, size, stream) {
   const taken = new Set();
+  const used = new Set();
   const role3 = { murder: 'victim', forbidden: 'beloved', missing: 'missing person' }[conflict.id];
   const origins = stream('origins');
   // Ages have their own stream because the plot depends on them, and rerolling
@@ -303,11 +321,17 @@ function makeCast(bank, world, conflict, size, stream) {
     const people = local.length && rng.chance(0.85) ? rng.pick(local)
       : i < 2 ? rng.pick(bank.names) : rng.chance(0.4) ? origins.pick(bank.names) : rng.pick(bank.names);
     const [subject, object, possessive, reflexive] = rng.weighted(bank.pronouns, p => bank.pronounWeights[bank.pronouns.indexOf(p)]);
+    // Nobody shares a detail with an earlier member of the cast.
+    const own = name => {
+      const text = rng.pick(bank[name].filter(x => !used.has(x)));
+      used.add(text);
+      return text.replaceAll('{X}', first).replaceAll('{their}', possessive).replaceAll('{them}', object).replaceAll('{they}', subject);
+    };
     // First names in one plot start with different letters, so readers can tell people apart.
     const free = p => firstNames(p, subject).filter(f => !taken.has(initial(f)));
-    let own = free(people);
-    while (!own.length) own = free(rng.pick(bank.names));
-    const first = common(own, rng);
+    let choices = free(people);
+    while (!choices.length) choices = free(rng.pick(bank.names));
+    const first = common(choices, rng);
     taken.add(initial(first));
     return {
       id: `c${i}`, first, last: lastName(common(people.last, rng), people.origin, subject), origin: people.origin,
@@ -315,9 +339,9 @@ function makeCast(bank, world, conflict, size, stream) {
       pronouns: { subject, object, possessive, reflexive },
       age: ages[i],
       job: pickJob(bank.jobs, world, rng),
-      traits: rng.sample(bank.traitPairs, rng.int(2, 4)).map(pair => rng.pick(pair)),
-      want: rng.pick(bank.wants), fear: rng.pick(bank.fears), habit: rng.pick(bank.habits),
-      look: rng.pick(bank.looks), skill: rng.pick(bank.skills), speech: rng.pick(bank.speech),
+      traits: rng.sample(bank.traits, rng.int(2, 4)).map(pair => rng.pick(pair)),
+      want: own('wants'), fear: own('fears'), habit: own('habits'), look: own('looks'), skill: own('skills'), speech: own('speech'),
+      wound: own('wounds'), belief: own('beliefs'), line: own('lines'), tell: own('tells'), possession: own('possessions'), reputation: own('reputations'),
     };
   });
 }

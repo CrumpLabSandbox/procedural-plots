@@ -26,7 +26,7 @@ test('nobody acts after dying or leaving for good', () => each(p => {
 }));
 
 test('no template slots are left in the text', () => each(p => {
-  assert.doesNotMatch(JSON.stringify([p.title, p.logline, p.scenes.map(s => [s.events.map(e => e.text), s.talk, s.clues])]), /undefined|\{[A-Z][.}]|NaN/);
+  assert.doesNotMatch(JSON.stringify([p.cast, p.title, p.logline, p.scenes.map(s => [s.events.map(e => e.text), s.talk, s.clues])]), /undefined|\{[A-Za-z]+[.}]|NaN/);
 }));
 
 test('first names are distinct within a plot', () => each(p => assert.equal(new Set(p.cast.map(c => c.first)).size, p.cast.length)));
@@ -77,6 +77,28 @@ test('worlds suit their genre and subgenre', () => {
   each(suitsWorld);
   for (const id of Object.keys(bank.worlds)) suitsWorld(generate(bank, { seed: `g${id}`, world: id }));
 });
+
+test('every subgenre works, in a world that suits it', () => {
+  for (const genre of bank.genres) for (const subgenre of genre.subgenres) {
+    const p = generate(bank, { seed: 'g', genre: genre.id, subgenre });
+    assert.equal(p.genre.subgenre, subgenre);
+    assert.ok(p.ending, subgenre);
+    suitsWorld(p);
+  }
+});
+
+test('nothing in a plot is newer than its world', () => each(p => {
+  const { year } = bank.worlds[p.world.id];
+  assert.equal(typeof year, 'number', p.world.id);
+  const ok = (list, text) => assert.ok(!(bank.from[list]?.[text] > year), `${text} in ${p.world.id} (${year})`);
+  for (const o of p.objects) ok('objects', o.text);
+  for (const c of p.cast) { ok('fears', c.fear); ok('possessions', c.possession); ok('looks', c.look); }
+  for (const s of p.scenes) { ok('weathers', s.weather); ok('sounds', s.sound); }
+}));
+
+test('no two people in a cast share a detail', () => each(p => {
+  for (const k of ['want', 'fear', 'look', 'habit', 'wound', 'possession']) assert.equal(new Set(p.cast.map(c => c[k])).size, p.cast.length, k);
+}));
 
 test('the same seed gives the same plot', () => {
   for (let i = 0; i < 20; i++) assert.deepEqual(generate(bank, { seed: `d${i}` }), generate(bank, { seed: `d${i}` }));

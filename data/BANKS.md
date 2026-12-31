@@ -46,5 +46,12 @@ An array of worlds, one per line. A world is a time and kind of place that sever
 - `weathers`: completes "___.", a short sentence for a scene: "Fog has come up off the river".
 - `sounds`: completes "Somewhere, ___": "a generator coughs and stops".
 - `secrets`: completes "the secret ___", starts with "that {X}": "that {X} cannot read".
+- `uncanny`: the weathers, sounds and secrets that could not happen in the real world. Only fantasy, mythic, science fiction and horror plots use them.
+
+`eras.json` gives each world a year, and gives a year to any entry that would jar in an ancient or medieval world. A plot leaves out anything newer than its world. Worlds that had no contact with Europe or Asia have the year 50, whatever their date, because the entries are dated by when things appeared there.
+
+## `genres.json`
+
+Each of the 40 genres has weights for worlds, event families, conflicts, structures and endings, and lists its 25 subgenres. An event family left out weighs 1, and 0 bans it. `subgenreWorlds` ties a subgenre to certain worlds or kinds of world, and `subgenreFamilies` changes its family weights.
 
 Each list is unique within itself, ignoring case and a leading article.

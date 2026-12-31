@@ -6,7 +6,7 @@ A procedural plot generator. It samples from banks of genres, characters, places
 
 Set what you care about and leave the rest random. You can reroll one character or everything from one scene on, choose a different next event, share a plot by link, and download it as JSON or Markdown.
 
-The banks are starter size for now. [PLAN.md](PLAN.md) covers what comes next, including turning a plot into a short movie.
+The banks hold 40 genres, 1,000 subgenres, 218 worlds, 112,000 names, 4,300 jobs and 1,000 objects. The events are still starter size. [PLAN.md](PLAN.md) covers what comes next, including turning a plot into a short movie.
 
 ## Run it locally
 

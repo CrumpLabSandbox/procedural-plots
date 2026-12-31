@@ -209,7 +209,7 @@ The engine has no browser code, so the same files run in Node for tests and for 
 | 1. Engine with small banks (**built**) | 176 events, 12 genres, 138 subgenres, 13 twists | 1,000 seeds all finish with no broken rules |
 | 2. Site (**built**) | Generate, storyboard, reroll, pick the next event, export | Works on phone and desktop |
 | 3. Corpus study | Pilot, then 2,500 outlines, a codebook and measured transitions | The new-category curve is flat |
-| 4. Big banks | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
+| 4. Big banks (**built**) | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
 | 5. Full grammar | 1,000+ events, conversations, all structures, subplots | Quality checks below pass |
 | 6. Exploration tools | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
 | 7. First movie | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |

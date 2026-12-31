@@ -51,8 +51,7 @@
 ],
 "secretTexts": {
   "murder": ["that {B} killed {V}"],
-  "imposter": ["that {A} took the name of someone who died"],
-  "other": ["that {X} informed on a friend for money","that {X} has a child nobody knows about","that {X} set the fire people still talk about","that {X} was married before, and still is","that {X} never earned the title or the medal","that {X} is dying","that {X} has been stealing in small amounts for years","that {X} watched someone drown and did not help","that {X} wrote the anonymous letters","that {X} fled another place under suspicion","that {X} cannot read","that {X} has gambled away the family's savings","that {X} is the author of someone else's famous work","that {X} deserted, and let another person take the blame","that {X} forged the will","that {X} gave false testimony at a trial"]
+  "imposter": ["that {A} took the name of someone who died"]
 },
 "moves": [
   {"id":"open_small","text":["{A} starts with the weather.","{A} asks {B} how the day has been, and does not listen to the answer."],"next":{"ask":2,"deflect":1,"accuse":1,"joke":1.5,"flatter":1}},

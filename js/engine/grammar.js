@@ -86,7 +86,7 @@ function allowed(event, binding, state, story, phase) {
 export const candidateKey = (event, binding) =>
   `${event.id}|${event.vars.map(v => `${v}=${binding[v]}`).join(',')}`;
 
-// ctx: phase, last family, used counts, genre, chaos (0 to 1), rare (0 to 1), target tension, filter
+// ctx: phase, last family, used counts, families (their weights), chaos (0 to 1), rare (0 to 1), target tension, filter
 export function candidates(events, state, story, ctx) {
   const out = [];
   for (const event of events) {
@@ -98,7 +98,7 @@ export function candidates(events, state, story, ctx) {
     if (used >= 2 && !event.closes.length) continue;
     if (event.opens.length && !event.closes.length && state.threads.size >= story.maxThreads) continue;
 
-    const genre = ctx.genre.families[event.family] ?? 1;
+    const genre = ctx.families[event.family] ?? 1;
     if (genre === 0) continue;
     const options = bindings(event, state, story).filter(b =>
       allowed(event, b, state, story, ctx.phase) && (!ctx.bindingFilter || ctx.bindingFilter(event, b)));
