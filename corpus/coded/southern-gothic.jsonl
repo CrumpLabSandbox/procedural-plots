@@ -1,0 +1,4 @@
+{"id":"southern-gothic-05","codes":["arrive","bond+protect","bond","tell.warn","love.declare+deceive","travel","everyday","tell.confess","fight+confront","punish","death+ritual"],"ending":"mixed","twist":"fake"}
+{"id":"southern-gothic-10","codes":["vanish","deceive","find.evidence","refuse","search+give","find.evidence","tell.explain","capture","kill","deceive","settle"],"ending":"win.cost","twist":"none"}
+{"id":"southern-gothic-15","codes":["arrive+find.evidence","hide","find.evidence","everyday","tell.explain","death","tell.confess","ritual","make","settle"],"ending":"mixed","twist":"other: the sunken piano marks the first wife's death"}
+{"id":"southern-gothic-20","codes":["recruit","tell.warn+omen","death.found","hide","find.evidence+omen","tell.explain","find.truth","hide","omen","ritual+leave","omen+death"],"ending":"mixed","twist":"none"}

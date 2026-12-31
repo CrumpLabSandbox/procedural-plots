@@ -1,0 +1,4 @@
+{"id":"jungle-expedition-05","codes":["undertake","find.truth","recruit+tell.explain","punish+leave","tell.warn+recover","obstacle+kill","deceive","death","deceive","institution+bond"],"ending":"win","twist":"none"}
+{"id":"jungle-expedition-10","codes":["institution","recruit","bargain","accident","bond","attempt.win","travel","death","deceive","death+institution","arrive+leave"],"ending":"better","twist":"none"}
+{"id":"jungle-expedition-15","codes":["deceive","undertake","tell.explain","find.truth","betray","capture","protect","accident","confront","give+refuse","gain+leave"],"ending":"lose","twist":"none"}
+{"id":"jungle-expedition-20","codes":["undertake","recruit+find.evidence","travel","find.evidence","find.thing","find.person","persuade","bargain","destroy","leave+deceive","settle"],"ending":"better","twist":"motive"}

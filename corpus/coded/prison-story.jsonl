@@ -1,0 +1,4 @@
+{"id":"prison-story-05","codes":["threaten","undertake","threaten","plan","attempt.fail","find.truth","resolve","refuse","refuse+sacrifice","death+kill"],"ending":"lose","twist":"rule"}
+{"id":"prison-story-10","codes":["find.evidence","institution","find.truth","hide","deceive","contact","disbelieve","tell.explain","punish","expose"],"ending":"win.cost","twist":"none"}
+{"id":"prison-story-15","codes":["everyday","persuade","attempt.fail","bond","find.truth","persuade","bond","attempt.win+make","give+refuse","kill+leave"],"ending":"mixed","twist":"none"}
+{"id":"prison-story-20","codes":["institution","bond+hide","bargain","institution","deceive+death","institution","punish","protect","institution+loss","leave+birth"],"ending":"mixed","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"amateur-sleuth-05","codes":["death.found+accuse","institution","find.evidence","find.evidence","find.evidence","expose","find.truth","death","destroy+make"],"ending":"win.cost","twist":"culprit"}
+{"id":"amateur-sleuth-10","codes":["find.evidence","tell.explain","confront","tell.confess","find.evidence","search","find.truth","steal+accident","confront+kill","escape+institution"],"ending":"lose","twist":"culprit"}
+{"id":"amateur-sleuth-15","codes":["death.found+mistake","find.evidence","find.evidence","find.evidence","find.truth","search","find.truth+threaten","make+expose","mistake","expose+punish"],"ending":"win","twist":"none"}
+{"id":"amateur-sleuth-20","codes":["death.found","accuse","hide","find.evidence","tell.confess","find.truth","deceive","capture+deceive","bargain","settle+gain"],"ending":"win","twist":"culprit"}
