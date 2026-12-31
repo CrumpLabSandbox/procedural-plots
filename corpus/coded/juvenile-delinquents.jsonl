@@ -1,0 +1,4 @@
+{"id":"juvenile-delinquents-05","codes":["everyday","tell.warn","steal","undertake","illness","protect","refuse","illness","find.evidence+accuse","tell.confess","tell.explain+gain"],"ending":"win","twist":"none"}
+{"id":"juvenile-delinquents-10","codes":["steal","persuade","teach+steal","betray","capture+loss","find.truth+grieve","apologise","bargain","punish+gain","punish+gain"],"ending":"win","twist":"none"}
+{"id":"juvenile-delinquents-15","codes":["everyday","loss","hide","fight+illness","protect+accident","capture+bargain","refuse+punish","make+tell.confess","expose","punish+bond"],"ending":"mixed","twist":"none"}
+{"id":"juvenile-delinquents-20","codes":["steal","illness","find.thing","gain","persuade","find.person","betray","confront","accident","find.thing","sacrifice+recover"],"ending":"win","twist":"none"}

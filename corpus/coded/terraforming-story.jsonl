@@ -1,0 +1,4 @@
+{"id":"terraforming-story-05","codes":["institution","arrive","tell.explain","tell.explain","persuade","betray","kill","uprising","attempt.win","bargain+punish","resolve"],"ending":"win","twist":"none"}
+{"id":"terraforming-story-10","codes":["travel","obstacle","find.truth","institution","persuade","sacrifice+capture","sacrifice","bond","attempt.win","grieve","settle"],"ending":"win.cost","twist":"none"}
+{"id":"terraforming-story-15","codes":["everyday","arrive+tell.explain","bargain","refuse","bargain+deceive","find.truth+hide","accident","protect+illness","persuade+institution","sacrifice+leave","settle"],"ending":"mixed","twist":"none"}
+{"id":"terraforming-story-20","codes":["everyday","arrive+undertake","recruit","betray","find.truth","disbelieve","attempt.win","disaster+death","protect+death","gain","teach"],"ending":"mixed","twist":"none"}
