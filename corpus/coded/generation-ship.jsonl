@@ -1,0 +1,4 @@
+{"id":"generation-ship-05","codes":["find.evidence","find.evidence","search","refuse","bargain","find.truth","find.truth","obstacle","protect","teach"],"ending":"win","twist":"other: prayers are maintenance instructions"}
+{"id":"generation-ship-10","codes":["institution","death","find.truth","uprising","fight","capture","tell.explain","make","betray+punish","uprising+gain"],"ending":"win.cost","twist":"motive"}
+{"id":"generation-ship-15","codes":["birth+institution","everyday","uprising+punish","search","find.truth","find.thing","capture+sacrifice","attempt.win","gain","settle"],"ending":"win.cost","twist":"rule"}
+{"id":"generation-ship-20","codes":["everyday","tell.explain","find.truth","persuade","expose","uprising+death","find.evidence","find.truth","find.thing","make"],"ending":"better","twist":"fake"}
