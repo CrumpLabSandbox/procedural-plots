@@ -1,0 +1,4 @@
+{"id":"rogue-agent-05","codes":["find.evidence","find.evidence","disbelieve","steal+travel","find.person","tell.explain","find.truth","deceive","kill","protect","disguise+settle"],"ending":"win.cost","twist":"ally"}
+{"id":"rogue-agent-10","codes":["punish","deceive+travel","tell.explain","find.truth","find.person","tell.confess","protect+plan","deceive+attempt.win","bargain","betray+capture","expose"],"ending":"win.cost","twist":"none"}
+{"id":"rogue-agent-15","codes":["kill","deceive","disguise","teach+bond","search","threaten","kill","death.found+find.evidence","confront","tell.confess","tell.confess+punish"],"ending":"lose","twist":"known"}
+{"id":"rogue-agent-20","codes":["deceive","plan","institution","find.truth","deceive","disbelieve","disguise","attempt.fail","death","expose","death+escape"],"ending":"lose","twist":"none"}

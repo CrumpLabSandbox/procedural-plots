@@ -1,0 +1,4 @@
+{"id":"afterlife-journey-05","codes":["death","institution","tell.explain+undertake","arrive","refuse","attempt.fail+ritual","ritual","gain+persuade","refuse","arrive","institution"],"ending":"win","twist":"none"}
+{"id":"afterlife-journey-10","codes":["illness","undertake","travel","find.person","bargain+find.evidence","find.truth+betray","persuade","bargain","travel+illness","recover+death"],"ending":"win","twist":"ally"}
+{"id":"afterlife-journey-15","codes":["death+institution","obstacle","protect","obstacle","ritual","transform","obstacle","persuade","institution","omen"],"ending":"win","twist":"none"}
+{"id":"afterlife-journey-20","codes":["death+accuse","punish+capture","omen","find.person","institution","persuade","bargain","birth","give","protect","ritual"],"ending":"win","twist":"none"}

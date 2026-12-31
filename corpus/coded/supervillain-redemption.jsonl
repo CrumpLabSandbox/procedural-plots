@@ -1,0 +1,4 @@
+{"id":"supervillain-redemption-05","codes":["kill","illness","tell.explain","bargain","make","bargain","deceive+give","recover","arrive","tell.confess+leave","persuade"],"ending":"win.cost","twist":"none"}
+{"id":"supervillain-redemption-10","codes":["punish","contact","arrive","protect","death.found","threaten","protect","bargain","teach","tell.confess","reconcile"],"ending":"win.cost","twist":"none"}
+{"id":"supervillain-redemption-15","codes":["destroy+persuade","everyday","find.person+disguise","tell.explain","confront","tell.confess","protect","find.truth","tell.confess","undertake","contact"],"ending":"open","twist":"rule"}
+{"id":"supervillain-redemption-20","codes":["persuade","tell.explain","deceive","tell.explain","tell.explain","tell.confess","loss+leave","other: an official remarks that his honesty has ruined his case","institution","persuade","give"],"ending":"better","twist":"motive"}
