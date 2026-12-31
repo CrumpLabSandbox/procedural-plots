@@ -1,0 +1,4 @@
+{"id": "food-bank-story-05", "codes": ["persuade", "bargain", "deceive", "betray", "destroy+fight", "confront", "expose+sacrifice", "punish", "leave+refuse"], "ending": "mixed", "twist": "none"}
+{"id": "food-bank-story-10", "codes": ["institution", "bargain", "tell.explain", "find.truth", "tell.explain", "refuse", "bargain", "tell.explain", "attempt.fail+leave", "gain"], "ending": "win", "twist": "none"}
+{"id": "food-bank-story-15", "codes": ["undertake", "find.truth", "hide", "tell.explain", "confront", "find.truth", "refuse", "apologise", "gain"], "ending": "better", "twist": "none"}
+{"id": "food-bank-story-20", "codes": ["persuade", "bargain", "expose", "refuse", "recruit+find.truth", "protect", "gain", "obstacle", "give", "attempt.fail"], "ending": "win", "twist": "none"}

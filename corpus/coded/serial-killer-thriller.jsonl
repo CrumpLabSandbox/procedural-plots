@@ -1,0 +1,4 @@
+{"id":"serial-killer-thriller-05","codes":["death.found","find.evidence","give","accuse","vanish","tell.explain","arrive","tell.confess","kill","protect","punish+tell.confess"],"ending":"win","twist":"culprit"}
+{"id":"serial-killer-thriller-10","codes":["kill","institution","tell.explain","find.truth","find.truth","gain","tell.confess","obstacle","deceive","tell.confess+capture","destroy"],"ending":"win.cost","twist":"ally"}
+{"id":"serial-killer-thriller-15","codes":["kill","find.evidence","vanish","find.truth","find.person","persuade","deceive","obstacle","destroy","protect","death+expose"],"ending":"win","twist":"none"}
+{"id":"serial-killer-thriller-20","codes":["vanish","find.evidence","find.evidence","find.evidence+mistake","deceive","find.evidence","find.truth","vanish+find.evidence","destroy","find.person","punish+ritual"],"ending":"win.cost","twist":"culprit"}

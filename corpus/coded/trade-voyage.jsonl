@@ -1,0 +1,4 @@
+{"id":"trade-voyage-05","codes":["undertake","deceive","persuade","find.thing","refuse","contact","bargain","loss","tell.confess","persuade+arrive"],"ending":"better","twist":"fake"}
+{"id":"trade-voyage-10","codes":["undertake","bargain","travel","refuse","loss","unrestrained+undertake","bargain","bargain","gain","quarrel+loss","settle"],"ending":"better","twist":"none"}
+{"id":"trade-voyage-15","codes":["undertake","institution","arrive+bargain","find.truth+punish","deceive+illness","gain","deceive","travel","return.dead","hide+obstacle","loss+hide"],"ending":"lose","twist":"alive"}
+{"id":"trade-voyage-20","codes":["travel","persuade","obstacle","illness+tell.explain","hide","find.truth+persuade","death","give","bargain","bargain+undertake"],"ending":"better","twist":"none"}

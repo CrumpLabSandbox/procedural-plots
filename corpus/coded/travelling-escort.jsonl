@@ -1,0 +1,4 @@
+{"id": "travelling-escort-05", "codes": ["find.thing+recruit", "tell.explain", "institution", "protect", "bond", "bargain", "sacrifice", "give+threaten", "give+deceive", "attempt.fail+arrive", "gain"], "ending": "better", "twist": "none"}
+{"id": "travelling-escort-10", "codes": ["undertake", "tell.explain", "tell.explain", "threaten", "attempt.win", "capture+sacrifice", "find.truth", "find.truth", "refuse", "protect", "ritual"], "ending": "win.cost", "twist": "identity"}
+{"id": "travelling-escort-15", "codes": ["arrive+disaster", "undertake", "death.found", "obstacle", "persuade", "tell.explain", "find.truth", "destroy+fight", "kill+escape", "give+steal", "bargain"], "ending": "win", "twist": "fake"}
+{"id": "travelling-escort-20", "codes": ["undertake", "recruit", "travel", "disaster+protect", "tell.explain", "tell.confess", "institution", "bargain", "sacrifice", "transform+persuade"], "ending": "better", "twist": "none"}

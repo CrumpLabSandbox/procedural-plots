@@ -1,0 +1,4 @@
+{"id":"automated-government-05","codes":["everyday","attempt.fail","tell.explain","tell.explain","bargain+undertake","find.truth+kill","persuade","capture+tell.explain","gain","refuse","settle"],"ending":"win.cost","twist":"rule"}
+{"id":"automated-government-10","codes":["make","overhear","contact","undertake","expose","uprising","persuade","bargain","find.truth","attempt.win+tell.explain","gain+contact"],"ending":"win","twist":"none"}
+{"id":"automated-government-15","codes":["institution","refuse","persuade","institution","attempt.win","attempt.win","other: others copy her legal loophole","gain","persuade","attempt.win","institution"],"ending":"win","twist":"none"}
+{"id":"automated-government-20","codes":["everyday","institution+find.evidence","expose+punish","tell.explain","tell.explain","find.truth","disbelieve","persuade","disaster+protect","disaster","expose+hide"],"ending":"reversal","twist":"rule"}

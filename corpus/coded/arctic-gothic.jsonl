@@ -1,0 +1,4 @@
+{"id": "arctic-gothic-05", "codes": ["arrive", "find.evidence", "tell.explain", "omen", "tell.explain", "contact", "find.truth", "tell.confess", "tell.explain", "teach", "leave"], "ending": "win", "twist": "other: the accidental death was the father's doing"}
+{"id": "arctic-gothic-10", "codes": ["undertake", "illness", "omen", "find.evidence", "tell.confess", "threaten+travel", "tell.explain", "find.truth", "deceive", "death", "arrive+recover"], "ending": "win", "twist": "identity"}
+{"id": "arctic-gothic-15", "codes": ["disaster", "find.thing", "make+omen", "omen", "tell.explain", "refuse", "transform", "persuade", "destroy+death", "hide+recover"], "ending": "reversal", "twist": "none"}
+{"id": "arctic-gothic-20", "codes": ["undertake+loss", "give", "omen", "mistake", "find.evidence", "hide", "find.truth", "omen", "contact", "uprising", "ritual"], "ending": "better", "twist": "other: the whale bone was children's bones"}

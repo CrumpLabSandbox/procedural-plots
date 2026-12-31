@@ -1,0 +1,4 @@
+{"id": "school-holidays-05", "codes": ["arrive+deceive", "hide", "steal+accuse", "expose", "find.thing+leave", "tell.confess", "hide+bond", "find.truth", "loss+attempt.fail"], "ending": "mixed", "twist": "culprit"}
+{"id": "school-holidays-10", "codes": ["illness+travel", "everyday", "quarrel+leave", "tell.explain", "find.truth", "protect", "punish", "gain", "recover+settle"], "ending": "better", "twist": "motive"}
+{"id": "school-holidays-15", "codes": ["undertake", "find.thing", "give", "search", "deceive", "tell.explain", "tell.confess+quarrel", "give", "return.dead", "reconcile"], "ending": "win", "twist": "fake"}
+{"id": "school-holidays-20", "codes": ["bond", "omen", "tell.explain", "tell.explain", "betray", "resolve", "attempt.fail", "protect", "loss", "omen"], "ending": "lose", "twist": "identity"}
