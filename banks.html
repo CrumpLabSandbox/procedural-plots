@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banks: Procedural Plots</title>
+<meta name="description" content="Search every list that the plot generator samples from.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/banks.js"></script>
+</head>
+<body>
+<header class="site">
+  <h1>Procedural Plots</h1>
+  <p>Everything the generator can draw on.</p>
+  <nav><a href="./">Generator</a> <a href="banks.html" aria-current="page">Banks</a></nav>
+</header>
+<div class="layout">
+  <form id="controls" autocomplete="off">
+    <label>Bank <select name="bank"></select></label>
+    <label>Search <input type="search" name="search" spellcheck="false"></label>
+    <label>Group <select name="group"></select></label>
+    <p class="hint">In events, A, B, C, X and Y stand for people, P for a place, O for a thing and S for a secret.</p>
+  </form>
+  <main id="bank"><p>Loading…</p></main>
+</div>
+<footer>
+  <p><a href="https://github.com/CrumpLabSandbox/procedural-plots">Code and banks</a>. Names come from Wikidata. Job titles are adapted from the <a href="https://www.onetcenter.org/database.html">O*NET 30.2 Database</a> by USDOL/ETA (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/CrumpLabSandbox/procedural-plots/blob/main/SOURCES.md">All sources</a>.</p>
+</footer>
+</body>
+</html>

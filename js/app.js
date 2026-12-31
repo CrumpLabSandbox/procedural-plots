@@ -1,6 +1,8 @@
 import { generate, prepare, BANK_FILES } from './engine/generate.js';
 import { article } from './engine/text.js';
 import { toMarkdown } from './engine/export.js';
+import { el, capital, loadBanks } from './dom.js';
+import { relationshipMap } from './map.js';
 
 const form = document.querySelector('#controls');
 const main = document.querySelector('#plot');
@@ -14,17 +16,6 @@ let bank;
 let plot;
 let rerolls = {};
 let picks = {};
-
-// Builds an element: el('p', { class: 'x' }, 'text', child)
-function el(tag, props = {}, ...children) {
-  const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(props)) {
-    if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
-    else node.setAttribute(k, v);
-  }
-  node.append(...children.flat().filter(c => c != null && c !== false));
-  return node;
-}
 
 const newSeed = () => Math.random().toString(36).slice(2, 8);
 
@@ -49,7 +40,6 @@ function fillWorlds() {
     el('optgroup', { label }, worlds.filter(([, w]) => w.kind === kind).map(([id, w]) => el('option', { value: id }, capital(bareLabel(w)))))));
 }
 
-const capital = s => s[0].toUpperCase() + s.slice(1);
 const bareLabel = world => world.label.replace(/^(the|an?) /, '');
 
 function setupControls() {
@@ -133,6 +123,8 @@ function render() {
       el('button', { type: 'button', onclick: () => print() }, 'Print')),
     el('h3', {}, 'Cast'),
     el('div', { class: 'cast' }, plot.cast.map(castCard)),
+    el('h3', {}, 'Relationships'),
+    relationshipMap(plot),
   ];
   let label = null;
   let group;
@@ -160,6 +152,8 @@ function castCard(c) {
     el('button', { type: 'button', class: 'small', 'aria-label': `Reroll ${c.first}`, onclick: () => reroll(c.id) }, 'Reroll character'));
 }
 
+const percent = share => (share < 0.01 ? 'under 1%' : `${Math.round(share * 100)}%`);
+
 function sceneCard(s, name, subplot) {
   const n = s.n + 1;
   return el('article', { class: 'card scene' },
@@ -180,7 +174,8 @@ function sceneCard(s, name, subplot) {
         el('summary', {}, 'What else could happen'),
         el('div', { class: 'options' }, s.alternatives.map(a =>
           el('button', { type: 'button', onclick: () => { picks[s.n] = a.key; update(); } },
-            el('span', {}, a.text), el('span', {}, a.share < 0.01 ? 'under 1%' : `${Math.round(a.share * 100)}%`)))))));
+            el('span', {}, a.text), el('span', {}, percent(a.share))))),
+        el('p', { class: 'role' }, `The percentages are the chances of each. The event above had ${percent(s.share)}.`))));
 }
 
 let toastTimer;
@@ -227,12 +222,7 @@ form.addEventListener('change', e => {
 window.addEventListener('hashchange', () => { if (readHash()) update(); });
 
 try {
-  const files = await Promise.all(BANK_FILES.map(async n => {
-    const response = await fetch(`data/${n}.json`);
-    if (!response.ok) throw new Error(`${n}: ${response.status}`);
-    return response.json();
-  }));
-  bank = prepare(Object.fromEntries(BANK_FILES.map((n, i) => [n, files[i]])));
+  bank = prepare(await loadBanks(BANK_FILES));
   setupControls();
   if (matchMedia('(max-width: 48rem)').matches) document.querySelector('#settings').open = false;
   if (!readHash()) field('seed').value = newSeed();

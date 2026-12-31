@@ -185,7 +185,10 @@ export function generate(bank, options = {}) {
       if (!list.length) break;
       let choice = k === 0 && picks[n] ? list.find(c => c.key === picks[n]) : null;
       choice ??= rng.weighted(list, c => c.weight);
-      if (k === 0) scene.alternatives = alternatives(list, choice, slots, scene.place);
+      if (k === 0) {
+        scene.share = shareOf(list, choice.event);
+        scene.alternatives = alternatives(list, choice, slots, scene.place);
+      }
       perform(choice, scene, rng);
       if (mode === 'climax') break;
     }
@@ -516,14 +519,16 @@ function plantClues(plants, scenes, rng) {
   }
 }
 
+// The chance of an event, whoever it happens to.
+const shareOf = (list, event) => list.reduce((a, c) => a + (c.event === event ? c.weight : 0), 0) / list.reduce((a, c) => a + c.weight, 0);
+
 function alternatives(list, choice, slots, place) {
   const best = new Map();
   for (const c of list) if (!best.has(c.event.id) || best.get(c.event.id).weight < c.weight) best.set(c.event.id, c);
   best.delete(choice.event.id);
-  const total = list.reduce((a, c) => a + c.weight, 0);
   return [...best.values()].sort((a, b) => b.weight - a.weight).slice(0, 6).map(c => ({
     key: c.key, family: c.event.family,
-    share: list.filter(x => x.event === c.event).reduce((a, x) => a + x.weight, 0) / total,
+    share: shareOf(list, c.event),
     text: fill(c.event.text[0], { ...slots(c.binding), P: place }),
   }));
 }

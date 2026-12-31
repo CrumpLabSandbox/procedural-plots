@@ -2,7 +2,7 @@
 
 Generate new storyboards by sampling from large banks (genres, names, traits, occupations, places, events) under a transition grammar that decides what can happen next. The tool is a static website. Any plot can be exported as a file and handed to Claude to make a movie of about 5 minutes.
 
-**Status:** phases 1 and 2 are built (engine, starter banks, site). The next step is the corpus study in section 5. Site: https://crumplabsandbox.github.io/procedural-plots/
+**Status:** phases 1, 2, 4, 5 and 6 are built. The full round of the corpus study in section 5 is under way. The movie comes next. Site: https://crumplabsandbox.github.io/procedural-plots/
 
 ## 1. The main design decision
 
@@ -88,13 +88,11 @@ A twist is an event that changes what earlier scenes meant, so it needs preparat
 - **Consequences**: a twist changes the state and opens threads, and later scenes have to deal with them.
 - **Amount**: set by length (1, 2 or 3), or chosen by the user, including none.
 
-Built so far (13): the mole, hidden kin, hidden parent, forged object, faked injury, staged capture, wrong enemy, the protagonist as cause, the villain with a good motive, secret love, reversed debt, returned but changed, and known all along.
-
-To add: false victory, unreliable narrator, swapped identity, the dead character alive, the story within a story, the prophecy misread, the ally's price, time or place misread, the victim as planner, and double twists where the second overturns the first.
+Built (53). Among them: the mole, hidden kin, the forged object, the faked injury, the wrong enemy, the protagonist as cause, the villain with a good motive, swapped identity, the dead character alive, and the victim as planner. The [bank browser](https://crumplabsandbox.github.io/procedural-plots/banks.html#bank=twists) lists them all, with their clues.
 
 ### Conversations
 
-A scene with dialogue runs a smaller grammar over moves: ask, deflect, confess, accuse, flatter, threaten, bargain, joke, fall silent, change subject, reveal, lie, interrupt, forgive, leave. Each move has likely replies, adjusted by personality and relationship. In phase 5, a conversation will be able to change the state, for example when a secret gets out.
+A scene with dialogue runs a smaller grammar over moves: ask, deflect, confess, accuse, flatter, threaten, bargain, joke, fall silent, change subject, reveal, lie, interrupt, forgive, leave. Each move has likely replies, adjusted by personality and relationship. A conversation can change the state, for example when a secret gets out. There are 331 moves of 26 kinds.
 
 ## 3. The grammar
 
@@ -110,12 +108,12 @@ Weight of a candidate next event:
 `base × genre fit × phase fit × transition from last event × tension fit × open-thread bonus × novelty`
 
 - A **chaos** control flattens or sharpens these weights.
-- A **rare events** control multiplies the weight of events that are uncommon in the corpus. At its lowest setting plots follow the measured frequencies; higher settings bring in more unusual events. It differs from chaos, which also favours events that fit the moment badly: a rare event still has to meet its preconditions and suit the scene. It is built, on the pilot's frequencies for now. `node corpus/analyse.js && node corpus/rarity.js` updates it as more of the corpus is coded.
+- A **rare events** control multiplies the weight of events that are uncommon in the corpus. At its lowest setting plots follow the measured frequencies; higher settings bring in more unusual events. It differs from chaos, which also favours events that fit the moment badly: a rare event still has to meet its preconditions and suit the scene. `node corpus/analyse.js && node corpus/rarity.js` updates it as more of the corpus is coded.
 - Later phases favour events that close threads. Generation ends when the main conflict is resolved and required threads are closed.
 - The banks must include enough general-purpose events that something valid can always happen. The tests check this.
-- Subplots run as separate threads that share characters with the main plot (phase 5).
+- Subplots run as separate threads that share characters with the main plot. Each is a chain of beats with fixed people and one of several endings.
 
-Length presets: short (about 8 scenes), standard (about 14) and long (about 24). Feature length (30 to 60) needs subplots and comes in phase 5.
+Length presets: short (about 9 scenes), standard (about 18), long (about 32) and feature (about 50).
 
 ## 4. The website
 
@@ -124,9 +122,9 @@ Plain HTML, CSS and JavaScript modules with no framework or build step, served b
 - **Generate**: pick any settings or leave everything random
 - **Storyboard view**: scene cards with place, cast, events, tension and dialogue beats
 - **Lock and reroll**: keep what you like and resample one character, one scene or everything after a point
-- **Step mode**: see the possible next events with their weights, then choose or roll. Choosing works now; weights come in phase 6
-- **Cast view**: character sheets, and a relationship map that changes by scene (map in phase 6)
-- **Bank browser**: search and browse every list (phase 6)
+- **Step mode**: see the possible next events with their weights, then choose or roll
+- **Cast view**: character sheets, and a relationship map that changes by scene
+- **Bank browser**: search and browse every list
 - **Seeds**: the same seed, settings and data version always give the same plot, with a shareable link
 - **Export**: JSON (for the movie), Markdown, and print
 
@@ -159,7 +157,7 @@ All three rounds will run. The full round is there for the **rare events**, whic
 | Finding | Goes to |
 |---|---|
 | Plot-point categories | New events in `data/events/` |
-| What follows what, counted | Transition weights in `grammar.json`, replacing hand-set ones |
+| What follows what, counted | Weights in `data/weights.json`, used beside the hand-set ones |
 | What must already be true | Event preconditions |
 | How often each category occurs in each genre | Genre weights |
 | How rare each event is over the whole corpus | A `rarity` value on each event, used by the rare-events control |
@@ -208,17 +206,17 @@ The engine has no browser code, so the same files run in Node for tests and for 
 |---|---|---|
 | 1. Engine with small banks (**built**) | 176 events, 12 genres, 138 subgenres, 13 twists | 1,000 seeds all finish with no broken rules |
 | 2. Site (**built**) | Generate, storyboard, reroll, pick the next event, export | Works on phone and desktop |
-| 3. Corpus study | Pilot, then 2,500 outlines, a codebook and measured transitions | The new-category curve is flat |
+| 3. Corpus study (**under way**) | A codebook, 25,000 outlines and measured transitions | All 1,000 subgenres are written and coded |
 | 4. Big banks (**built**) | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
-| 5. Full grammar | 1,000+ events, conversations, all structures, subplots | Quality checks below pass |
-| 6. Exploration tools | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
+| 5. Full grammar (**built**) | 1,248 events, 331 conversation moves, 34 structures, 64 subplots | Quality checks below pass |
+| 6. Exploration tools (**built**) | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
 | 7. First movie | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |
 
 The engine comes before the big banks because it fixes the format that every event must follow. Writing 1,000 events first would risk redoing them.
 
 ## 9. Quality checks
 
-- **Automatic**, over 10,000 random seeds: no dead characters acting, no one in two places, no unfilled text slots, no unresolved main conflict, every event reachable, no event dominating, same seed gives same plot.
+- **Automatic**, over 300 random plots by default: no dead characters acting, no one in two places, no unfilled text slots, no unresolved main conflict, same seed gives same plot. `SEEDS=1000 npm test` also checks that every event is reachable and none dominates.
 - **By reading**: Claude reads a sample of 50 plots per round, notes what is incoherent or dull, and fixes the rules that caused it.
 - **By you**: tell us which plots are good. That judgement is the one thing the tests cannot supply.
 
@@ -226,10 +224,10 @@ The engine comes before the big banks because it fixes the format that every eve
 
 | Source | Use | Status |
 |---|---|---|
-| [popular-names-by-country](https://github.com/sigpwned/popular-names-by-country-dataset) | Names | Reported as CC0. Covers popular names only, so more sources are needed to reach 100,000 |
-| Wikidata name entries | More names | Candidate. Check size, country tags and licence |
-| [O*NET](https://www.onetcenter.org/database.html) | Occupations | Creative Commons. Confirm the version and attribution text |
-| [Condon et al. trait adjectives](https://pie-lab.github.io/tda) (2,818 terms) | Traits | Licence reports conflict (CC BY or CC BY-NC-ND). Confirm on the data record, otherwise author our own list |
+| [popular-names-by-country](https://github.com/sigpwned/popular-names-by-country-dataset) | Names | Not used. Wikidata covers more |
+| Wikidata name entries | Names | Used. CC0 |
+| [O*NET](https://www.onetcenter.org/database.html) | Occupations | Used. Version 30.2, CC BY 4.0 |
+| [Condon et al. trait adjectives](https://pie-lab.github.io/tda) (2,818 terms) | Traits | Not used, because licence reports conflict. We wrote our own list |
 | [Library of Congress genre terms](https://loc.gov/aba/publications/FreeLCGFT/freelcgft.html) | Genre cross-check | Free to download. Reuse terms not yet confirmed |
 | [Plotto conversions](https://github.com/garykac/plotto) | Coverage checklist | No text copied |
 
