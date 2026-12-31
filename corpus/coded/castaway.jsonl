@@ -1,0 +1,4 @@
+{"id":"castaway-05","codes":["betray","deceive","make","attempt.fail+find.truth","find.truth+hide","escape","arrive","tell.confess+mistake","reconcile","leave+gain"],"ending":"win","twist":"none"}
+{"id":"castaway-10","codes":["leave+accident","disaster","deceive","undertake","destroy","find.thing+find.truth","persuade","contact","punish","refuse","gain"],"ending":"win","twist":"none"}
+{"id":"castaway-15","codes":["accident+loss","arrive+accident","capture+destroy","find.truth","quarrel","plan","make+give","attempt.win","deceive+protect","tell.confess"],"ending":"better","twist":"none"}
+{"id":"castaway-20","codes":["betray","everyday","omen+disbelieve","loss+plan","expose","quarrel","quarrel","arrive","sacrifice","betray+deceive","protect+settle"],"ending":"better","twist":"culprit"}

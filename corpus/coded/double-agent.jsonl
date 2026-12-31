@@ -1,0 +1,4 @@
+{"id":"double-agent-05","codes":["bargain","tell.confess","deceive","bond","find.truth","tell.confess","tell.warn+disguise","find.truth+leave","punish","settle"],"ending":"better","twist":"ally"}
+{"id":"double-agent-10","codes":["overhear+bargain","mistake+persuade","find.truth","overhear","tell.warn+disbelieve","expose","find.truth","capture+vanish","protect","expose"],"ending":"lose","twist":"none"}
+{"id":"double-agent-15","codes":["undertake","find.truth+threaten","hide","settle","persuade","persuade","expose","tell.confess","punish+leave","disaster+protect"],"ending":"lose","twist":"none"}
+{"id":"double-agent-20","codes":["bargain","threaten","find.evidence","find.truth","persuade","deceive","obstacle","tell.confess+give","attempt.win","leave+gain"],"ending":"win","twist":"motive"}

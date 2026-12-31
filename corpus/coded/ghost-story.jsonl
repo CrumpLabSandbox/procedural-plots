@@ -1,0 +1,4 @@
+{"id":"ghost-story-05","codes":["arrive+hide","omen","tell.warn","give+omen","give","tell.explain+persuade","tell.explain","ritual+refuse","ritual+give","omen"],"ending":"better","twist":"none"}
+{"id":"ghost-story-10","codes":["omen","find.evidence","tell.explain","find.evidence","omen","contact+omen","vanish","find.thing","destroy+omen","find.person"],"ending":"lose","twist":"none"}
+{"id":"ghost-story-15","codes":["disaster+find.thing","omen","omen","omen","tell.explain","tell.explain","find.truth+refuse","ritual","refuse","protect+expose"],"ending":"win","twist":"none"}
+{"id":"ghost-story-20","codes":["omen","omen","find.truth","tell.explain","death","omen","tell.explain+persuade","refuse+deceive","punish","arrive+omen"],"ending":"win","twist":"none"}

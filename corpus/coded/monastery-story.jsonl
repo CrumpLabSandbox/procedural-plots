@@ -1,0 +1,4 @@
+{"id":"monastery-story-05","codes":["arrive+institution","give","find.truth","persuade+refuse","tell.warn+disbelieve","death.found","accuse+kill","find.truth","tell.explain","protect+deceive","hide+loss"],"ending":"mixed","twist":"culprit"}
+{"id":"monastery-story-10","codes":["undertake+arrive","give","tell.explain","find.truth","tell.explain","persuade","protect+persuade","tell.confess+punish","give+deceive","punish","give"],"ending":"open","twist":"none"}
+{"id":"monastery-story-15","codes":["everyday","give","threaten","refuse+plan","illness+find.truth","persuade+give","arrive+give","confront+tell.confess","find.truth+threaten","sacrifice","punish+gain"],"ending":"win.cost","twist":"identity"}
+{"id":"monastery-story-20","codes":["institution","arrive+refuse","persuade","hide","leave+punish","death+ritual","mistake+expose","protect","arrive+give","ritual","protect+hide"],"ending":"mixed","twist":"ally"}
