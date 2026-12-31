@@ -1,0 +1,4 @@
+{"id":"fugitive-story-05","codes":["kill+escape","bargain","give","find.truth+give","capture","resolve","attempt.fail","persuade","sacrifice+death","give","settle"],"ending":"win.cost","twist":"none"}
+{"id":"fugitive-story-10","codes":["escape","make","find.truth","protect","obstacle","deceive","arrive+obstacle","deceive","search","disguise+escape","settle"],"ending":"win","twist":"none"}
+{"id":"fugitive-story-15","codes":["escape","obstacle","bargain","find.truth+hide","steal+deceive","capture","expose+disguise","institution","institution+capture","punish+loss","settle"],"ending":"win.cost","twist":"none"}
+{"id":"fugitive-story-20","codes":["mistake+find.thing","search","escape+obstacle","disguise","confront","tell.explain","threaten","bargain","deceive","capture","find.thing"],"ending":"win","twist":"none"}

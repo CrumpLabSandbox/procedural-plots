@@ -1,0 +1,4 @@
+{"id":"masked-hero-05","codes":["disguise","everyday","bargain","find.truth","bond+disguise","capture","refuse","undertake","fight","tell.explain","leave+settle"],"ending":"win","twist":"known"}
+{"id":"masked-hero-10","codes":["disguise+steal","hide","find.thing","find.evidence","find.truth+tell.warn","destroy+kill","protect+illness","disguise","destroy","mistake+kill","death+make"],"ending":"win.cost","twist":"none"}
+{"id":"masked-hero-15","codes":["protect+find.truth","find.truth+bargain","bond","disaster","institution","plan","fight+find.truth","accident+illness","attempt.fail+death","punish","settle"],"ending":"lose","twist":"none"}
+{"id":"masked-hero-20","codes":["institution","ritual+fight","deceive","disguise","steal","make+hide","capture+threaten","obstacle","ritual","omen+uprising","leave"],"ending":"win","twist":"none"}

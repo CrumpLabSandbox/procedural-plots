@@ -1,0 +1,4 @@
+{"id": "peace-negotiations-05", "codes": ["undertake", "find.truth", "disbelieve", "find.truth", "tell.explain", "persuade", "deceive", "deceive", "expose", "loss+escape", "bargain"], "ending": "win", "twist": "turned"}
+{"id": "peace-negotiations-10", "codes": ["everyday", "refuse", "deceive", "attempt.win", "tell.warn", "bargain", "mistake", "find.truth", "persuade", "hide+punish", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "peace-negotiations-15", "codes": ["persuade", "plan", "accident", "mistake", "undertake", "find.truth", "bargain", "deceive", "bargain+arrive", "find.truth+punish", "gain"], "ending": "win", "twist": "none"}
+{"id": "peace-negotiations-20", "codes": ["bargain", "disguise", "love.declare+bargain", "gain", "find.truth+bargain", "threaten", "tell.confess", "quarrel+reconcile", "expose", "bargain", "give"], "ending": "win", "twist": "none"}

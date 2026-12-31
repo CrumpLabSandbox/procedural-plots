@@ -1,0 +1,4 @@
+{"id":"buried-savings-05","codes":["hide","find.thing","deceive","find.evidence","mistake","tell.confess","overhear+tell.confess","find.truth","plan","undertake+destroy"],"ending":"win","twist":"turned"}
+{"id":"buried-savings-10","codes":["find.thing","hide","tell.explain","find.truth","accuse+leave","steal","find.truth","give+tell.confess","give","tell.confess+punish","gain"],"ending":"better","twist":"none"}
+{"id":"buried-savings-15","codes":["hide","refuse","threaten","obstacle","deceive","hide","interrupt","undertake","institution","gain"],"ending":"win","twist":"none"}
+{"id":"buried-savings-20","codes":["hide","death.found","tell.explain","arrive+illness","find.evidence","mistake","kill+escape","accident","death.found","tell.explain","find.thing+give"],"ending":"lose","twist":"nothing"}

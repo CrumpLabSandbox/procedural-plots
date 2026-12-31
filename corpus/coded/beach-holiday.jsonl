@@ -1,0 +1,4 @@
+{"id":"beach-holiday-05","codes":["find.thing","find.evidence","undertake+search","tell.warn","find.evidence","give","tell.confess","tell.explain","find.truth","refuse","give"],"ending":"win","twist":"identity"}
+{"id":"beach-holiday-10","codes":["everyday","obstacle","overhear","confront","protect+deceive","obstacle","protect","protect+illness","tell.explain","find.truth","hide+settle"],"ending":"win","twist":"none"}
+{"id":"beach-holiday-15","codes":["gain","institution","bond","tell.confess","deceive","expose","persuade","refuse+threaten","betray+leave","punish","make"],"ending":"lose","twist":"none"}
+{"id":"beach-holiday-20","codes":["everyday","interrupt","disguise","persuade","deceive","accuse","find.truth","give","teach","attempt.win","hide"],"ending":"win","twist":"none"}

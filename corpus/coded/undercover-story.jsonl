@@ -1,0 +1,4 @@
+{"id": "undercover-story-05", "codes": ["disguise", "teach", "unrestrained", "bargain+betray", "find.thing", "loss", "deceive", "bargain", "attempt.win+punish", "loss"], "ending": "win.cost", "twist": "none"}
+{"id": "undercover-story-10", "codes": ["disguise", "everyday", "bond", "quarrel", "tell.explain", "capture", "protect", "fight", "death", "punish+loss"], "ending": "win.cost", "twist": "none"}
+{"id": "undercover-story-15", "codes": ["kill+institution", "disguise", "teach", "overhear", "kill+protect", "mistake+bond", "tell.explain", "tell.explain+apologise", "tell.confess+kill", "expose+kill"], "ending": "win", "twist": "culprit"}
+{"id": "undercover-story-20", "codes": ["disguise", "everyday", "undertake", "interrupt+tell.confess", "tell.explain", "deceive", "plan", "threaten", "give", "punish+gain"], "ending": "win", "twist": "ally"}

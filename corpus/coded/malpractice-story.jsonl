@@ -1,0 +1,4 @@
+{"id": "malpractice-story-05", "codes": ["mistake", "disbelieve", "death", "deceive", "search", "punish+hide", "tell.confess", "tell.explain", "expose", "institution", "loss+gain"], "ending": "better", "twist": "none"}
+{"id": "malpractice-story-10", "codes": ["undertake", "deceive", "find.evidence", "bargain", "obstacle", "bargain+leave", "search", "hide", "find.truth+expose", "loss+punish", "give+undertake"], "ending": "mixed", "twist": "none"}
+{"id": "malpractice-story-15", "codes": ["find.evidence", "undertake+mistake", "institution", "death", "deceive", "disbelieve", "illness", "protect", "find.truth", "institution", "punish+apologise"], "ending": "win", "twist": "none"}
+{"id": "malpractice-story-20", "codes": ["find.evidence", "death", "mistake", "attempt.win", "disbelieve+punish", "persuade", "refuse+birth", "death", "grieve+hide", "give", "institution"], "ending": "lose", "twist": "none"}

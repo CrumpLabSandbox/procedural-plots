@@ -1,0 +1,4 @@
+{"id": "marriage-story-05", "codes": ["bargain+obstacle", "bargain", "make", "hide", "arrive", "deceive", "bond", "tell.explain", "persuade+refuse", "bargain+leave"], "ending": "mixed", "twist": "known"}
+{"id": "marriage-story-10", "codes": ["love.declare", "mistake+search", "tell.explain", "bond", "steal+find.evidence", "find.truth", "make", "destroy+bond", "love.declare+birth", "give", "leave"], "ending": "win", "twist": "nothing"}
+{"id": "marriage-story-15", "codes": ["death.found", "grieve", "love.declare", "return.dead", "refuse", "tell.explain", "tell.confess", "resolve", "give", "deceive", "settle"], "ending": "mixed", "twist": "alive"}
+{"id": "marriage-story-20", "codes": ["plan", "make", "persuade", "attempt.fail", "arrive+tell.explain", "quarrel", "accident", "persuade", "tell.explain", "love.declare+ritual", "settle"], "ending": "better", "twist": "none"}

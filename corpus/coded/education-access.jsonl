@@ -1,0 +1,4 @@
+{"id":"education-access-05","codes":["gain+obstacle","find.thing","bond","hide","undertake","illness","tell.confess","loss","sacrifice","undertake+give","give+settle"],"ending":"mixed","twist":"none"}
+{"id":"education-access-10","codes":["undertake","teach","other: complains that others get unfair help","find.evidence+institution","find.truth","hide+accuse","tell.confess+punish","persuade+recruit","gain","loss","teach"],"ending":"win","twist":"none"}
+{"id":"education-access-15","codes":["resolve","gain+leave","disguise","disguise+teach","find.truth+hide","love.declare","give","gain","tell.confess","tell.explain+give","refuse+settle"],"ending":"win","twist":"known"}
+{"id":"education-access-20","codes":["teach","attempt.win","persuade","recruit","find.truth","institution","betray","capture+punish","hide+grieve","undertake","settle"],"ending":"mixed","twist":"none"}

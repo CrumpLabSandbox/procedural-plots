@@ -1,0 +1,4 @@
+{"id": "government-run-heroes-05", "codes": ["capture", "gain", "undertake", "accident", "threaten", "persuade", "undertake", "expose", "kill", "protect", "expose+punish"], "ending": "win.cost", "twist": "none"}
+{"id": "government-run-heroes-10", "codes": ["recruit", "attempt.win+illness", "find.truth", "disaster", "institution+tell.explain", "bargain", "refuse+capture", "persuade+protect", "sacrifice+death", "attempt.win", "hide"], "ending": "win.cost", "twist": "rule"}
+{"id": "government-run-heroes-15", "codes": ["everyday", "accuse+institution", "accuse", "obstacle", "find.evidence", "accuse", "confront", "find.truth+grieve", "betray", "protect", "deceive+settle"], "ending": "mixed", "twist": "ally"}
+{"id": "government-run-heroes-20", "codes": ["recruit", "disguise+gain", "hide", "find.truth", "steal", "persuade", "steal+kill", "disbelieve", "tell.confess", "deceive+fight", "protect+punish"], "ending": "better", "twist": "none"}

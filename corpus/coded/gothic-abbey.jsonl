@@ -1,0 +1,4 @@
+{"id":"gothic-abbey-05","codes":["hide","find.evidence","everyday","omen","tell.explain","omen","tell.warn+omen","deceive","protect","illness+gain","leave+omen"],"ending":"win.cost","twist":"none"}
+{"id":"gothic-abbey-10","codes":["search","deceive+give","omen","tell.explain","tell.explain","search","find.truth+death.found","find.truth","bargain","refuse+destroy","settle"],"ending":"mixed","twist":"none"}
+{"id":"gothic-abbey-15","codes":["capture","everyday","omen","tell.warn","omen","bargain","omen","persuade","sacrifice","escape","gain+omen"],"ending":"win","twist":"identity"}
+{"id":"gothic-abbey-20","codes":["deceive","deceive","attempt.win+loss","arrive+omen","institution","kill","accuse+capture","give","destroy+illness","vanish+transform","gain+settle"],"ending":"win.cost","twist":"none"}

@@ -1,0 +1,4 @@
+{"id": "world-without-children-05", "codes": ["institution", "institution", "steal", "birth", "find.truth", "persuade", "tell.explain+hide", "expose", "give+capture", "give", "settle"], "ending": "mixed", "twist": "none"}
+{"id": "world-without-children-10", "codes": ["everyday", "arrive", "protect+deceive", "arrive", "confront", "tell.explain", "resolve", "deceive+sacrifice", "birth", "protect+hide"], "ending": "win.cost", "twist": "none"}
+{"id": "world-without-children-15", "codes": ["everyday", "institution", "find.evidence", "hide+protect", "overhear", "give+hide", "interrupt", "expose", "attempt.win", "loss+settle"], "ending": "win.cost", "twist": "none"}
+{"id": "world-without-children-20", "codes": ["undertake", "undertake", "arrive", "persuade", "find.truth", "steal+undertake", "escape", "vanish+loss", "omen", "death.found+ritual"], "ending": "better", "twist": "none"}

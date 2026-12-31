@@ -1,0 +1,4 @@
+{"id": "tank-crew-05", "codes": ["accident", "persuade", "bargain+obstacle", "make", "overhear", "tell.explain", "obstacle", "gain+persuade", "other: enemies tacitly let each other go", "destroy", "apologise"], "ending": "win", "twist": "none"}
+{"id": "tank-crew-10", "codes": ["disaster+undertake", "make+recruit", "steal", "plan", "mistake", "fight", "attempt.win", "protect", "sacrifice+death", "loss+protect", "grieve"], "ending": "win.cost", "twist": "none"}
+{"id": "tank-crew-15", "codes": ["everyday", "find.truth", "travel+obstacle", "find.truth", "attempt.fail", "attempt.fail", "find.truth", "undertake", "travel", "death+attempt.fail", "death.found"], "ending": "lose", "twist": "none"}
+{"id": "tank-crew-20", "codes": ["everyday", "quarrel", "mistake", "ritual", "fight", "bargain+tell.explain", "fight", "fight", "recover", "attempt.win+give", "give"], "ending": "win", "twist": "none"}

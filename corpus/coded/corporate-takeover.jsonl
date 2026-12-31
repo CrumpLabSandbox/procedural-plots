@@ -1,0 +1,4 @@
+{"id": "corporate-takeover-05", "codes": ["institution", "recruit", "bargain", "persuade", "bargain", "betray", "refuse", "persuade", "recruit+persuade"], "ending": "better", "twist": "ally"}
+{"id": "corporate-takeover-10", "codes": ["undertake", "tell.warn", "find.evidence", "hide", "find.truth", "find.truth", "tell.explain", "tell.confess", "refuse+hide", "mistake"], "ending": "win", "twist": "none"}
+{"id": "corporate-takeover-15", "codes": ["gain", "deceive", "disbelieve+love.declare", "tell.explain", "hide+bargain", "persuade", "quarrel", "tell.confess", "confront", "leave+loss"], "ending": "win.cost", "twist": "none"}
+{"id": "corporate-takeover-20", "codes": ["bargain", "quarrel", "recruit", "tell.confess", "mistake", "arrive", "tell.confess", "bargain", "loss+apologise", "reconcile"], "ending": "better", "twist": "none"}

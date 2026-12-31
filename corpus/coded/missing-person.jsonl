@@ -1,0 +1,4 @@
+{"id": "missing-person-05", "codes": ["return.dead", "accuse", "search", "find.evidence", "accuse", "search", "tell.confess+death.found", "tell.explain", "tell.confess", "hide+threaten"], "ending": "win", "twist": "motive"}
+{"id": "missing-person-10", "codes": ["find.evidence", "tell.explain+find.evidence", "search", "find.evidence", "tell.explain", "search", "find.truth", "find.truth", "death.found", "settle"], "ending": "lose", "twist": "motive"}
+{"id": "missing-person-15", "codes": ["find.evidence", "find.truth", "mistake", "death.found", "find.evidence", "tell.explain", "tell.confess", "tell.explain", "find.truth", "ritual", "give"], "ending": "mixed", "twist": "identity"}
+{"id": "missing-person-20", "codes": ["vanish", "recruit", "find.evidence", "tell.explain", "find.evidence+deceive", "find.evidence", "find.person", "tell.confess", "persuade", "loss", "persuade+love.declare"], "ending": "reversal", "twist": "plan"}

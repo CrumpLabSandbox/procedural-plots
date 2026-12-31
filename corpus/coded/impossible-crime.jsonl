@@ -1,0 +1,4 @@
+{"id":"impossible-crime-05","codes":["death.found","obstacle","arrive+accuse","find.truth","tell.explain","find.evidence","find.evidence","find.truth","find.truth","tell.confess","institution+leave"],"ending":"win","twist":"nothing"}
+{"id":"impossible-crime-10","codes":["ritual+kill","find.evidence","protect","tell.confess","find.evidence","find.truth","find.evidence","tell.confess","tell.confess","find.truth","expose+hide"],"ending":"win","twist":"culprit"}
+{"id":"impossible-crime-15","codes":["kill","capture","find.evidence","find.evidence","find.truth","find.evidence","find.evidence","find.truth","bargain","bargain+threaten","leave"],"ending":"win","twist":"culprit"}
+{"id":"impossible-crime-20","codes":["death.found","recruit","find.truth","hide","find.evidence","obstacle","find.evidence","find.truth","find.truth","find.truth","capture"],"ending":"win","twist":"culprit"}

@@ -1,0 +1,4 @@
+{"id": "bureaucratic-comedy-05", "codes": ["undertake+find.evidence", "tell.explain", "deceive", "other: hired impostors take their pretence too seriously", "attempt.win", "undertake", "attempt.fail+institution", "mistake", "deceive+expose", "punish"], "ending": "win", "twist": "none"}
+{"id": "bureaucratic-comedy-10", "codes": ["mistake", "institution", "settle", "give+obstacle", "arrive", "institution", "give", "obstacle", "sacrifice", "gain", "gain"], "ending": "win", "twist": "none"}
+{"id": "bureaucratic-comedy-15", "codes": ["find.truth", "deceive", "institution", "loss", "loss", "undertake", "uprising", "attempt.fail", "uprising+loss", "deceive"], "ending": "win", "twist": "none"}
+{"id": "bureaucratic-comedy-20", "codes": ["undertake+obstacle", "tell.explain", "deceive", "bargain", "institution", "obstacle", "bargain", "accident", "protect+institution", "gain"], "ending": "reversal", "twist": "none"}

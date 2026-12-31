@@ -1,0 +1,4 @@
+{"id": "dragon-story-05", "codes": ["persuade", "protect", "persuade", "gain", "accident+uprising", "tell.explain", "find.truth", "expose+give", "institution", "attempt.win"], "ending": "win", "twist": "culprit"}
+{"id": "dragon-story-10", "codes": ["undertake", "kill+steal", "give", "fight", "make+give", "overhear+persuade", "deceive", "illness", "kill+recover", "deceive+settle"], "ending": "win", "twist": "enemy"}
+{"id": "dragon-story-15", "codes": ["resolve", "arrive", "attempt.fail", "teach", "bond", "threaten", "destroy", "fight", "refuse", "resolve"], "ending": "better", "twist": "none"}
+{"id": "dragon-story-20", "codes": ["accuse", "recruit", "persuade", "expose", "institution", "expose", "institution+bargain", "tell.confess", "punish", "give"], "ending": "win", "twist": "none"}

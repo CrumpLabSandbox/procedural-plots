@@ -1,0 +1,4 @@
+{"id": "solarpunk-05", "codes": ["persuade", "accuse", "undertake", "plan", "find.truth", "illness+search", "find.truth+disbelieve", "obstacle", "bond", "settle"], "ending": "better", "twist": "none"}
+{"id": "solarpunk-10", "codes": ["institution", "illness", "undertake", "persuade", "persuade", "attempt.fail+bargain", "refuse", "institution", "loss", "make"], "ending": "win", "twist": "none"}
+{"id": "solarpunk-15", "codes": ["everyday", "find.person", "persuade", "tell.explain", "obstacle", "obstacle+persuade", "resolve", "arrive+recover", "attempt.fail", "undertake+give"], "ending": "mixed", "twist": "none"}
+{"id": "solarpunk-20", "codes": ["everyday", "vanish", "persuade", "find.truth", "hide", "expose", "apologise", "punish", "protect", "settle"], "ending": "win", "twist": "none"}
