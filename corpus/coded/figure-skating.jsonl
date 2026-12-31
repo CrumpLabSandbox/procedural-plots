@@ -1,0 +1,4 @@
+{"id":"figure-skating-05","codes":["undertake","attempt.fail+resolve","bargain","tell.warn","undertake+sacrifice","quarrel","illness+hide","reconcile","attempt.win","attempt.fail+recruit"],"ending":"win","twist":"none"}
+{"id":"figure-skating-10","codes":["death","find.evidence","find.evidence","tell.confess","find.evidence","find.truth","find.truth","tell.confess","ritual","attempt.fail"],"ending":"win","twist":"culprit"}
+{"id":"figure-skating-15","codes":["accident","overhear","apologise","persuade","confront","expose","punish","arrive","attempt.fail","reconcile"],"ending":"better","twist":"none"}
+{"id":"figure-skating-20","codes":["attempt.win+recruit","deceive","bargain","bargain","overhear","hide+bargain","find.truth","attempt.win","steal+leave","tell.confess+reconcile"],"ending":"better","twist":"known"}

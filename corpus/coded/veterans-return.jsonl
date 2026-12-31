@@ -1,0 +1,4 @@
+{"id":"veterans-return-05","codes":["arrive+return.dead","grieve","hide","teach","tell.explain","tell.confess","expose","quarrel","disaster+protect","reconcile","settle"],"ending":"better","twist":"none"}
+{"id":"veterans-return-10","codes":["arrive","refuse","attempt.fail","teach","refuse","destroy+fight","confront","sacrifice+persuade","kill","death+reconcile","ritual"],"ending":"better","twist":"none"}
+{"id":"veterans-return-15","codes":["arrive+loss","capture","disguise","overhear+tell.explain","plan","persuade","make","expose","fight","punish+give","settle"],"ending":"win.cost","twist":"none"}
+{"id":"veterans-return-20","codes":["arrive+institution","institution","punish","persuade","attempt.fail","escape+arrive","other: aims a rifle at officials without firing","refuse","protect+deceive","punish+give","teach"],"ending":"win.cost","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"political-satire-05","codes":["tell.explain","undertake","quarrel","hide","find.truth","obstacle","leave","gain","other: the predicted catastrophe does not happen","deceive"],"ending":"win","twist":"fake"}
+{"id":"political-satire-10","codes":["bargain","bargain","omen","find.evidence","refuse","tell.explain","expose","disbelieve","protect","punish+disaster"],"ending":"win.cost","twist":"rule"}
+{"id":"political-satire-15","codes":["make","plan","institution","accident","tell.confess","tell.confess+reconcile","tell.confess","disaster","institution","gain","settle"],"ending":"lose","twist":"none"}
+{"id":"political-satire-20","codes":["undertake","plan","persuade","refuse","persuade","find.truth","apologise","institution+loss","institution","refuse"],"ending":"reversal","twist":"none"}
