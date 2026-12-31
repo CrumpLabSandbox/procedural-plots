@@ -1,0 +1,4 @@
+{"id": "forgotten-god-05", "codes": ["loss", "gain", "omen", "tell.explain", "steal", "expose", "omen", "expose", "give", "transform"], "ending": "win", "twist": "none"}
+{"id": "forgotten-god-10", "codes": ["obstacle", "recruit", "institution", "find.truth", "bargain", "deceive+expose", "disaster+sacrifice", "gain", "institution", "punish"], "ending": "win", "twist": "none"}
+{"id": "forgotten-god-15", "codes": ["loss", "leave+steal", "fight+obstacle", "search", "obstacle", "overhear", "persuade", "undertake", "attempt.win", "gain"], "ending": "win", "twist": "none"}
+{"id": "forgotten-god-20", "codes": ["teach+find.evidence", "tell.explain", "obstacle", "omen", "tell.explain", "persuade", "tell.explain", "tell.confess", "expose", "attempt.win", "settle"], "ending": "win", "twist": "motive"}

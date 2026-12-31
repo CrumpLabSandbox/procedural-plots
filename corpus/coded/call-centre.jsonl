@@ -1,0 +1,4 @@
+{"id": "call-centre-05", "codes": ["bargain", "obstacle", "steal+deceive", "everyday", "find.evidence", "find.truth", "tell.explain", "refuse", "betray", "expose", "punish+give"], "ending": "better", "twist": "self"}
+{"id": "call-centre-10", "codes": ["find.truth", "obstacle", "undertake", "deceive", "persuade", "bargain", "tell.warn+deceive", "fight", "expose", "punish", "persuade+death"], "ending": "lose", "twist": "none"}
+{"id": "call-centre-15", "codes": ["make", "gain", "everyday", "find.truth", "search+accuse", "bargain", "institution", "deceive", "gain+attempt.fail", "arrive+bargain", "settle"], "ending": "mixed", "twist": "none"}
+{"id": "call-centre-20", "codes": ["institution", "undertake", "obstacle", "tell.explain", "overhear", "give", "give", "find.truth", "confront+uprising", "institution", "gain+punish"], "ending": "win", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "dam-failure-05", "codes": ["institution", "find.truth", "tell.warn", "disbelieve", "find.evidence", "persuade", "disaster", "protect", "attempt.win+death", "hide", "punish+give"], "ending": "mixed", "twist": "none"}
+{"id": "dam-failure-10", "codes": ["accident", "find.truth", "deceive", "tell.confess", "disbelieve", "deceive", "attempt.win", "disaster", "death", "ritual+leave", "punish"], "ending": "win.cost", "twist": "other: the false alarms were real"}
+{"id": "dam-failure-15", "codes": ["threaten", "tell.warn", "threaten", "plan", "disaster+threaten", "deceive", "refuse+protect", "disaster+escape", "sacrifice", "capture", "tell.explain"], "ending": "win.cost", "twist": "none"}
+{"id": "dam-failure-20", "codes": ["teach", "find.truth", "mistake", "find.truth", "punish", "plan", "disaster", "protect", "death", "deceive", "expose+give"], "ending": "win.cost", "twist": "none"}

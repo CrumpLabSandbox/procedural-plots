@@ -1,0 +1,4 @@
+{"id": "benevolent-ghost-05", "codes": ["death", "gain+obstacle", "omen", "attempt.win", "tell.warn", "undertake", "refuse+capture", "accident", "protect", "omen", "make"], "ending": "win", "twist": "none"}
+{"id": "benevolent-ghost-10", "codes": ["undertake", "omen", "teach", "disbelieve+punish", "accident", "institution", "refuse", "disaster+death", "protect", "loss", "settle"], "ending": "win", "twist": "none"}
+{"id": "benevolent-ghost-15", "codes": ["undertake", "omen", "overhear+hide", "undertake", "obstacle", "tell.warn", "protect", "tell.confess", "attempt.win", "loss", "teach"], "ending": "win", "twist": "none"}
+{"id": "benevolent-ghost-20", "codes": ["omen", "omen", "mistake+capture", "find.truth", "find.truth", "find.evidence", "escape+tell.warn", "disbelieve+protect", "disaster+death", "find.thing", "settle"], "ending": "win.cost", "twist": "rule"}

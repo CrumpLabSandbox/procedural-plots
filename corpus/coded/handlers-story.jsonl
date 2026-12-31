@@ -1,0 +1,4 @@
+{"id": "handlers-story-05", "codes": ["everyday", "deceive", "tell.explain", "persuade+deceive", "betray", "deceive", "leave", "kill", "find.truth", "confront"], "ending": "win.cost", "twist": "none"}
+{"id": "handlers-story-10", "codes": ["everyday", "find.evidence", "disbelieve", "deceive", "find.truth", "deceive", "arrive+tell.explain", "tell.explain", "protect", "arrive+bond"], "ending": "win.cost", "twist": "identity"}
+{"id": "handlers-story-15", "codes": ["threaten", "deceive", "teach", "other: an enemy's advice proves good", "plan", "deceive", "make", "institution", "attempt.win+find.truth", "punish+destroy", "tell.explain"], "ending": "win", "twist": "none"}
+{"id": "handlers-story-20", "codes": ["capture+threaten", "mistake", "threaten", "contact", "mistake", "find.truth", "protect", "capture", "accuse+contact", "protect", "disbelieve"], "ending": "lose", "twist": "none"}

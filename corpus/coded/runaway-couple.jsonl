@@ -1,0 +1,4 @@
+{"id": "runaway-couple-05", "codes": ["steal", "travel", "accuse", "tell.explain", "give", "obstacle+bond", "illness", "tell.explain+arrive", "persuade", "reconcile", "death+travel"], "ending": "win.cost", "twist": "none"}
+{"id": "runaway-couple-10", "codes": ["escape+disguise", "deceive", "everyday", "find.truth", "obstacle", "threaten", "find.truth", "bargain+betray", "punish", "resolve", "refuse+give"], "ending": "mixed", "twist": "identity"}
+{"id": "runaway-couple-15", "codes": ["capture", "escape", "fight", "travel", "protect", "illness+persuade", "refuse", "find.person", "give", "death", "leave+undertake"], "ending": "mixed", "twist": "none"}
+{"id": "runaway-couple-20", "codes": ["find.truth+protect", "escape", "obstacle", "bargain", "disguise", "betray", "capture", "threaten", "escape", "capture", "settle"], "ending": "win", "twist": "none"}

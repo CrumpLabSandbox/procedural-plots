@@ -1,0 +1,4 @@
+{"id": "family-survival-05", "codes": ["disaster", "destroy", "obstacle", "death.found+find.thing", "hide", "death+find.truth", "give", "kill+protect", "bond", "arrive+hide", "reconcile"], "ending": "win.cost", "twist": "none"}
+{"id": "family-survival-10", "codes": ["travel", "accident", "obstacle", "quarrel", "illness", "undertake+vanish", "find.person", "protect", "reconcile", "protect", "settle"], "ending": "win", "twist": "none"}
+{"id": "family-survival-15", "codes": ["obstacle", "punish", "make", "attempt.fail", "fight+punish", "reconcile", "teach", "obstacle", "sacrifice+death", "arrive+loss", "contact"], "ending": "win.cost", "twist": "none"}
+{"id": "family-survival-20", "codes": ["leave", "arrive", "refuse", "kill", "bargain", "illness", "protect", "kill+recover", "find.truth+quarrel", "loss", "gain"], "ending": "win.cost", "twist": "none"}
