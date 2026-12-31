@@ -1,0 +1,4 @@
+{"id":"buried-alive-05","codes":["ritual","disbelieve","find.evidence","find.truth","find.evidence","tell.confess","deceive+capture","find.evidence","escape","deceive","kill"],"ending":"win","twist":"other: the husband was shut up alive"}
+{"id":"buried-alive-10","codes":["illness","escape","mistake+refuse","punish","give+find.evidence","protect","arrive","recruit","institution","refuse","settle"],"ending":"better","twist":"none"}
+{"id":"buried-alive-15","codes":["death+institution","plan","capture","bargain","expose+threaten","obstacle+betray","kill","fight+plan","escape","disbelieve","death.found"],"ending":"lose","twist":"none"}
+{"id":"buried-alive-20","codes":["bargain+accident","institution","overhear","contact","tell.warn","find.thing","death.found","omen","contact","escape","omen"],"ending":"lose","twist":"identity"}

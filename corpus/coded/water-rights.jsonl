@@ -1,0 +1,4 @@
+{"id":"water-rights-05","codes":["illness+undertake","find.evidence","find.truth+tell.confess","institution+loss","destroy","accuse","expose","punish","gain"],"ending":"win.cost","twist":"none"}
+{"id":"water-rights-10","codes":["institution","destroy","interrupt","persuade","tell.explain","attempt.fail+loss","destroy+punish","gain+deceive","settle"],"ending":"win","twist":"none"}
+{"id":"water-rights-15","codes":["hide","persuade","refuse+punish","find.truth","steal","expose","refuse+institution","find.truth+protect","punish","settle"],"ending":"mixed","twist":"none"}
+{"id":"water-rights-20","codes":["everyday","persuade","find.evidence","bargain","bargain+find.truth","tell.explain+persuade","persuade","betray","expose+punish","ritual+give"],"ending":"lose","twist":"none"}

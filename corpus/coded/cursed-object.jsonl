@@ -1,0 +1,4 @@
+{"id":"cursed-object-05","codes":["find.thing","omen","undertake","transform","find.truth","death.found","attempt.fail","transform","protect","settle"],"ending":"mixed","twist":"rule"}
+{"id":"cursed-object-10","codes":["find.thing","tell.explain","attempt.fail","omen","attempt.fail","overhear","sacrifice","attempt.win","omen","death"],"ending":"win","twist":"none"}
+{"id":"cursed-object-15","codes":["gain","omen","bargain+disaster","bargain+death","tell.explain","find.truth","bargain","capture","bargain","escape+bargain"],"ending":"lose","twist":"none"}
+{"id":"cursed-object-20","codes":["find.thing+omen","gain","find.evidence","death","attempt.fail+omen","attempt.fail+illness","plan","ritual","attempt.win+loss","settle"],"ending":"win.cost","twist":"none"}

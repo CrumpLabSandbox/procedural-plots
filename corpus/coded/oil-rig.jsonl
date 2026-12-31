@@ -1,0 +1,4 @@
+{"id":"oil-rig-05","codes":["institution","obstacle","resolve","quarrel","destroy","accident","protect+illness","tell.confess","refuse","sacrifice","settle"],"ending":"better","twist":"none"}
+{"id":"oil-rig-10","codes":["everyday","institution","attempt.fail","vanish+mistake","find.evidence","tell.explain","refuse","search+undertake","find.person+protect","punish","uprising"],"ending":"win","twist":"none"}
+{"id":"oil-rig-15","codes":["everyday","loss","illness","tell.explain+recover","expose+punish","other: a man lies awake with guilt","find.person+protect","steal+obstacle","attempt.win+illness","capture","gain"],"ending":"better","twist":"none"}
+{"id":"oil-rig-20","codes":["disguise","deceive","mistake","mistake","hide","tell.explain","protect+find.truth","bargain","tell.confess","settle","undertake"],"ending":"better","twist":"none"}

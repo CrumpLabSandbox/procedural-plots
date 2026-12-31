@@ -1,0 +1,4 @@
+{"id":"poisoners-story-05","codes":["illness","search","interrupt","tell.confess","protect","plan+deceive","recover+plan","fight","death","kill+settle"],"ending":"win.cost","twist":"none"}
+{"id":"poisoners-story-10","codes":["arrive+tell.explain","protect","tell.explain","bargain","fight","death.found","tell.confess","tell.explain","bond","attempt.win","fight"],"ending":"win","twist":"fake"}
+{"id":"poisoners-story-15","codes":["death.found+recruit","search","find.evidence","find.truth","fight","deceive","tell.confess","tell.explain","sacrifice","other: drinks the poison meant for another","recover+settle"],"ending":"mixed","twist":"self"}
+{"id":"poisoners-story-20","codes":["death","undertake+kill","attempt.win","recover","recruit","betray","find.truth","punish","fight+destroy","recover","vanish+undertake"],"ending":"win.cost","twist":"none"}

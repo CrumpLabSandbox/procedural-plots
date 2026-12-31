@@ -1,0 +1,4 @@
+{"id":"archaeological-adventure-05","codes":["undertake","attempt.fail","recruit+deceive","find.thing","tell.confess+tell.warn","vanish","find.person","tell.explain","disaster+protect","give"],"ending":"win","twist":"none"}
+{"id":"archaeological-adventure-10","codes":["find.evidence","recruit","recruit","find.thing","death.found","steal","ritual","disaster","protect+death","death","settle"],"ending":"mixed","twist":"none"}
+{"id":"archaeological-adventure-15","codes":["find.thing","search","find.truth+undertake","steal","attempt.fail+loss","protect+tell.explain","find.thing","arrive+steal","death","find.thing+persuade","hide+ritual"],"ending":"win","twist":"none"}
+{"id":"archaeological-adventure-20","codes":["disaster+find.thing","tell.warn","bargain","vanish+search","find.person","obstacle","find.truth","attempt.win","punish","leave","attempt.fail"],"ending":"mixed","twist":"none"}

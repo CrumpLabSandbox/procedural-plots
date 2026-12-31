@@ -1,0 +1,4 @@
+{"id":"talent-contest-05","codes":["institution","travel","overhear","destroy","make","attempt.win","omen","tell.confess","gain","punish"],"ending":"win","twist":"none"}
+{"id":"talent-contest-10","codes":["plan","hide","bond","overhear+destroy","overhear","refuse","expose","mistake","gain+punish","resolve","refuse"],"ending":"win","twist":"none"}
+{"id":"talent-contest-15","codes":["plan","plan","tell.explain","betray","find.truth","steal+attempt.win","obstacle","tell.confess","gain","quarrel+leave","gain+leave"],"ending":"win.cost","twist":"none"}
+{"id":"talent-contest-20","codes":["plan","undertake+tell.warn","arrive","persuade","illness+hide","tell.explain","obstacle","ritual","recruit","attempt.win+leave","undertake"],"ending":"better","twist":"none"}
