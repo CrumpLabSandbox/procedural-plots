@@ -1,0 +1,4 @@
+{"id":"court-transcript-05","codes":["institution","accuse","tell.explain","deceive","persuade","expose","tell.confess","tell.confess","institution","expose"],"ending":"mixed","twist":"culprit"}
+{"id":"court-transcript-10","codes":["institution","refuse","find.evidence","expose","tell.explain","tell.confess","expose","tell.confess","punish","gain"],"ending":"mixed","twist":"motive"}
+{"id":"court-transcript-15","codes":["accuse","tell.explain","deceive","tell.explain","disbelieve","tell.confess","find.truth","persuade","refuse","punish+disaster"],"ending":"lose","twist":"other: the second moon was a signal lantern"}
+{"id":"court-transcript-20","codes":["accuse","persuade","refuse","institution","everyday","institution","arrive","tell.explain","tell.confess","institution"],"ending":"win","twist":"culprit"}

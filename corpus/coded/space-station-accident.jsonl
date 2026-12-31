@@ -1,0 +1,4 @@
+{"id":"space-station-accident-05","codes":["accident+death","obstacle","disaster","obstacle","contact","find.truth","obstacle","sacrifice","disaster","grieve","ritual"],"ending":"win.cost","twist":"none"}
+{"id":"space-station-accident-10","codes":["find.truth","disaster","hide","illness","obstacle","undertake","plan","sacrifice","attempt.win+bond","tell.confess"],"ending":"win.cost","twist":"none"}
+{"id":"space-station-accident-15","codes":["accident+illness","contact","tell.explain","obstacle","resolve","attempt.win","make","illness","tell.explain","recover","contact"],"ending":"win","twist":"none"}
+{"id":"space-station-accident-20","codes":["disaster","obstacle","destroy","disaster","protect","find.evidence","find.truth+make","attempt.win+death","contact","bond"],"ending":"win.cost","twist":"none"}
