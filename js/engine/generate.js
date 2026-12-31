@@ -4,13 +4,19 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 2;
+export const VERSION = 3;
+
+const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
+export const BANK_FILES = ['events', 'grammar', 'worlds', 'characters', 'names', 'rarity', 'origins', ...WORLD_FILES];
 
 export function prepare(raw) {
-  return { ...raw.worlds, ...raw.grammar, characters: { ...raw.characters, names: raw.names }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
+  const worlds = { ...raw.worlds.worlds };
+  for (const file of WORLD_FILES) for (const { id, ...world } of raw[file]) worlds[id] = world;
+  for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
+  return { ...raw.worlds, worlds, ...raw.grammar, characters: { ...raw.characters, names: raw.names }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
 }
 
-// options: seed, genre, subgenre, conflict, structure, length, ending, twists, castSize, chaos, rare,
+// options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, castSize, chaos, rare,
 //   rerolls: { c2: 1, s5: 3 }, picks: { 5: candidateKey }. Anything left out is random.
 export function generate(bank, options = {}) {
   const seed = String(options.seed ?? 'plot');
@@ -21,9 +27,10 @@ export function generate(bank, options = {}) {
   const stream = name => makeRng(`${seed}:${name}:${rerolls[name] ?? 0}`);
 
   // Premise. Each choice has its own stream, so fixing one leaves the rest alone.
-  const genre = bank.genres.find(g => g.id === options.genre) ?? stream('genre').pick(bank.genres);
-  const subgenre = genre.subgenres.includes(options.subgenre) ? options.subgenre : stream('subgenre').pick(genre.subgenres);
-  const worldId = stream('world').pick(genre.worlds);
+  const genre = bank.genres.find(g => g.id === options.genre) ?? stream('genre').pick(suited(bank.genres, g => suits(bank, options.world, g)));
+  const subgenre = genre.subgenres.includes(options.subgenre) ? options.subgenre
+    : stream('subgenre').pick(suited(genre.subgenres, s => suits(bank, options.world, genre, s)));
+  const worldId = bank.worlds[options.world] ? options.world : pickWorld(bank, genre, subgenre, stream('world'));
   const world = bank.worlds[worldId];
   const setting = stream('setting').pick(world.settings);
   const conflict = bank.conflicts.find(c => c.id === options.conflict) ??
@@ -259,6 +266,26 @@ export function generate(bank, options = {}) {
   };
 }
 
+// Whether a requested world fits a genre, or one of its subgenres. With no request, everything fits.
+function suits(bank, worldId, genre, subgenre) {
+  const world = bank.worlds[worldId];
+  if (!world) return true;
+  const allowed = bank.subgenreWorlds[subgenre] ?? [...genre.worlds, ...Object.keys(genre.kinds)];
+  return allowed.includes(worldId) || allowed.includes(world.kind);
+}
+
+const suited = (list, test) => (list.some(test) ? list.filter(test) : list);
+
+// A kind of world is chosen first, so that kinds with many worlds don't crowd out the others.
+function pickWorld(bank, genre, subgenre, rng) {
+  const pins = bank.subgenreWorlds[subgenre];
+  const ids = (pins ?? genre.worlds).filter(id => bank.worlds[id]);
+  const kinds = pins ? Object.fromEntries(pins.filter(k => !bank.worlds[k]).map(k => [k, 1])) : genre.kinds;
+  const groups = Object.entries(kinds).map(([kind, weight]) => ({ weight, ids: Object.keys(bank.worlds).filter(id => bank.worlds[id].kind === kind) }));
+  if (ids.length) groups.push({ weight: 1, ids });
+  return rng.pick(rng.weighted(groups, g => g.weight).ids);
+}
+
 function makeCast(bank, world, conflict, size, stream) {
   const taken = new Set();
   const role3 = { murder: 'victim', forbidden: 'beloved', missing: 'missing person' }[conflict.id];
@@ -269,9 +296,12 @@ function makeCast(bank, world, conflict, size, stream) {
   const ages = Array.from({ length: size }, () => years.int(18, 78));
   if (role3 === 'beloved') ages[2] = Math.max(18, ages[0] + years.int(-6, 6));
   const support = stream('roles').sample(bank.supportRoles, size);
+  // Most people in a real place have names from there. Elsewhere names come from anywhere.
+  const local = bank.names.filter(n => world.origins?.includes(n.origin));
   return Array.from({ length: size }, (_, i) => {
     const rng = stream(`c${i}`);
-    const people = i < 2 ? rng.pick(bank.names) : rng.chance(0.4) ? origins.pick(bank.names) : rng.pick(bank.names);
+    const people = local.length && rng.chance(0.85) ? rng.pick(local)
+      : i < 2 ? rng.pick(bank.names) : rng.chance(0.4) ? origins.pick(bank.names) : rng.pick(bank.names);
     const [subject, object, possessive, reflexive] = rng.weighted(bank.pronouns, p => bank.pronounWeights[bank.pronouns.indexOf(p)]);
     // First names in one plot start with different letters, so readers can tell people apart.
     const free = p => firstNames(p, subject).filter(f => !taken.has(initial(f)));

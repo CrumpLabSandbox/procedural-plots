@@ -1,11 +1,11 @@
-import { generate, prepare } from './engine/generate.js';
+import { generate, prepare, BANK_FILES } from './engine/generate.js';
 import { article } from './engine/text.js';
 import { toMarkdown } from './engine/export.js';
 
 const form = document.querySelector('#controls');
 const main = document.querySelector('#plot');
 const toast = document.querySelector('#toast');
-const FIELDS = ['genre', 'subgenre', 'conflict', 'structure', 'length', 'ending', 'twists', 'castSize'];
+const FIELDS = ['genre', 'subgenre', 'world', 'conflict', 'structure', 'length', 'ending', 'twists', 'castSize'];
 
 // namedItem, because form.elements.length is the number of fields.
 const field = name => form.elements.namedItem(name);
@@ -41,10 +41,22 @@ function fillSubgenres() {
   fillSelect('subgenre', genre ? genre.subgenres.map(s => [s, s]) : []);
 }
 
+const KINDS = { present: 'Present day', historical: 'Historical', fantasy: 'Fantasy', mythic: 'Mythic', future: 'Future' };
+
+function fillWorlds() {
+  const worlds = Object.entries(bank.worlds).sort(([, a], [, b]) => bareLabel(a).localeCompare(bareLabel(b)));
+  field('world').replaceChildren(el('option', { value: '' }, 'Random'), ...Object.entries(KINDS).map(([kind, label]) =>
+    el('optgroup', { label }, worlds.filter(([, w]) => w.kind === kind).map(([id, w]) => el('option', { value: id }, capital(bareLabel(w)))))));
+}
+
+const capital = s => s[0].toUpperCase() + s.slice(1);
+const bareLabel = world => world.label.replace(/^(the|an?) /, '');
+
 function setupControls() {
   const byLabel = list => list.map(x => [x.id, x.label]);
   fillSelect('genre', byLabel(bank.genres));
   fillSubgenres();
+  fillWorlds();
   fillSelect('conflict', byLabel(bank.conflicts));
   fillSelect('structure', byLabel(bank.structures));
   fillSelect('length', Object.entries(bank.lengths).map(([id, l]) => [id, `${l.label} (about ${l.scenes + 2} scenes)`]), null);
@@ -111,7 +123,7 @@ function render() {
   const parts = [
     el('h2', {}, plot.title),
     el('p', { class: 'logline' }, plot.logline),
-    el('p', { class: 'meta' }, `${plot.genre.subgenre} (${plot.genre.label}), set in ${plot.world.label}. ${plot.structure.label} structure. Theme: ${plot.theme}. Tone: ${plot.tone}.`),
+    el('p', { class: 'meta' }, `${plot.genre.subgenre} (${plot.genre.label}). World: ${plot.world.label}. ${plot.structure.label} structure. Theme: ${plot.theme}. Tone: ${plot.tone}.`),
     el('div', { class: 'actions' },
       el('button', { type: 'button', onclick: copyLink }, 'Copy link'),
       el('button', { type: 'button', onclick: () => download('json', JSON.stringify(plot, null, 2)) }, 'Download JSON'),
@@ -207,13 +219,12 @@ form.addEventListener('change', e => {
 window.addEventListener('hashchange', () => { if (readHash()) update(); });
 
 try {
-  const names = ['events', 'grammar', 'worlds', 'characters', 'names', 'rarity'];
-  const files = await Promise.all(names.map(async n => {
+  const files = await Promise.all(BANK_FILES.map(async n => {
     const response = await fetch(`data/${n}.json`);
     if (!response.ok) throw new Error(`${n}: ${response.status}`);
     return response.json();
   }));
-  bank = prepare(Object.fromEntries(names.map((n, i) => [n, files[i]])));
+  bank = prepare(Object.fromEntries(BANK_FILES.map((n, i) => [n, files[i]])));
   setupControls();
   if (matchMedia('(max-width: 48rem)').matches) document.querySelector('#settings').open = false;
   if (!readHash()) field('seed').value = newSeed();

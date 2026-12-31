@@ -57,6 +57,27 @@ test('every coded event has a rarity', () => {
   for (const e of bank.events) if (e.code) assert.ok(e.rarity >= 0 && e.rarity <= 1, `${e.id} (${e.code})`);
 });
 
+test('a requested world is used, and every world works', () => {
+  for (const id of Object.keys(bank.worlds)) {
+    const p = generate(bank, { seed: 'w', world: id });
+    assert.equal(p.world.id, id);
+    assert.ok(p.ending, id);
+  }
+});
+
+const suitsWorld = p => {
+  const genre = bank.genres.find(g => g.id === p.genre.id);
+  const { kind } = bank.worlds[p.world.id];
+  const pins = bank.subgenreWorlds[p.genre.subgenre];
+  const allowed = pins ?? [...genre.worlds, ...Object.keys(genre.kinds)];
+  assert.ok(allowed.includes(p.world.id) || allowed.includes(kind), `${p.genre.subgenre} in ${p.world.id}`);
+};
+
+test('worlds suit their genre and subgenre', () => {
+  each(suitsWorld);
+  for (const id of Object.keys(bank.worlds)) suitsWorld(generate(bank, { seed: `g${id}`, world: id }));
+});
+
 test('the same seed gives the same plot', () => {
   for (let i = 0; i < 20; i++) assert.deepEqual(generate(bank, { seed: `d${i}` }), generate(bank, { seed: `d${i}` }));
 });
