@@ -1,0 +1,4 @@
+{"id":"con-artist-story-05","codes":["deceive","give","institution","illness+persuade","tell.confess","bargain","steal","punish+escape","give+recover","attempt.fail"],"ending":"win","twist":"known"}
+{"id":"con-artist-story-10","codes":["teach","deceive","find.truth","persuade","give","persuade","gain","threaten+deceive","attempt.win","sacrifice","give"],"ending":"win.cost","twist":"none"}
+{"id":"con-artist-story-15","codes":["punish+steal","deceive","disguise","bargain","interrupt+persuade","recruit","obstacle","bargain","escape","institution+gain"],"ending":"win","twist":"none"}
+{"id":"con-artist-story-20","codes":["deceive+steal","ritual","obstacle","teach","loss","find.truth","confront","tell.confess","steal+illness","punish","leave"],"ending":"lose","twist":"none"}

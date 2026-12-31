@@ -1,0 +1,4 @@
+{"id":"forbidden-art-05","codes":["institution","destroy+hide","make","omen","find.evidence+persuade","deceive","institution+attempt.win","fight+arrive","tell.confess","give","find.thing+loss"],"ending":"win","twist":"none"}
+{"id":"forbidden-art-10","codes":["find.thing+give","bargain","tell.explain","find.truth","institution","death+tell.explain","make","escape","travel","arrive","teach+settle"],"ending":"win","twist":"none"}
+{"id":"forbidden-art-15","codes":["institution","make","tell.explain","find.thing","punish+destroy","search","find.truth","find.truth","tell.explain+capture","teach+deceive","deceive+gain"],"ending":"win.cost","twist":"fake"}
+{"id":"forbidden-art-20","codes":["other: someone is publicly mocked","institution+destroy","hide","bargain","find.evidence","mistake+accuse","interrupt","tell.explain","persuade","make","institution+settle"],"ending":"better","twist":"none"}

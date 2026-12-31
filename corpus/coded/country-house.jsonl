@@ -1,0 +1,4 @@
+{"id":"country-house-05","codes":["accuse","death","find.evidence","find.evidence","tell.explain","find.truth","capture+find.evidence","tell.confess+punish","tell.explain","find.truth","expose"],"ending":"win","twist":"plan"}
+{"id":"country-house-10","codes":["death.found","threaten","persuade","refuse","tell.explain","find.evidence","deceive","find.truth","sacrifice+refuse","hide+deceive","gain+settle"],"ending":"win","twist":"none"}
+{"id":"country-house-15","codes":["arrive","find.evidence","persuade+give","death.found","deceive","find.evidence","find.truth","tell.explain","contact","fight+death","escape+find.truth"],"ending":"open","twist":"identity"}
+{"id":"country-house-20","codes":["persuade","death","undertake","find.evidence","tell.explain","find.evidence","find.truth","tell.explain","tell.explain","escape","bargain+hide"],"ending":"mixed","twist":"culprit"}

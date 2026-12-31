@@ -1,0 +1,4 @@
+{"id":"medical-thriller-05","codes":["undertake+recover","find.evidence+deceive","find.evidence","find.evidence","tell.confess","find.evidence","find.truth","threaten","attempt.win","tell.confess+expose","gain+settle"],"ending":"win.cost","twist":"self"}
+{"id":"medical-thriller-10","codes":["find.person","institution","obstacle","find.truth","tell.explain","illness+institution","tell.explain","tell.explain","bargain","give","arrive+settle"],"ending":"win","twist":"none"}
+{"id":"medical-thriller-15","codes":["death","accuse+capture","tell.explain","threaten","search+illness","find.truth","find.truth","obstacle","give+deceive","kill","protect"],"ending":"win.cost","twist":"culprit"}
+{"id":"medical-thriller-20","codes":["recover","gain+bargain","tell.explain","omen","find.truth","hide","find.truth","expose+punish","tell.confess+punish","undertake","death"],"ending":"lose","twist":"identity"}
