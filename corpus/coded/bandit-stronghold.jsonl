@@ -1,0 +1,4 @@
+{"id":"bandit-stronghold-05","codes":["everyday","obstacle","everyday","deceive+recruit","fight+find.truth","fight","give","find.truth","steal","institution","gain"],"ending":"win","twist":"none"}
+{"id":"bandit-stronghold-10","codes":["escape+undertake","find.truth","hide","find.truth","fight+kill","tell.explain","gain","leave","arrive","bargain","gain+find.truth"],"ending":"win","twist":"identity"}
+{"id":"bandit-stronghold-15","codes":["everyday","everyday","arrive","find.truth+betray","tell.explain+teach","protect","find.truth","threaten","sacrifice","arrive","loss+undertake"],"ending":"win.cost","twist":"none"}
+{"id":"bandit-stronghold-20","codes":["steal+mistake","bargain","other: answers a grim test with a joke","gain","threaten","escape+mistake","teach","arrive+kill","escape+attempt.fail","capture+deceive","gain+steal"],"ending":"win","twist":"none"}

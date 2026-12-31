@@ -1,0 +1,4 @@
+{"id":"village-mystery-05","codes":["death.found","accuse","find.evidence","find.evidence","find.evidence","tell.confess+deceive","find.truth","find.evidence","find.truth+escape","capture","punish"],"ending":"win","twist":"culprit"}
+{"id":"village-mystery-10","codes":["arrive","hide","death.found","expose+capture","tell.confess","find.evidence","find.truth","tell.explain","find.evidence","find.truth","institution+persuade"],"ending":"win","twist":"culprit"}
+{"id":"village-mystery-15","codes":["omen","death.found","find.evidence","find.truth","persuade","find.evidence","tell.confess","persuade","interrupt","tell.explain","punish+settle"],"ending":"win","twist":"other: ghosts and an accident were smugglers and a murder"}
+{"id":"village-mystery-20","codes":["death.found","find.evidence","find.evidence","deceive","mistake","tell.explain","find.evidence","tell.confess+confront","search","tell.confess","hide+deceive"],"ending":"better","twist":"culprit"}

@@ -1,0 +1,4 @@
+{"id":"whistleblowing-nurse-05","codes":["find.evidence","tell.explain","death","find.truth","steal","tell.explain","uprising","punish","attempt.fail","give"],"ending":"mixed","twist":"none"}
+{"id":"whistleblowing-nurse-10","codes":["mistake","illness+deceive","find.truth","threaten","protect","tell.confess","quarrel+persuade","punish","expose","institution+punish","reconcile"],"ending":"win.cost","twist":"none"}
+{"id":"whistleblowing-nurse-15","codes":["find.evidence","tell.explain","find.truth+deceive","death","find.truth","expose","expose","everyday","leave","gain+obstacle"],"ending":"open","twist":"motive"}
+{"id":"whistleblowing-nurse-20","codes":["everyday","gain","find.truth","refuse","hide","refuse","illness+deceive","expose","resolve","punish+recover","quarrel+reconcile"],"ending":"win.cost","twist":"none"}

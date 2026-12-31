@@ -1,0 +1,4 @@
+{"id":"paranoid-thriller-05","codes":["illness+overhear","disbelieve","tell.warn","find.evidence+recover","find.truth","escape+attempt.fail","arrive","deceive","attempt.win","expose","punish+protect"],"ending":"win","twist":"ally"}
+{"id":"paranoid-thriller-10","codes":["vanish","deceive","hide","deceive","find.evidence","threaten","tell.explain","find.truth","threaten","deceive+sacrifice","expose"],"ending":"win.cost","twist":"ally"}
+{"id":"paranoid-thriller-15","codes":["everyday","arrive","find.evidence","tell.explain+unrestrained","accuse","capture","steal+find.truth","find.truth","protect+escape","protect","capture+punish"],"ending":"win.cost","twist":"ally"}
+{"id":"paranoid-thriller-20","codes":["find.evidence","find.evidence","obstacle","disbelieve","find.person","find.evidence","threaten","disguise","attempt.fail","confront","expose+uprising"],"ending":"win","twist":"none"}
