@@ -1,0 +1,4 @@
+{"id":"deal-with-death-05","codes":["hide","contact","bargain","kill","death+recover","obstacle","kill","attempt.fail","leave+sacrifice","settle"],"ending":"win.cost","twist":"rule"}
+{"id":"deal-with-death-10","codes":["give+gain","tell.explain","gain","illness","deceive","death+threaten","persuade+tell.explain","disaster","attempt.win","give+omen","give+punish"],"ending":"better","twist":"none"}
+{"id":"deal-with-death-15","codes":["love.declare+find.truth","everyday","bargain","bargain","omen+loss","threaten","obstacle","find.person","birth+escape","settle"],"ending":"win","twist":"none"}
+{"id":"deal-with-death-20","codes":["disaster+ritual","bargain","plan","hide","persuade","fight","tell.explain","bargain","transform","death+punish"],"ending":"win.cost","twist":"none"}

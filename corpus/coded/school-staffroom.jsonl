@@ -1,0 +1,4 @@
+{"id":"school-staffroom-05","codes":["accuse","accuse","institution","accuse","punish","find.evidence","find.truth","tell.confess","expose","punish","leave+uprising"],"ending":"mixed","twist":"culprit"}
+{"id":"school-staffroom-10","codes":["institution","tell.explain","bargain","expose","punish","accuse+tell.explain","find.truth","give","arrive","give+hide"],"ending":"mixed","twist":"enemy"}
+{"id":"school-staffroom-15","codes":["persuade","expose","institution","deceive","quarrel","search","deceive+resolve","tell.confess+tell.explain","punish+deceive","expose+reconcile"],"ending":"better","twist":"none"}
+{"id":"school-staffroom-20","codes":["institution","hide","persuade","obstacle","deceive","protect","interrupt","illness","expose","loss+punish"],"ending":"lose","twist":"none"}

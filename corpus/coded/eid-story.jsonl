@@ -1,0 +1,4 @@
+{"id":"eid-story-05","codes":["obstacle","recruit","attempt.fail+recruit","persuade","tell.explain","make+hide","find.truth","loss+confront","apologise","resolve","settle"],"ending":"win","twist":"none"}
+{"id":"eid-story-10","codes":["steal","threaten","find.evidence","capture","find.truth","steal","steal+deceive","make","expose","punish","steal"],"ending":"win","twist":"culprit"}
+{"id":"eid-story-15","codes":["undertake","persuade+tell.warn","deceive","obstacle","capture+mistake","find.evidence","escape+steal","obstacle","find.thing","ritual+reconcile","death.found+ritual"],"ending":"win","twist":"none"}
+{"id":"eid-story-20","codes":["everyday","ritual","disaster","obstacle","sacrifice","everyday","persuade","contact","protect","ritual+give","arrive"],"ending":"win","twist":"none"}
