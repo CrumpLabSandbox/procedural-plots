@@ -1,0 +1,4 @@
+{"id":"occult-horror-05","codes":["arrive","tell.explain","arrive","transform","omen","tell.explain","capture","destroy","recover+death","settle"],"ending":"win.cost","twist":"none"}
+{"id":"occult-horror-10","codes":["arrive","tell.explain","recover","tell.explain","omen","tell.explain","plan+steal","resolve","kill+transform","undertake"],"ending":"lose","twist":"identity"}
+{"id":"occult-horror-15","codes":["undertake","omen","find.evidence","tell.explain","refuse+fight","deceive","transform","contact","kill+leave","institution+recover"],"ending":"win","twist":"enemy"}
+{"id":"occult-horror-20","codes":["find.evidence","find.truth","tell.explain","find.truth","illness+bargain","find.truth","sacrifice","obstacle","give","kill","recover+settle"],"ending":"win","twist":"rule"}

@@ -1,0 +1,4 @@
+{"id":"lighthouse-adventure-05","codes":["undertake","find.thing","obstacle","capture+threaten","find.thing","find.truth","deceive","attempt.win+bargain","obstacle","make+give"],"ending":"win","twist":"other: the treasure is lost pilot charts, not gold"}
+{"id":"lighthouse-adventure-10","codes":["illness","contact","obstacle","undertake","attempt.fail","attempt.win","arrive+accident","make+travel","arrive","recover+punish"],"ending":"win","twist":"none"}
+{"id":"lighthouse-adventure-15","codes":["find.evidence","mistake+find.person","tell.explain","tell.explain","find.truth","recruit","capture","escape","deceive","death","deceive+give"],"ending":"win.cost","twist":"motive"}
+{"id":"lighthouse-adventure-20","codes":["everyday","persuade","teach","arrive","threaten","uprising+capture","plan","attempt.win","escape","capture","leave"],"ending":"win","twist":"none"}
