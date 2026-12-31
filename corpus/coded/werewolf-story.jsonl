@@ -1,0 +1,4 @@
+{"id":"werewolf-story-05","codes":["bargain","everyday","love.declare","death.found+search","mistake","tell.confess","find.truth","tell.confess+sacrifice","omen","omen"],"ending":"lose","twist":"rule"}
+{"id":"werewolf-story-10","codes":["transform","disguise","attempt.win+gain","plan","steal","find.person","attempt.fail","tell.confess","persuade","attempt.win"],"ending":"better","twist":"none"}
+{"id":"werewolf-story-15","codes":["tell.explain","undertake","tell.explain","recruit+find.evidence","kill+accuse","find.evidence","find.truth","find.person+bargain","refuse+attempt.win","punish"],"ending":"win","twist":"alive"}
+{"id":"werewolf-story-20","codes":["bargain","find.evidence","bond","find.evidence","resolve+tell.warn","tell.explain","find.truth","arrive+destroy","transform+kill","obstacle","kill+leave"],"ending":"lose","twist":"culprit"}

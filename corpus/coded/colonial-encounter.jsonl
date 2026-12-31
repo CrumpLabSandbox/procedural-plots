@@ -1,0 +1,4 @@
+{"id":"colonial-encounter-05","codes":["undertake","overhear","tell.explain","find.evidence","hide+persuade","institution+attempt.fail","capture+betray","deceive+punish","make","settle"],"ending":"win","twist":"none"}
+{"id":"colonial-encounter-10","codes":["undertake","bond","arrive+bargain","betray","persuade","betray+hide","capture","destroy","escape+death","settle"],"ending":"win.cost","twist":"none"}
+{"id":"colonial-encounter-15","codes":["arrive","quarrel","disaster","persuade","refuse","find.truth+hide","capture+bargain","accuse","bargain","leave+give"],"ending":"win","twist":"none"}
+{"id":"colonial-encounter-20","codes":["institution","mistake","kill","persuade","tell.explain","deceive","destroy","escape+capture","punish","leave+give"],"ending":"win.cost","twist":"none"}

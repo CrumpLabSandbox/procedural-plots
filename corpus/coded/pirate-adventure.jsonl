@@ -1,0 +1,4 @@
+{"id":"pirate-adventure-05","codes":["mistake","mistake","everyday","escape","arrive","capture+attempt.fail","tell.explain","obstacle","apologise+attempt.win","gain"],"ending":"win","twist":"none"}
+{"id":"pirate-adventure-10","codes":["kill","find.person+protect","plan","uprising","refuse","gain","recruit","arrive","fight","punish+death","make"],"ending":"lose","twist":"none"}
+{"id":"pirate-adventure-15","codes":["undertake","steal","arrive+find.evidence","undertake","betray+capture","attempt.fail+capture","deceive+escape","interrupt+persuade","resolve","escape","gain"],"ending":"win","twist":"none"}
+{"id":"pirate-adventure-20","codes":["death","recruit+disguise","mistake","attempt.win","resolve","find.truth","resolve","bargain","betray","expose","punish+death"],"ending":"lose","twist":"none"}
