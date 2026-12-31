@@ -1,0 +1,4 @@
+{"id":"survival-after-collapse-05","codes":["everyday","death","find.evidence+tell.warn","persuade","mistake+fight","accident","tell.explain","make","disaster+attempt.win","death+tell.warn","make+bond"],"ending":"win.cost","twist":"none"}
+{"id":"survival-after-collapse-10","codes":["disaster+arrive","bargain","undertake","find.truth+tell.explain","steal+fight","expose+recover","punish","disaster+find.thing","sacrifice","sacrifice+death","gain"],"ending":"win.cost","twist":"none"}
+{"id":"survival-after-collapse-15","codes":["betray","sacrifice","find.truth","tell.explain","death+threaten","bargain","teach","expose","attempt.win+fight","gain+give","resolve"],"ending":"win.cost","twist":"fake"}
+{"id":"survival-after-collapse-20","codes":["disaster","everyday","obstacle+tell.warn","bargain","teach","punish","death","refuse+threaten","protect","attempt.fail+give","contact"],"ending":"better","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"train-crash-05","codes":["other: takes a dangerous risk to save money","disaster","disaster","protect","protect","death+sacrifice","ritual","bargain","expose","leave+ritual"],"ending":"mixed","twist":"none"}
+{"id":"train-crash-10","codes":["tell.warn+travel","disaster","disaster","disaster","tell.warn+mistake","tell.warn","disbelieve","protect","death","apologise","tell.confess+make"],"ending":"win.cost","twist":"none"}
+{"id":"train-crash-15","codes":["tell.warn","punish","disaster","undertake","find.person","deceive","find.truth","expose","tell.confess+death","gain+make"],"ending":"win.cost","twist":"none"}
+{"id":"train-crash-20","codes":["disaster","protect","find.truth+hide","expose+overhear","death+unrestrained","undertake","attempt.fail","attempt.win","obstacle","escape","illness+gain"],"ending":"win.cost","twist":"none"}

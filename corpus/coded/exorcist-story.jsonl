@@ -1,0 +1,4 @@
+{"id":"exorcist-story-05","codes":["omen+hide","recruit","contact+refuse","tell.explain","omen+disbelieve","bargain","deceive","death+omen","settle","leave+omen"],"ending":"win","twist":"none"}
+{"id":"exorcist-story-10","codes":["persuade+omen","recruit","attempt.fail+omen","find.evidence","find.truth","omen+tell.explain","find.person","reconcile","birth","gain"],"ending":"win","twist":"none"}
+{"id":"exorcist-story-15","codes":["omen","attempt.fail","omen","recruit","tell.explain","arrive+threaten","find.thing","attempt.win","recover","institution+gain","love.declare+reconcile"],"ending":"win","twist":"none"}
+{"id":"exorcist-story-20","codes":["omen","find.truth","tell.warn","tell.explain","attempt.fail+fight","make","ritual","recover","destroy","loss+gain"],"ending":"win","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"family-reunion-05","codes":["ritual","return.dead","deceive","confront","find.evidence","tell.confess","refuse","confront","punish+leave"],"ending":"mixed","twist":"plan"}
+{"id":"family-reunion-10","codes":["arrive","tell.warn","persuade","find.truth","tell.confess","ritual+confront","tell.confess","sacrifice","settle"],"ending":"better","twist":"none"}
+{"id":"family-reunion-15","codes":["recruit+disguise","plan","deceive","attempt.win","give","refuse","expose","tell.explain","confront+leave","gain"],"ending":"better","twist":"known"}
+{"id":"family-reunion-20","codes":["ritual","plan","ritual+quarrel","quarrel","persuade","tell.explain","unrestrained","attempt.fail+ritual","reconcile+ritual"],"ending":"better","twist":"none"}
