@@ -1,0 +1,4 @@
+{"id":"diplomatic-crisis-05","codes":["death","tell.explain","institution","disguise","find.truth","tell.explain","deceive","find.truth+deceive","institution","gain"],"ending":"win","twist":"other: the forged illness turns out to be real"}
+{"id":"diplomatic-crisis-10","codes":["threaten","find.truth","institution+hide","find.evidence","everyday","persuade","tell.explain","mistake","expose","bargain","punish"],"ending":"win.cost","twist":"none"}
+{"id":"diplomatic-crisis-15","codes":["institution","refuse+travel","deceive","threaten","bargain","resolve","steal","hide+find.truth","mistake+institution","find.truth+disaster","hide+death"],"ending":"mixed","twist":"none"}
+{"id":"diplomatic-crisis-20","codes":["arrive","institution","find.truth","mistake","bargain","obstacle","find.truth","expose","resolve","find.truth","institution+gain"],"ending":"win","twist":"identity"}

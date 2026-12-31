@@ -1,0 +1,4 @@
+{"id":"football-story-05","codes":["gain","attempt.win","gain","attempt.win","refuse","betray","give","expose+overhear","uprising","attempt.win+reconcile"],"ending":"win","twist":"none"}
+{"id":"football-story-10","codes":["bargain","uprising","persuade","attempt.win+loss","find.truth","disbelieve","uprising+tell.explain","loss","make","refuse"],"ending":"better","twist":"none"}
+{"id":"football-story-15","codes":["recruit","bond","give+disguise","capture+leave","bargain","threaten","protect+punish","gain+leave","attempt.fail","give"],"ending":"mixed","twist":"other: the unanswered letters had all been read"}
+{"id":"football-story-20","codes":["disguise","threaten","persuade","refuse+leave","tell.confess","mistake","protect","bond","tell.confess","reconcile"],"ending":"win.cost","twist":"enemy"}

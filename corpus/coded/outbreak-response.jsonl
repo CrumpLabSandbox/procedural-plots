@@ -1,0 +1,4 @@
+{"id":"outbreak-response-05","codes":["illness","find.evidence","illness","find.truth","bargain","deceive+illness","find.truth","expose+quarrel","punish","illness","reconcile+tell.explain"],"ending":"win.cost","twist":"ally"}
+{"id":"outbreak-response-10","codes":["illness","find.truth","give","obstacle","travel","recover+hide","find.truth","accuse","find.truth","reconcile+ritual"],"ending":"win","twist":"nothing"}
+{"id":"outbreak-response-15","codes":["illness","refuse","illness+institution","find.truth","find.truth","obstacle","tell.confess+travel","protect","sacrifice","recover+loss","make+punish"],"ending":"win.cost","twist":"none"}
+{"id":"outbreak-response-20","codes":["arrive","find.evidence","tell.explain","institution","punish","fight","refuse","expose","gain","illness","bond"],"ending":"win.cost","twist":"none"}

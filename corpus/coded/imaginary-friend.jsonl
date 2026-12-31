@@ -1,0 +1,4 @@
+{"id":"imaginary-friend-05","codes":["give","omen","omen+give","obstacle","accident","quarrel","persuade","attempt.fail","institution","gain","bond"],"ending":"win","twist":"none"}
+{"id":"imaginary-friend-10","codes":["make","make","ritual","omen","bond","refuse","quarrel","sacrifice","leave","leave+give","leave+ritual"],"ending":"better","twist":"none"}
+{"id":"imaginary-friend-15","codes":["tell.explain","tell.explain","other: envies a robot its imaginary friend","obstacle","institution","deceive","attempt.fail","tell.confess","tell.confess","protect+institution","bond"],"ending":"win","twist":"none"}
+{"id":"imaginary-friend-20","codes":["deceive","gain+deceive","disguise+gain","mistake","deceive","mistake","expose","obstacle","persuade","attempt.win","arrive+give"],"ending":"better","twist":"none"}
