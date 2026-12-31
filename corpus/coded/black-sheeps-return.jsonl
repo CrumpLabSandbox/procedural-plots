@@ -1,0 +1,4 @@
+{"id": "black-sheeps-return-05", "codes": ["arrive", "bargain", "bond", "gain", "quarrel", "interrupt", "fight+accident", "protect", "leave", "settle"], "ending": "better", "twist": "none"}
+{"id": "black-sheeps-return-10", "codes": ["arrive+disaster", "capture", "quarrel", "tell.explain+give", "tell.confess", "tell.explain", "illness+tell.explain", "obstacle", "sacrifice+death", "ritual+reconcile"], "ending": "win.cost", "twist": "motive"}
+{"id": "black-sheeps-return-15", "codes": ["arrive", "bargain", "quarrel", "accuse", "apologise", "destroy", "tell.confess", "leave", "protect", "reconcile"], "ending": "mixed", "twist": "none"}
+{"id": "black-sheeps-return-20", "codes": ["arrive+apologise", "persuade", "apologise", "give", "tell.explain", "refuse", "protect", "loss", "apologise", "refuse"], "ending": "open", "twist": "none"}

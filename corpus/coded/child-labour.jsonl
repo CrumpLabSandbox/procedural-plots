@@ -1,0 +1,4 @@
+{"id":"child-labour-05","codes":["bargain","accident","bargain","bargain","disguise","threaten","escape+protect","escape+steal","settle+gain"],"ending":"win","twist":"none"}
+{"id":"child-labour-10","codes":["bargain","tell.explain","find.truth","contact","attempt.fail+find.truth","punish","escape","protect+institution","loss","search","find.evidence"],"ending":"open","twist":"none"}
+{"id":"child-labour-15","codes":["loss+institution","illness","bargain","steal","accuse","bargain+betray","punish+death","gain","punish","gain"],"ending":"win.cost","twist":"none"}
+{"id":"child-labour-20","codes":["leave","everyday","teach","deceive","deceive","punish","expose","punish","protect","arrive+hide"],"ending":"win","twist":"none"}

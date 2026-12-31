@@ -1,0 +1,4 @@
+{"id": "asylum-seeker-05", "codes": ["deceive", "plan", "bargain", "attempt.win", "institution", "persuade+refuse", "find.evidence", "confront+tell.confess", "make", "gain+punish"], "ending": "better", "twist": "none"}
+{"id": "asylum-seeker-10", "codes": ["undertake", "attempt.win", "recruit+disguise", "mistake", "expose+punish", "institution", "escape+capture", "uprising", "gain", "punish+gain"], "ending": "mixed", "twist": "none"}
+{"id": "asylum-seeker-15", "codes": ["protect+gain", "other: rescuer used as a campaign emblem", "gain", "persuade+refuse", "everyday", "institution", "refuse", "quarrel", "punish", "protect"], "ending": "mixed", "twist": "none"}
+{"id": "asylum-seeker-20", "codes": ["escape", "institution", "arrive", "tell.explain", "tell.confess", "hide", "tell.explain", "hide", "sacrifice", "give+find.truth"], "ending": "win.cost", "twist": "culprit"}

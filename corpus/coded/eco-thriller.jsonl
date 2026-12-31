@@ -1,0 +1,4 @@
+{"id":"eco-thriller-05","codes":["find.thing","tell.explain","plan+death.found","find.truth","recruit","find.thing","capture+expose","protect","obstacle","protect+escape","escape"],"ending":"mixed","twist":"none"}
+{"id":"eco-thriller-10","codes":["undertake","find.evidence","find.truth","tell.warn","bargain","expose","punish+disaster","protect","disaster","sacrifice+death","escape"],"ending":"win.cost","twist":"none"}
+{"id":"eco-thriller-15","codes":["death.found","find.evidence","find.truth","bargain","destroy","plan","find.evidence","fight+destroy","steal","institution+punish","give"],"ending":"win.cost","twist":"none"}
+{"id":"eco-thriller-20","codes":["institution","tell.explain","deceive","threaten","undertake","accuse","expose","obstacle","attempt.win+destroy","disaster","loss+give"],"ending":"win.cost","twist":"none"}

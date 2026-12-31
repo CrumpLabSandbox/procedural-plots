@@ -1,0 +1,4 @@
+{"id": "walking-journey-05", "codes": ["undertake+punish", "tell.explain", "tell.explain", "recruit", "death.found+grieve", "give", "arrive", "gain+travel", "travel"], "ending": "mixed", "twist": "none"}
+{"id": "walking-journey-10", "codes": ["leave", "arrive", "recruit", "mistake", "disguise", "search", "protect", "arrive+loss", "death", "persuade", "undertake"], "ending": "better", "twist": "none"}
+{"id": "walking-journey-15", "codes": ["leave", "gain", "travel", "betray", "obstacle+escape", "protect", "bargain", "loss", "give+make", "arrive"], "ending": "better", "twist": "none"}
+{"id": "walking-journey-20", "codes": ["obstacle", "obstacle", "persuade", "deceive", "refuse", "birth", "birth", "make", "give", "settle"], "ending": "better", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "gothic-mystery-05", "codes": ["arrive+death.found", "recruit", "find.evidence", "find.thing", "find.truth", "death.found+hide", "tell.confess", "tell.explain", "find.truth", "punish+hide"], "ending": "win", "twist": "identity"}
+{"id": "gothic-mystery-10", "codes": ["find.evidence", "return.dead", "disbelieve", "tell.explain", "find.evidence", "tell.explain", "find.person", "find.truth", "expose", "punish"], "ending": "win", "twist": "identity"}
+{"id": "gothic-mystery-15", "codes": ["arrive", "tell.explain", "find.evidence", "find.evidence", "find.evidence", "tell.confess", "tell.explain", "tell.confess", "find.truth", "grieve"], "ending": "lose", "twist": "self"}
+{"id": "gothic-mystery-20", "codes": ["find.evidence", "vanish+disbelieve", "deceive", "find.evidence", "find.evidence", "confront+deceive", "find.truth", "find.truth", "bargain+mistake", "deceive", "punish"], "ending": "win", "twist": "culprit"}

@@ -1,0 +1,4 @@
+{"id": "clinical-trial-05", "codes": ["undertake", "undertake", "refuse", "attempt.win", "illness", "confront", "leave", "persuade+tell.explain", "resolve", "reconcile+grieve", "institution"], "ending": "mixed", "twist": "rule"}
+{"id": "clinical-trial-10", "codes": ["undertake", "institution", "illness", "refuse", "destroy", "capture", "find.truth", "make+obstacle", "sacrifice", "death.found", "institution"], "ending": "win.cost", "twist": "none"}
+{"id": "clinical-trial-15", "codes": ["everyday", "find.evidence", "deceive", "tell.explain", "find.truth", "illness", "protect", "expose", "punish", "institution", "recover"], "ending": "win.cost", "twist": "none"}
+{"id": "clinical-trial-20", "codes": ["undertake", "bargain", "accident+hide", "recover", "find.evidence", "bargain", "transform", "gain", "find.truth", "leave", "destroy+settle"], "ending": "lose", "twist": "rule"}

@@ -1,0 +1,4 @@
+{"id": "referendum-story-05", "codes": ["undertake", "institution", "undertake", "institution", "quarrel", "tell.explain", "vanish+find.person", "illness", "institution", "find.truth", "gain"], "ending": "win", "twist": "rule"}
+{"id": "referendum-story-10", "codes": ["undertake", "everyday", "undertake", "persuade", "tell.explain", "bond+hide", "institution", "accident", "persuade", "tell.confess", "institution+refuse"], "ending": "lose", "twist": "none"}
+{"id": "referendum-story-15", "codes": ["institution", "tell.warn", "plan", "travel", "persuade", "accident", "institution+grieve", "tell.confess", "undertake", "institution", "give+leave"], "ending": "win", "twist": "none"}
+{"id": "referendum-story-20", "codes": ["institution", "everyday", "persuade", "persuade", "refuse+destroy", "undertake", "persuade", "institution", "leave", "disaster", "recruit"], "ending": "win", "twist": "none"}

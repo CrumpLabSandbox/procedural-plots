@@ -1,0 +1,4 @@
+{"id": "carnival-story-05", "codes": ["everyday", "persuade+refuse", "teach", "attempt.win", "interrupt+refuse", "obstacle", "attempt.fail", "undertake", "attempt.win", "loss+gain"], "ending": "win", "twist": "none"}
+{"id": "carnival-story-10", "codes": ["death.found", "obstacle", "find.evidence+refuse", "persuade", "disguise", "find.evidence", "find.truth", "interrupt", "tell.confess", "gain+give"], "ending": "win", "twist": "culprit"}
+{"id": "carnival-story-15", "codes": ["gain", "find.evidence", "search", "tell.explain", "hide", "find.truth", "deceive", "attempt.fail", "tell.confess", "capture+escape"], "ending": "win", "twist": "culprit"}
+{"id": "carnival-story-20", "codes": ["everyday", "everyday", "deceive", "plan", "disguise", "mistake", "unrestrained", "find.truth+deceive", "destroy", "resolve"], "ending": "reversal", "twist": "none"}

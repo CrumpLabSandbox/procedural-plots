@@ -1,0 +1,4 @@
+{"id": "tiny-people-05", "codes": ["everyday", "tell.warn", "undertake", "teach", "mistake", "accident", "protect", "attempt.win", "mistake", "gain"], "ending": "win", "twist": "none"}
+{"id": "tiny-people-10", "codes": ["destroy", "refuse", "find.thing", "persuade", "refuse", "protect", "travel", "death", "destroy", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "tiny-people-15", "codes": ["transform", "tell.explain", "make", "deceive", "capture", "find.person", "persuade", "bond", "vanish", "settle"], "ending": "better", "twist": "none"}
+{"id": "tiny-people-20", "codes": ["make", "transform", "undertake", "make+accident", "mistake", "protect", "other: a man puts his error right without noticing who showed him", "accident", "grieve+find.person", "recover"], "ending": "win", "twist": "none"}

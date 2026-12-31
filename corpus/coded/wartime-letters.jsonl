@@ -1,0 +1,4 @@
+{"id": "wartime-letters-05", "codes": ["contact", "tell.explain", "search", "find.evidence", "undertake", "find.person+protect", "threaten", "hide", "arrive"], "ending": "win.cost", "twist": "none"}
+{"id": "wartime-letters-10", "codes": ["contact", "find.truth", "give", "persuade", "make", "punish+hide", "refuse", "persuade", "resolve+teach", "arrive+give"], "ending": "better", "twist": "none"}
+{"id": "wartime-letters-15", "codes": ["contact", "tell.confess", "tell.explain", "tell.confess", "refuse", "accident", "mistake", "confront", "leave"], "ending": "win", "twist": "none"}
+{"id": "wartime-letters-20", "codes": ["contact+bond", "bond", "tell.explain", "disbelieve+punish", "plan", "obstacle", "disaster+death", "deceive", "expose+punish", "bond"], "ending": "win.cost", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id":"female-warrior-05","codes":["hide","teach+deceive","bargain","expose","leave","undertake","refuse","attempt.win+fight","gain","death+arrive"],"ending":"win","twist":"none"}
+{"id":"female-warrior-10","codes":["undertake","interrupt+fight","give+protect","mistake","attempt.fail","death+capture","sacrifice+give","protect+fight","sacrifice+death","escape+punish"],"ending":"mixed","twist":"none"}
+{"id":"female-warrior-15","codes":["bargain","undertake","tell.warn","find.truth","deceive","persuade","threaten+deceive","threaten+gain","escape+destroy","death.found+protect"],"ending":"better","twist":"rule"}
+{"id":"female-warrior-20","codes":["fight+arrive","fight+bond","tell.explain","bargain","capture","attempt.fail","bargain","fight+kill","attempt.win+leave","settle"],"ending":"win.cost","twist":"none"}

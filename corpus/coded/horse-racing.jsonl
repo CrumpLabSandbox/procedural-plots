@@ -1,0 +1,4 @@
+{"id": "horse-racing-05", "codes": ["bargain", "tell.explain", "attempt.fail", "find.truth", "find.truth", "resolve", "tell.warn", "expose", "loss", "loss+leave"], "ending": "lose", "twist": "identity"}
+{"id": "horse-racing-10", "codes": ["obstacle", "bargain", "undertake", "recruit", "teach", "obstacle", "obstacle", "accident", "reconcile", "institution"], "ending": "win", "twist": "none"}
+{"id": "horse-racing-15", "codes": ["undertake", "undertake", "tell.warn", "bond+plan", "plan", "institution", "deceive", "attempt.win+punish", "give", "punish+settle"], "ending": "better", "twist": "none"}
+{"id": "horse-racing-20", "codes": ["undertake", "refuse", "tell.confess", "find.thing", "disguise", "illness", "protect", "attempt.win", "punish+uprising", "gain"], "ending": "win", "twist": "none"}

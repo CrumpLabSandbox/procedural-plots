@@ -1,0 +1,4 @@
+{"id": "rabbis-story-05", "codes": ["omen", "search", "tell.explain", "search+fight", "accuse", "find.truth", "give", "find.truth", "give", "attempt.win+leave"], "ending": "win", "twist": "identity"}
+{"id": "rabbis-story-10", "codes": ["find.truth", "hide", "mistake", "mistake+persuade", "find.truth", "tell.explain", "apologise", "steal", "tell.confess", "ritual", "attempt.win"], "ending": "better", "twist": "none"}
+{"id": "rabbis-story-15", "codes": ["persuade", "refuse", "institution", "illness", "sacrifice", "institution", "institution", "protect", "uprising", "gain"], "ending": "win", "twist": "none"}
+{"id": "rabbis-story-20", "codes": ["persuade", "obstacle", "plan", "teach", "find.truth", "illness", "give", "ritual", "gain+give", "settle"], "ending": "win.cost", "twist": "none"}

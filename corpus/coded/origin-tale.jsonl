@@ -1,0 +1,4 @@
+{"id": "origin-tale-05", "codes": ["everyday", "transform", "bargain", "tell.warn", "grieve+transform", "unrestrained", "death", "transform", "bond+death", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "origin-tale-10", "codes": ["everyday", "give", "undertake", "tell.warn", "accident", "unrestrained", "unrestrained", "unrestrained", "reconcile", "give"], "ending": "win", "twist": "none"}
+{"id": "origin-tale-15", "codes": ["attempt.fail", "tell.explain", "sacrifice", "attempt.win+loss", "destroy", "omen", "leave", "death+ritual", "transform", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "origin-tale-20", "codes": ["refuse", "persuade", "refuse", "quarrel+disaster", "undertake", "transform", "sacrifice", "leave", "everyday", "settle"], "ending": "win.cost", "twist": "none"}

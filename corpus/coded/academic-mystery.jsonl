@@ -1,0 +1,4 @@
+{"id":"academic-mystery-05","codes":["find.evidence","tell.explain","vanish","deceive+punish","search","find.truth","tell.explain","find.truth","confront","tell.confess","grieve"],"ending":"win","twist":"identity"}
+{"id":"academic-mystery-10","codes":["accuse","undertake","find.evidence","tell.warn","death.found","find.evidence","find.truth","expose+refuse","institution+hide","escape+punish"],"ending":"win.cost","twist":"culprit"}
+{"id":"academic-mystery-15","codes":["death.found","find.evidence","accuse","tell.explain","obstacle","tell.explain+arrive","find.evidence","find.truth","find.truth","tell.confess+give"],"ending":"mixed","twist":"self"}
+{"id":"academic-mystery-20","codes":["other: someone anonymously solves problems set for others","deceive+gain","find.truth","other: an anonymous scholar corrects a superior's error","institution","search","find.truth","tell.explain","punish+expose","undertake","attempt.win+arrive"],"ending":"win","twist":"identity"}

@@ -1,0 +1,4 @@
+{"id":"day-of-the-dead-05","codes":["arrive","ritual+persuade","omen","tell.explain","omen","deceive","institution","disaster","death.found","ritual"],"ending":"mixed","twist":"none"}
+{"id":"day-of-the-dead-10","codes":["ritual","obstacle","tell.warn","refuse","accident","search","tell.explain","give","bond","punish","ritual"],"ending":"win","twist":"none"}
+{"id":"day-of-the-dead-15","codes":["make","mistake","institution+loss","obstacle","overhear","overhear","tell.confess","undertake+resolve","institution+leave","make"],"ending":"better","twist":"none"}
+{"id":"day-of-the-dead-20","codes":["deceive","hide","expose","quarrel","tell.confess","hide","bond","search+bond","ritual","tell.confess"],"ending":"better","twist":"known"}

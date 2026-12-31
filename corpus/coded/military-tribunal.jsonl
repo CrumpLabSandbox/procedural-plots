@@ -1,0 +1,4 @@
+{"id": "military-tribunal-05", "codes": ["institution", "tell.explain", "institution", "tell.explain", "expose", "tell.explain", "find.truth", "search", "tell.explain", "expose", "punish"], "ending": "win.cost", "twist": "motive"}
+{"id": "military-tribunal-10", "codes": ["institution", "threaten", "overhear", "accuse", "deceive", "tell.explain", "tell.confess", "bargain", "tell.confess+punish", "apologise", "tell.confess+leave"], "ending": "win", "twist": "nothing"}
+{"id": "military-tribunal-15", "codes": ["persuade", "tell.warn", "refuse", "find.person+give", "tell.explain", "tell.confess", "tell.confess", "tell.warn", "institution", "leave", "make"], "ending": "better", "twist": "other: the head of the firing squad had run away the same night"}
+{"id": "military-tribunal-20", "codes": ["arrive+omen", "omen", "accuse", "omen", "accuse", "tell.explain", "persuade", "attempt.fail", "tell.explain", "institution", "death.found"], "ending": "lose", "twist": "none"}

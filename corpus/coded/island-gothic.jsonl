@@ -1,0 +1,4 @@
+{"id":"island-gothic-05","codes":["undertake","tell.warn","find.evidence","deceive","find.evidence","find.truth+steal","find.truth","obstacle","destroy+contact","kill","ritual"],"ending":"win","twist":"identity"}
+{"id":"island-gothic-10","codes":["mistake","escape+disguise","disbelieve","recruit","tell.explain","find.truth","disbelieve","kill","protect+expose","punish","confront"],"ending":"win.cost","twist":"self"}
+{"id":"island-gothic-15","codes":["institution","search+hide","tell.explain","refuse","find.evidence","ritual","persuade","omen","death.found","expose+gain"],"ending":"win.cost","twist":"none"}
+{"id":"island-gothic-20","codes":["arrive","persuade","illness","protect","tell.explain","find.evidence","tell.confess","deceive","omen","death.found","settle"],"ending":"win","twist":"none"}
