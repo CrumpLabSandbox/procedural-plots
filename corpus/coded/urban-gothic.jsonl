@@ -1,0 +1,4 @@
+{"id":"urban-gothic-05","codes":["undertake+omen","tell.explain","make+omen","institution","find.thing","find.truth","bargain+betray","destroy","omen","vanish"],"ending":"mixed","twist":"identity"}
+{"id":"urban-gothic-10","codes":["arrive+omen","omen","transform","tell.explain","find.evidence","refuse","make","arrive","teach"],"ending":"win.cost","twist":"none"}
+{"id":"urban-gothic-15","codes":["bargain","transform","find.evidence","resolve","bargain","tell.explain+bargain","tell.confess","attempt.win+transform","death","gain"],"ending":"win","twist":"none"}
+{"id":"urban-gothic-20","codes":["undertake","omen","find.truth","travel","tell.explain","omen","persuade","make","attempt.win+omen","settle+give"],"ending":"win.cost","twist":"identity"}
