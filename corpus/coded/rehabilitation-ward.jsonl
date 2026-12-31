@@ -1,0 +1,4 @@
+{"id":"rehabilitation-ward-05","codes":["obstacle","deceive","obstacle","illness","institution","deceive+illness","find.truth+resolve","leave","make","punish","undertake"],"ending":"better","twist":"self"}
+{"id":"rehabilitation-ward-10","codes":["obstacle","deceive","illness+hide","find.evidence","refuse+hide","search","protect+deceive","persuade","death+hide","punish+hide","expose"],"ending":"better","twist":"none"}
+{"id":"rehabilitation-ward-15","codes":["arrive+deceive","find.truth","tell.warn","deceive","tell.explain","find.truth","interrupt+protect","tell.confess","fight+persuade","tell.confess+punish","tell.explain"],"ending":"better","twist":"self"}
+{"id":"rehabilitation-ward-20","codes":["teach","refuse","protect","deceive","find.truth+deceive","persuade","illness","protect","resolve","punish","settle"],"ending":"better","twist":"none"}

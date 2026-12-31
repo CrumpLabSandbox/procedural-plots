@@ -1,0 +1,4 @@
+{"id":"patent-battle-05","codes":["undertake","persuade","tell.explain","expose","find.truth","institution","find.truth","threaten","bargain","gain","hide"],"ending":"win","twist":"none"}
+{"id":"patent-battle-10","codes":["make","betray+deceive","institution","disguise","find.thing+interrupt","find.truth","give","accuse","expose","gain+loss","arrive"],"ending":"win","twist":"none"}
+{"id":"patent-battle-15","codes":["everyday","find.truth","bargain","punish+bargain","persuade+refuse","illness+accuse","accuse","expose","attempt.win+death","bargain","refuse"],"ending":"win.cost","twist":"none"}
+{"id":"patent-battle-20","codes":["everyday","attempt.win","capture","persuade","deceive","tell.confess","persuade","attempt.win+find.evidence","gain+escape","death.found","undertake"],"ending":"win.cost","twist":"motive"}

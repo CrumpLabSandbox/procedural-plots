@@ -1,0 +1,4 @@
+{"id":"press-freedom-story-05","codes":["tell.explain","expose","search","find.truth","deceive","find.truth","tell.confess","deceive+escape","expose","punish+institution","contact"],"ending":"win.cost","twist":"ally"}
+{"id":"press-freedom-story-10","codes":["expose","accuse+institution","vanish","punish","plan","hide","make","institution+search","find.person+expose","punish","death+gain"],"ending":"win.cost","twist":"none"}
+{"id":"press-freedom-story-15","codes":["everyday","tell.explain","hide","expose","institution","obstacle","illness","persuade","protect","institution+loss","recover+quarrel"],"ending":"mixed","twist":"none"}
+{"id":"press-freedom-story-20","codes":["expose","persuade","deceive+expose","bargain","bargain+punish","make+expose","tell.explain","hide+uprising","accuse","find.truth","gain+give"],"ending":"win","twist":"none"}
