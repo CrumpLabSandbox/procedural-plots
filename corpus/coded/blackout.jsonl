@@ -1,0 +1,4 @@
+{"id":"blackout-05","codes":["disaster","obstacle","refuse","capture","undertake","attempt.win","persuade","fight+protect","interrupt","punish+leave","punish+bond"],"ending":"win.cost","twist":"none"}
+{"id":"blackout-10","codes":["disaster","undertake","find.truth","protect","obstacle","deceive","protect","disaster+escape","recover","loss+gain"],"ending":"win.cost","twist":"none"}
+{"id":"blackout-15","codes":["disaster","institution","undertake","obstacle","persuade","obstacle","recruit","attempt.win","loss","accuse+punish","ritual"],"ending":"win","twist":"none"}
+{"id":"blackout-20","codes":["institution+loss","tell.warn+disbelieve","disaster","accident+death","disaster","protect","protect","protect+death","grieve","accuse+expose","ritual"],"ending":"win.cost","twist":"none"}

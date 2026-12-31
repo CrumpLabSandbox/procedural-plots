@@ -1,0 +1,4 @@
+{"id":"body-swap-05","codes":["persuade","transform","disbelieve","escape","tell.confess","find.truth","attempt.fail","travel","punish+death","ritual"],"ending":"win.cost","twist":"known"}
+{"id":"body-swap-10","codes":["transform","hide","find.truth","confront+fight","tell.explain","tell.confess","overhear+find.truth","refuse","transform","travel"],"ending":"better","twist":"rule"}
+{"id":"body-swap-15","codes":["plan","transform","disbelieve","protect","bargain","find.truth","find.truth","find.truth+kill","destroy+disaster","transform+death","gain+reconcile"],"ending":"better","twist":"self"}
+{"id":"body-swap-20","codes":["transform+hide","everyday","love.declare","refuse","illness+hide","disguise","gain","attempt.win","apologise","quarrel","settle"],"ending":"better","twist":"none"}

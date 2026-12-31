@@ -1,0 +1,4 @@
+{"id":"border-crossing-05","codes":["disaster+arrive","tell.explain","plan","accuse","find.evidence","search","tell.explain","tell.confess","capture+fight","institution","protect+disguise"],"ending":"win","twist":"identity"}
+{"id":"border-crossing-10","codes":["institution","contact","contact","arrive","deceive","tell.warn","find.truth+deceive","tell.warn","capture","uprising","punish+loss"],"ending":"win.cost","twist":"none"}
+{"id":"border-crossing-15","codes":["everyday","tell.explain","love.declare","tell.warn","contact","find.evidence","arrive","protect+deceive","betray+punish","reconcile"],"ending":"win.cost","twist":"none"}
+{"id":"border-crossing-20","codes":["everyday","plan","obstacle","tell.explain","find.truth","steal","fight","bargain","refuse+destroy","arrive+give","travel"],"ending":"reversal","twist":"none"}

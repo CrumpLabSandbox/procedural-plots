@@ -1,0 +1,4 @@
+{"id":"life-raft-05","codes":["disaster+escape","obstacle","obstacle","find.thing","obstacle","find.truth","find.truth","sacrifice","loss","death+sacrifice","protect"],"ending":"win.cost","twist":"none"}
+{"id":"life-raft-10","codes":["disaster","threaten","contact","bargain","illness+bond","arrive","sacrifice","arrive+disguise","accident+capture","protect+kill","settle"],"ending":"lose","twist":"none"}
+{"id":"life-raft-15","codes":["disaster+escape","everyday","gain","protect","tell.confess","bargain","threaten","grieve+refuse","betray","kill","gain"],"ending":"win","twist":"none"}
+{"id":"life-raft-20","codes":["disaster","find.evidence","attempt.fail","tell.confess","give","kill","hide","death","omen","birth+hide","find.truth+omen"],"ending":"win.cost","twist":"other: the bell that guided them could not have rung"}

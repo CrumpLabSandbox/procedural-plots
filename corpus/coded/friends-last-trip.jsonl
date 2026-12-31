@@ -1,0 +1,4 @@
+{"id":"friends-last-trip-05","codes":["undertake","gain","death.found+ritual","persuade","destroy+fight","tell.explain","arrive","arrive+mistake","attempt.win","death+ritual","ritual"],"ending":"mixed","twist":"none"}
+{"id":"friends-last-trip-10","codes":["undertake","everyday","attempt.win","find.truth","hide","attempt.win","obstacle","confront","bargain","give","accident+settle"],"ending":"better","twist":"none"}
+{"id":"friends-last-trip-15","codes":["deceive+undertake","make","hide","give","love.declare+destroy","find.truth","protect+deceive","arrive+bargain","escape","love.declare+settle","leave"],"ending":"win.cost","twist":"none"}
+{"id":"friends-last-trip-20","codes":["recruit","plan","destroy","find.truth","tell.confess","destroy","quarrel+leave","bond","plan","attempt.win+illness","settle"],"ending":"win","twist":"motive"}
