@@ -1,0 +1,4 @@
+{"id":"hermit-philosopher-05","codes":["bargain","undertake","find.thing","make","bond","find.truth","arrive+persuade","give","mistake","make"],"ending":"better","twist":"none"}
+{"id":"hermit-philosopher-10","codes":["make","arrive+protect","bond","teach","death.found","attempt.fail","grieve+tell.explain","leave","settle"],"ending":"better","twist":"motive"}
+{"id":"hermit-philosopher-15","codes":["persuade","teach","refuse","find.person+persuade","persuade","undertake+disaster","punish+death","tell.explain+refuse","disaster+capture","give"],"ending":"lose","twist":"none"}
+{"id":"hermit-philosopher-20","codes":["escape","resolve","make","tell.explain","find.truth+persuade","persuade","betray","deceive+protect","gain+teach","make"],"ending":"win","twist":"enemy"}

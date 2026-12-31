@@ -1,0 +1,4 @@
+{"id":"heresy-trial-05","codes":["tell.explain","accuse","everyday","plan","obstacle","find.truth","deceive","expose","gain+undertake"],"ending":"win","twist":"none"}
+{"id":"heresy-trial-10","codes":["make","hide+make","arrive+search","deceive+protect","threaten+tell.confess","bargain","destroy","ritual","teach"],"ending":"win","twist":"plan"}
+{"id":"heresy-trial-15","codes":["everyday","refuse","find.truth","find.evidence","refuse","expose","capture","expose","punish+gain","death"],"ending":"win.cost","twist":"none"}
+{"id":"heresy-trial-20","codes":["make","steal","institution","betray","hide+persuade","resolve","bargain+refuse","punish+gain","find.truth","tell.confess+punish"],"ending":"mixed","twist":"none"}
