@@ -94,6 +94,9 @@ Give every point one main code: **what changes, or what the sentence exists to t
 - An ultimatum is `threaten`, unless the point is that someone won't do what was asked: `refuse`.
 - Breaking a taboo is coded by the act itself. Keeping something back from people who need it is `refuse` if they asked and `hide` if they don't know.
 - A siege or war beginning is `disaster`; one battle in it is `fight`.
+- A public challenge is `bargain` if there are stakes, `threaten` if it is meant to frighten, and otherwise `undertake`.
+- Testing whether someone is sincere is `deceive` if they don't know they are being tested, and otherwise `bargain`.
+- Being shunned by a community is `punish`. Turning oneself in is `tell.confess`.
 
 ## Whole plot
 
@@ -109,7 +112,7 @@ In an ensemble, judge by the group. Use `culprit` only if someone else was suspe
 - `open`: the outcome is left unsettled
 - `reversal`: a final irony turns the result round
 
-**twist**, the most important reveal that changes the meaning of earlier points. Judge by what the reader knows: a reveal that only surprises a character is `none`. If a thing, not a person, proves to be something else, use `fake` if it is false or worthless, and otherwise `other`.
+**twist**, the most important reveal that changes the meaning of earlier points. Judge by what the reader knows: a reveal that only surprises a character is `none`. If a thing, not a person, proves to be something else, use `fake` if it is false or worthless, and otherwise `other`. A loss, death or danger that was falsely reported is also `fake`, unless a person thought dead proves alive (`alive`).
 
 - `none`
 - `culprit`: the person responsible is not who it seemed

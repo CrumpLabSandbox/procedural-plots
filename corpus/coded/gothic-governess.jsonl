@@ -1,0 +1,4 @@
+{"id":"gothic-governess-05","codes":["undertake+tell.warn","find.evidence","tell.confess","find.truth","tell.confess","teach","overhear+destroy","protect","gain","love.declare"],"ending":"win","twist":"identity"}
+{"id":"gothic-governess-10","codes":["disguise+undertake","deceive","omen","leave","find.evidence","tell.explain","capture","escape+capture","kill","give"],"ending":"win","twist":"known"}
+{"id":"gothic-governess-15","codes":["undertake","everyday","find.evidence","find.evidence","find.truth","resolve+persuade","teach","attempt.win","transform","tell.explain+death","gain"],"ending":"win","twist":"identity"}
+{"id":"gothic-governess-20","codes":["undertake","illness","omen","find.evidence","tell.explain","plan","refuse","punish+omen","attempt.win","resolve+leave"],"ending":"win.cost","twist":"none"}

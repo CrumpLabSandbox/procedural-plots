@@ -1,0 +1,4 @@
+{"id":"caste-society-05","codes":["everyday","institution","everyday","find.truth","tell.confess","persuade","give","deceive","hide","punish","deceive"],"ending":"lose","twist":"rule"}
+{"id":"caste-society-10","codes":["everyday","mistake","contact","bond","tell.explain","punish","overhear","protect","kill","grieve+ritual","uprising"],"ending":"win.cost","twist":"none"}
+{"id":"caste-society-15","codes":["everyday","protect+illness","love.declare","bargain","accuse+institution","sacrifice","leave+find.truth","disbelieve","disaster+protect","ritual","love.declare"],"ending":"win","twist":"none"}
+{"id":"caste-society-20","codes":["hide","obstacle","hide","punish","grieve","tell.confess","love.declare+obstacle","resolve","tell.confess","punish+loss","reconcile+protect"],"ending":"better","twist":"known"}

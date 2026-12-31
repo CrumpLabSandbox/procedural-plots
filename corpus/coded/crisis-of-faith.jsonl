@@ -1,0 +1,4 @@
+{"id":"crisis-of-faith-05","codes":["find.truth","tell.confess","persuade","arrive","persuade","leave","love.declare+find.truth","settle","death+give","settle","arrive+leave"],"ending":"better","twist":"none"}
+{"id":"crisis-of-faith-10","codes":["interrupt","tell.explain","tell.warn","find.truth","loss","persuade","expose","disbelieve","disbelieve","ritual","tell.confess+persuade"],"ending":"better","twist":"self"}
+{"id":"crisis-of-faith-15","codes":["death","ritual","give","deceive","refuse+bargain","punish","undertake","gain","bond","grieve","death+ritual"],"ending":"better","twist":"none"}
+{"id":"crisis-of-faith-20","codes":["everyday","accuse","hide","tell.explain","loss","find.truth","threaten","sacrifice+protect","punish","refuse","death"],"ending":"win.cost","twist":"identity"}
