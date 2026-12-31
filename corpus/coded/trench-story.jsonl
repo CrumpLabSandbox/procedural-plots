@@ -1,0 +1,4 @@
+{"id":"trench-story-05","codes":["travel","find.truth","bargain","accuse","threaten","tell.warn","disbelieve+undertake","disaster","protect+search","find.person","deceive+escape"],"ending":"win.cost","twist":"none"}
+{"id":"trench-story-10","codes":["undertake","find.truth","disbelieve","tell.explain","plan","fight+death","attempt.win+obstacle","death","institution","make"],"ending":"lose","twist":"none"}
+{"id":"trench-story-15","codes":["everyday","bargain","arrive+institution","deceive","institution","overhear","deceive","find.truth+punish","fight","destroy+death","find.thing"],"ending":"lose","twist":"none"}
+{"id":"trench-story-20","codes":["bargain","betray","death+punish","persuade","punish+death","fight+escape","fight+attempt.win","other: credit for a deed goes to others","undertake","ritual","gain+loss"],"ending":"lose","twist":"none"}

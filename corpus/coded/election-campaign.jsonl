@@ -1,0 +1,4 @@
+{"id":"election-campaign-05","codes":["undertake","bargain","refuse+disaster","travel","arrive","tell.explain","give","refuse","attempt.win"],"ending":"win","twist":"none"}
+{"id":"election-campaign-10","codes":["persuade+death","quarrel","find.truth","confront+find.truth","expose","punish","give","give+travel","attempt.win"],"ending":"win","twist":"ally"}
+{"id":"election-campaign-15","codes":["disguise+recruit","teach","attempt.win","find.truth","tell.explain","persuade+refuse","refuse","kill","ritual+death"],"ending":"win.cost","twist":"none"}
+{"id":"election-campaign-20","codes":["kill+persuade","bargain","find.evidence","find.evidence","find.truth","deceive","expose+escape","kill","gain+loss"],"ending":"win.cost","twist":"ally"}

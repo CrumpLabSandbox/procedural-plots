@@ -1,0 +1,4 @@
+{"id":"emergency-room-05","codes":["disaster","find.evidence","accident+arrive","find.truth","bargain","teach","recover","recover","tell.confess"],"ending":"mixed","twist":"identity"}
+{"id":"emergency-room-10","codes":["illness","deceive","find.truth+hide","find.truth+persuade","illness+attempt.fail","death+attempt.fail","expose","punish","settle"],"ending":"lose","twist":"none"}
+{"id":"emergency-room-15","codes":["illness+find.truth","refuse","institution","accuse","overhear","tell.explain","resolve+punish","leave+give","death+grieve"],"ending":"better","twist":"none"}
+{"id":"emergency-room-20","codes":["undertake","everyday","steal+hide","illness","hide","illness","death+attempt.fail","tell.confess","refuse+undertake","institution"],"ending":"mixed","twist":"none"}

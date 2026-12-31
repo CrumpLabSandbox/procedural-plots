@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 const read = f => readFileSync(f, 'utf8').split('\n').filter(l => l.trim()).map(l => JSON.parse(l));
 const book = readFileSync(new URL('CODEBOOK.md', import.meta.url), 'utf8');
 const valid = new Set([...book.matchAll(/^\| `([^`]+)` \|/gm)].map(m => m[1]));
+const whole = new Set([...book.matchAll(/^- `([^`]+)`:?/gm)].map(m => m[1]));
 const dirs = ['pilot/outlines/', 'outlines/'].map(d => new URL(d, import.meta.url));
 const outlines = new Map(dirs.flatMap(d => readdirSync(d).filter(f => f.endsWith('.jsonl')).flatMap(f => read(new URL(f, d)))).map(p => [p.id, p]));
 const main = c => c.split('+')[0].split(':')[0].trim();
@@ -14,6 +15,7 @@ function load(file) {
   for (const [id, r] of rows) {
     const p = outlines.get(id);
     if (!p || r.codes.length !== p.points.length) { bad++; console.log(`${id}: ${r.codes.length} codes for ${p?.points.length} points`); continue; }
+    for (const key of ['ending', 'twist']) if (!whole.has(main(r[key] ?? ''))) { bad++; console.log(`${id}: unknown ${key} ${r[key]}`); }
     for (const c of r.codes) for (const part of c.split('+')) {
       if (!valid.has(main(part))) { bad++; console.log(`${id}: unknown code ${part}`); }
     }
