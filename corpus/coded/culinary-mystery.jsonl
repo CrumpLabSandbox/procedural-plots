@@ -1,0 +1,4 @@
+{"id": "culinary-mystery-05", "codes": ["arrive", "death", "accuse", "tell.explain", "find.evidence", "find.truth", "find.truth", "find.truth", "bargain", "hide+gain", "refuse"], "ending": "win.cost", "twist": "culprit"}
+{"id": "culinary-mystery-10", "codes": ["death", "mistake", "find.evidence", "find.evidence", "find.evidence", "tell.confess", "find.truth", "find.truth", "expose", "punish+give"], "ending": "win.cost", "twist": "culprit"}
+{"id": "culinary-mystery-15", "codes": ["illness", "institution+accuse", "search", "find.evidence", "find.evidence", "deceive", "find.truth", "deceive", "refuse+expose", "punish+gain"], "ending": "win", "twist": "culprit"}
+{"id": "culinary-mystery-20", "codes": ["find.evidence", "find.evidence", "vanish", "tell.explain", "find.truth", "find.evidence", "find.truth", "find.truth", "deceive+protect", "death+grieve"], "ending": "win.cost", "twist": "enemy"}

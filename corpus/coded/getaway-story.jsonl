@@ -1,0 +1,4 @@
+{"id": "getaway-story-05", "codes": ["steal+deceive", "find.truth", "tell.confess", "arrive", "persuade", "disguise", "mistake", "escape", "leave", "tell.confess", "betray+settle"], "ending": "lose", "twist": "ally"}
+{"id": "getaway-story-10", "codes": ["steal", "obstacle", "recruit", "bargain", "plan", "overhear+leave", "give", "fight+accident", "death.found", "find.truth"], "ending": "lose", "twist": "fake"}
+{"id": "getaway-story-15", "codes": ["steal", "overhear+tell.warn", "find.truth+deceive", "mistake+death", "mistake", "persuade", "tell.explain", "protect", "disguise+escape", "arrive", "give+leave"], "ending": "win.cost", "twist": "none"}
+{"id": "getaway-story-20", "codes": ["steal+accident", "recruit", "everyday", "escape", "tell.explain", "resolve", "find.truth", "expose", "punish", "give", "settle"], "ending": "win", "twist": "none"}

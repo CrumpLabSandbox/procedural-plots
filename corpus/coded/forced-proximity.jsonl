@@ -1,0 +1,4 @@
+{"id": "forced-proximity-05", "codes": ["give", "tell.explain", "quarrel", "accident", "teach+tell.explain", "tell.confess", "bargain", "hide+quarrel", "birth+bond", "sacrifice", "settle"], "ending": "better", "twist": "none"}
+{"id": "forced-proximity-10", "codes": ["accident", "obstacle", "undertake", "deceive", "tell.explain", "bond", "find.truth", "love.declare", "find.truth", "quarrel", "reconcile"], "ending": "win", "twist": "plan"}
+{"id": "forced-proximity-15", "codes": ["recruit", "disaster", "refuse", "travel", "bond", "death+ritual", "illness+protect", "accuse", "love.declare", "refuse+leave", "arrive+reconcile"], "ending": "win", "twist": "none"}
+{"id": "forced-proximity-20", "codes": ["accident", "obstacle", "make", "bond", "tell.explain", "make", "bargain", "hide", "obstacle", "leave+loss", "arrive+give"], "ending": "win", "twist": "none"}

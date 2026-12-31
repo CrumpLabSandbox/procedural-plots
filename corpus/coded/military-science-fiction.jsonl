@@ -1,0 +1,4 @@
+{"id": "military-science-fiction-05", "codes": ["arrive", "other: soldiers mark themselves apart from one another", "find.thing+institution", "deceive", "arrive", "find.truth", "deceive", "death+protect", "ritual", "give", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "military-science-fiction-10", "codes": ["undertake", "fight+death", "protect", "tell.explain", "obstacle", "refuse", "protect", "obstacle", "fight", "destroy+death", "arrive"], "ending": "win.cost", "twist": "none"}
+{"id": "military-science-fiction-15", "codes": ["everyday", "contact", "tell.explain", "persuade", "persuade", "obstacle", "tell.explain", "tell.explain", "leave", "sacrifice", "recruit"], "ending": "win", "twist": "none"}
+{"id": "military-science-fiction-20", "codes": ["disaster", "persuade", "give", "steal", "attempt.win+death", "find.truth", "deceive", "fight", "obstacle+undertake", "sacrifice", "arrive+sacrifice"], "ending": "win.cost", "twist": "none"}

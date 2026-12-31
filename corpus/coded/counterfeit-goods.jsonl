@@ -1,0 +1,4 @@
+{"id": "counterfeit-goods-05", "codes": ["bargain", "find.evidence", "institution", "find.truth", "find.truth", "tell.warn", "tell.warn", "accident+death", "tell.confess", "punish+settle"], "ending": "mixed", "twist": "fake"}
+{"id": "counterfeit-goods-10", "codes": ["everyday", "deceive", "mistake", "tell.explain", "travel", "tell.explain+quarrel", "expose", "loss+persuade", "expose", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "counterfeit-goods-15", "codes": ["bargain", "accident", "death+accuse", "find.evidence", "confront+tell.explain", "find.truth", "bargain", "betray", "expose", "gain+sacrifice"], "ending": "win.cost", "twist": "culprit"}
+{"id": "counterfeit-goods-20", "codes": ["make", "everyday", "punish+illness", "make", "persuade", "attempt.win", "steal", "plan", "punish", "persuade+give"], "ending": "win", "twist": "other: the copied design had already been registered"}

@@ -1,0 +1,4 @@
+{"id": "assassin-story-05", "codes": ["arrive+mistake", "bond", "interrupt", "death.found", "obstacle", "bargain", "search", "find.truth+tell.explain", "deceive+give", "leave"], "ending": "mixed", "twist": "identity"}
+{"id": "assassin-story-10", "codes": ["deceive", "persuade", "refuse+recruit", "find.truth", "tell.confess", "tell.confess", "undertake", "protect", "kill", "settle+quarrel"], "ending": "win.cost", "twist": "none"}
+{"id": "assassin-story-15", "codes": ["everyday", "undertake", "obstacle+find.truth", "deceive", "tell.warn", "kill", "escape+tell.explain", "find.truth", "fight", "punish", "settle"], "ending": "mixed", "twist": "identity"}
+{"id": "assassin-story-20", "codes": ["bargain", "punish+death", "kill", "attempt.fail", "obstacle", "tell.explain", "protect", "quarrel", "deceive", "kill"], "ending": "win", "twist": "culprit"}

@@ -1,0 +1,4 @@
+{"id": "scored-citizens-05", "codes": ["everyday", "death+find.evidence", "tell.explain", "find.evidence", "find.truth", "find.truth", "persuade+refuse", "give", "institution", "tell.explain+gain"], "ending": "win", "twist": "motive"}
+{"id": "scored-citizens-10", "codes": ["everyday", "arrive+undertake", "find.truth", "expose", "punish+betray", "punish", "find.truth", "tell.confess", "destroy+punish", "arrive"], "ending": "mixed", "twist": "motive"}
+{"id": "scored-citizens-15", "codes": ["everyday", "everyday", "threaten", "plan+bond", "deceive", "expose", "mistake+fight", "tell.confess", "persuade", "love.declare"], "ending": "win", "twist": "none"}
+{"id": "scored-citizens-20", "codes": ["undertake", "everyday", "persuade", "bargain", "interrupt+give", "punish", "tell.confess", "attempt.fail", "leave", "loss"], "ending": "better", "twist": "none"}

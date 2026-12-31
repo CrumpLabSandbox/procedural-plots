@@ -1,0 +1,4 @@
+{"id": "low-fantasy-05", "codes": ["arrive+bargain", "accuse+give", "attempt.win", "bargain", "bargain", "refuse+omen", "undertake", "sacrifice", "find.thing", "destroy+recover", "leave"], "ending": "better", "twist": "none"}
+{"id": "low-fantasy-10", "codes": ["institution", "punish", "omen", "bargain", "tell.explain", "find.truth", "omen+kill", "steal+attempt.fail", "sacrifice", "attempt.win", "death+settle"], "ending": "win.cost", "twist": "rule"}
+{"id": "low-fantasy-15", "codes": ["bargain", "tell.explain", "recover+love.declare", "search", "find.truth", "search", "arrive", "sacrifice", "loss", "make"], "ending": "win.cost", "twist": "known"}
+{"id": "low-fantasy-20", "codes": ["everyday", "tell.warn", "punish", "teach", "omen", "tell.warn", "destroy", "disaster+protect", "vanish", "give"], "ending": "win", "twist": "none"}
