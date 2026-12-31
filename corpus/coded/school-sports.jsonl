@@ -1,0 +1,4 @@
+{"id":"school-sports-05","codes":["illness","find.evidence","hide","attempt.fail","illness","refuse","punish","fight+illness","illness","persuade"],"ending":"better","twist":"none"}
+{"id":"school-sports-10","codes":["everyday","bargain","tell.explain","quarrel","attempt.fail","refuse","quarrel+bargain","attempt.win","leave","leave+settle"],"ending":"win.cost","twist":"none"}
+{"id":"school-sports-15","codes":["refuse","bargain","bargain","bargain","teach+punish","attempt.fail","plan","attempt.win","gain","institution"],"ending":"win","twist":"none"}
+{"id":"school-sports-20","codes":["find.truth","persuade","find.truth","teach","attempt.fail","deceive","attempt.win+tell.explain","tell.confess+loss","institution+loss","attempt.win"],"ending":"mixed","twist":"none"}

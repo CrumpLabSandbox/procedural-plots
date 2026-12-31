@@ -1,0 +1,4 @@
+{"id":"juvenile-court-05","codes":["accuse","undertake","obstacle","persuade","plan","bargain","deceive+attempt.win","tell.confess","gain+confront","tell.explain"],"ending":"win","twist":"culprit"}
+{"id":"juvenile-court-10","codes":["accuse","undertake","tell.explain","find.truth","tell.confess","obstacle","expose","bond","reconcile","settle"],"ending":"better","twist":"motive"}
+{"id":"juvenile-court-15","codes":["capture","arrive","institution","find.evidence","bond","tell.confess","interrupt","betray+tell.warn","expose","punish+death.found"],"ending":"lose","twist":"none"}
+{"id":"juvenile-court-20","codes":["escape+capture","accuse","institution","expose","disbelieve","institution","expose","find.truth","mistake","gain"],"ending":"win","twist":"nothing"}

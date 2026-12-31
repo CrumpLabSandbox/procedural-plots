@@ -1,0 +1,4 @@
+{"id":"border-dispute-05","codes":["obstacle","arrive","institution","bargain","contact","institution+find.evidence","accident","uprising","attempt.fail","institution"],"ending":"win","twist":"none"}
+{"id":"border-dispute-10","codes":["everyday","accuse","institution","capture","tell.explain","refuse","obstacle","undertake","protect+death","bargain"],"ending":"win.cost","twist":"none"}
+{"id":"border-dispute-15","codes":["death.found","institution","undertake","find.person","tell.explain","bargain","find.truth","bargain","punish","protect+sacrifice"],"ending":"win.cost","twist":"none"}
+{"id":"border-dispute-20","codes":["everyday","find.evidence","contact","bond","tell.explain","find.truth","threaten","give","escape+kill","punish+contact"],"ending":"win.cost","twist":"none"}

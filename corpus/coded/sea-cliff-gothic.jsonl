@@ -1,0 +1,4 @@
+{"id":"sea-cliff-gothic-05","codes":["undertake","omen","persuade","tell.warn","find.evidence","find.evidence","find.truth","find.evidence","make","death.found","give"],"ending":"win","twist":"none"}
+{"id":"sea-cliff-gothic-10","codes":["undertake","omen","tell.explain","tell.explain","love.declare+refuse","find.truth","hide","omen","disaster+attempt.fail","death","love.declare"],"ending":"win","twist":"other: a supposed suicide was murder"}
+{"id":"sea-cliff-gothic-15","codes":["find.truth","find.evidence","tell.explain","ritual","tell.explain","find.evidence","threaten","accident","protect+omen","kill","settle"],"ending":"win","twist":"rule"}
+{"id":"sea-cliff-gothic-20","codes":["disguise","tell.explain","overhear","mistake","find.thing","tell.explain","threaten+overhear","resolve","protect","omen+death","tell.confess+bond"],"ending":"better","twist":"identity"}

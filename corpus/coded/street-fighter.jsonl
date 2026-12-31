@@ -1,0 +1,4 @@
+{"id":"street-fighter-05","codes":["obstacle","bargain","obstacle+attempt.win","find.truth","attempt.fail","plan","fight","destroy","uprising","protect","leave+bond"],"ending":"win","twist":"none"}
+{"id":"street-fighter-10","codes":["deceive","obstacle","refuse+give","make","undertake","refuse","plan","fight","give","bond","make+gain"],"ending":"win","twist":"none"}
+{"id":"street-fighter-15","codes":["everyday","fight","attempt.fail","teach+bargain","institution","threaten","tell.warn+protect","fight","loss","leave","attempt.fail+find.truth"],"ending":"lose","twist":"none"}
+{"id":"street-fighter-20","codes":["everyday","bargain","teach","find.evidence","tell.explain","bargain","undertake","attempt.win+disguise","tell.confess","loss","give"],"ending":"win","twist":"identity"}
