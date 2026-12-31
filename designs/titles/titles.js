@@ -1,6 +1,6 @@
 // The plot as a film's title sequence: a few pieces of cut paper that rearrange themselves for every scene.
-import { show, stacked, still } from '../shell.js';
-import { clamp, dice, lerp } from '../random.js';
+import { show, stacked, still } from '../../js/shell.js';
+import { clamp, dice, lerp } from '../../js/random.js';
 
 const TAU = Math.PI * 2;
 const COLOURS = ['#e8a317', '#157f86', '#d23a2a', '#4b4ea8', '#6f9a2f', '#d9679a', '#8a4b24', '#3f94d1', '#8b3f8f'];

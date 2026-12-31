@@ -5,8 +5,8 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { show, flat, hasWebGL, narrow, still } from '../shell.js';
-import { dice, noise, lerp, smooth, clamp, weatherOf } from '../random.js';
+import { show, flat, hasWebGL, narrow, still } from '../../js/shell.js';
+import { dice, noise, lerp, smooth, clamp, weatherOf } from '../../js/random.js';
 
 const GAP = 17;
 const CLOAKS = ['#c8452f', '#e0a02c', '#2f8f8a', '#7a4fa3', '#d9d2c0', '#3f6fb5', '#8f9f3f', '#c76b8e', '#5b4a3f'];

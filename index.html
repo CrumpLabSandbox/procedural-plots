@@ -2,47 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Procedural Plots</title>
 <meta name="description" content="Generate story plots and storyboards from banks of characters, places, events and twists.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
-<link rel="stylesheet" href="css/style.css">
-<script type="module" src="js/app.js"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/ink.css">
+<script type="module" src="js/ink.js"></script>
 </head>
 <body>
-<header class="site">
-  <h1>Procedural Plots</h1>
-  <p>Set what you care about and leave the rest random.</p>
-  <nav><a href="./" aria-current="page">Generator</a> <a href="banks.html">Banks</a></nav>
-</header>
-<div class="layout">
-  <form id="controls" autocomplete="off">
-    <button type="submit" class="primary">New plot</button>
-    <details id="settings" open>
-      <summary>Settings</summary>
-      <label>Genre <select name="genre"></select></label>
-      <label>Subgenre <select name="subgenre"></select></label>
-      <label>World <select name="world"></select></label>
-      <label>Main conflict <select name="conflict"></select></label>
-      <label>Structure <select name="structure"></select></label>
-      <label>Length <select name="length"></select></label>
-      <label>Ending <select name="ending"></select></label>
-      <label>Twists <select name="twists"></select></label>
-      <label>Subplots <select name="subplots"></select></label>
-      <label>Cast size <select name="castSize"></select></label>
-      <label>Chaos <input type="range" name="chaos" min="0" max="1" step="0.1" value="0.5">
-        <span class="hint">Low follows the likeliest next event. High allows surprises.</span></label>
-      <label>Rare events <input type="range" name="rare" min="0" max="1" step="0.1" value="0">
-        <span class="hint">Higher brings in kinds of event that few stories use.</span></label>
-      <label>Seed <input type="text" name="seed" maxlength="40" spellcheck="false">
-        <span class="hint">The same seed and settings always give the same plot.</span></label>
-    </details>
-  </form>
-  <main id="plot" aria-live="polite"><p>Loading…</p></main>
-</div>
-<footer>
-  <p><a href="https://github.com/CrumpLabSandbox/procedural-plots">Code and banks</a>. Names come from Wikidata. Job titles are adapted from the <a href="https://www.onetcenter.org/database.html">O*NET 30.2 Database</a> by USDOL/ETA (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/CrumpLabSandbox/procedural-plots/blob/main/SOURCES.md">All sources</a>.</p>
-</footer>
-<div id="toast" role="status"></div>
+<canvas id="art" aria-hidden="true"></canvas>
 </body>
 </html>

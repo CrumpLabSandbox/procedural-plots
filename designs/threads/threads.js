@@ -5,8 +5,8 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { show, flat, hasWebGL, narrow, stacked, still } from '../shell.js';
-import { dice, noise, lerp, smooth, clamp } from '../random.js';
+import { show, flat, hasWebGL, narrow, stacked, still } from '../../js/shell.js';
+import { dice, noise, lerp, smooth, clamp } from '../../js/random.js';
 
 const GAP = 11;
 const FINE = 24;

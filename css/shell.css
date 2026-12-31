@@ -1,4 +1,4 @@
-/* The parts that every design shares. A design sets the variables and restyles what it wants. */
+/* The parts that the site and its other designs share. Each sets the variables and restyles what it wants. */
 :root {
   --ground: #111; --ink: #f4f1ea; --soft: #c4bfb4; --line: #ffffff33; --accent: #f2b35e; --on-accent: #1a1206;
   --panel: #1b1a18; --twist: #ff9d7a; --display: Georgia, serif; --text: system-ui, sans-serif;
@@ -26,6 +26,8 @@ summary { cursor: pointer; }
 .bar button { border-color: transparent; padding-inline: 0.75rem; }
 .bar .new { border-color: var(--line); margin-left: 0.5rem; }
 .bar .toggle { display: none; }
+.bar .link { padding: 0.6rem 0.75rem; font-size: 0.95rem; text-decoration: none; }
+.bar .link:hover { text-decoration: underline; }
 .versions { display: flex; margin-inline: 0.5rem; }
 .versions a { display: grid; place-items: center; width: 2rem; height: 2.75rem; text-decoration: none; opacity: 0.65; font-variant-numeric: tabular-nums; }
 .versions a:hover { opacity: 1; }
@@ -132,4 +134,17 @@ marker path { fill: var(--c); }
 }
 @media (max-width: 760px) { .track .back, .track .next { display: none; } .step .track .back, .step .track .next { display: block; } .step .count { min-width: 4rem; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition-duration: 0.01s !important; transition-delay: 0s !important; animation: none !important; } }
-@media print { #art, .bar, .track, .change, .row, dialog { display: none; } section { min-height: 0 !important; position: static !important; opacity: 1 !important; visibility: visible !important; padding: 1rem 0; } body { color: #000; } }
+@media print {
+  #art, .bar, .track, .change, .row, .credits, #toast, dialog:not(#people), #people button, #people details { display: none !important; }
+  #people { display: block !important; position: static; width: auto; max-width: none; height: auto; max-height: none; overflow: visible; padding: 0; border: 0; background: none; box-shadow: none; }
+  #people .card { break-inside: avoid; }
+  html, body, dialog { background: none !important; }
+  body, body *, dialog, dialog * { color: #000 !important; text-shadow: none !important; }
+  main { counter-reset: scene; }
+  section { min-height: 0 !important; height: auto !important; position: static !important; opacity: 1 !important; visibility: visible !important; padding: 0.8rem 0 !important; break-inside: avoid; }
+  .text { max-width: none !important; }
+  .text > * { opacity: 1 !important; transform: none !important; filter: none !important; }
+  .opening h1 { font-size: 3rem !important; }
+  .scene h2, .ending h2 { font-size: 1.5rem !important; }
+  .scene h2::before { counter-increment: scene; content: counter(scene) ". "; }
+}

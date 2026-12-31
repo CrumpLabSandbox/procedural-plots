@@ -1,11 +1,11 @@
-// What the five designs share: the menus, the text of the plot as a row of sections, and moving through it.
+// What the site and its other designs share: the menus, the text of the plot as a row of sections, and moving through it.
 // A design supplies art: { build(plot, change), frame(position, seconds, step), resize(width, height, ratio), colours }.
 // Colours belong to the characters in the order of the cast.
 // Position runs from 0 (the opening) through 1 to n (the scenes) to n + 1 (the ending).
-import { el, capital } from '../js/dom.js';
-import { relationshipMap } from '../js/map.js';
-import { castCard, sceneText, sceneTools } from '../js/parts.js';
-import { start, newPlot, copyLink, download, endingLabel } from '../js/studio.js';
+import { el, capital } from './dom.js';
+import { relationshipMap } from './map.js';
+import { castCard, sceneText, sceneTools } from './parts.js';
+import { start, newPlot, copyLink, download, endingLabel } from './studio.js';
 
 export const DESIGNS = [['ascent', 'Ascent'], ['threads', 'Threads'], ['ink', 'Ink'], ['theatre', 'Paper Theatre'], ['titles', 'Title Sequence']];
 export const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -62,7 +62,7 @@ export async function show({ id, mode, art }) {
   const cast = drawer('people', 'Cast');
   const ties = drawer('ties', 'Relationships');
   const share = drawer('share', 'Share',
-    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', () => download('json')), button('Download Markdown', () => download('md'))),
+    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', () => download('json')), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
     el('p', { class: 'credits' }));
   const credits = () => { const p = el('p', { class: 'credits' }); p.innerHTML = CREDITS; return p; };
   share.body.lastChild.replaceWith(credits());
@@ -71,17 +71,19 @@ export async function show({ id, mode, art }) {
     ties.body.replaceChildren(relationshipMap(plot, Math.min(Math.max(Math.round(place), 1), plot.scenes.length)));
     ties.show();
   };
-  const versions = el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
-    el('a', { href: `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
+  const main = id === 'ink';
+  // The site links to the banks, and the other designs to each other.
+  const versions = main ? el('a', { class: 'link', href: 'banks.html' }, 'Banks') : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
+    el('a', { href: key === 'ink' ? '../../' : `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
   // The address holds the plot, so every design can open the same one.
-  versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });
+  if (!main) versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });
 
   const tools = el('div', { class: 'menu' },
     button('Settings', settings.show), button('Cast', cast.show), button('Relationships', showTies), button('Share', share.show), versions);
   const menu = button('Menu', () => { menu.setAttribute('aria-expanded', bar.classList.toggle('open')); }, { class: 'toggle', 'aria-expanded': 'false' });
   tools.addEventListener('click', () => { bar.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); });
   const bar = el('header', { class: 'bar' },
-    el('a', { class: 'home', href: '../' }, 'Procedural Plots'), tools, menu, button('New plot', newPlot, { class: 'new' }));
+    el('a', { class: 'home', href: main ? './' : '../' }, 'Procedural Plots'), tools, menu, button('New plot', newPlot, { class: 'new' }));
 
   const count = el('output', { class: 'count' });
   const slider = el('input', { type: 'range', min: 0, max: 1, value: 0, 'aria-label': 'Scene', oninput: () => { stop(); go(Number(slider.value)); } });
@@ -90,6 +92,8 @@ export async function show({ id, mode, art }) {
     button('Back', () => { stop(); go(at - 1); }, { class: 'back' }), slider, count,
     button('Next', () => { stop(); go(at + 1); }, { class: 'next' }), play);
   document.body.append(bar, story, track, toast);
+  // On paper the cast list follows the story.
+  document.body.append(document.querySelector('#people'));
 
   const stop = () => { playing = false; play.textContent = 'Play'; };
   const run = () => {

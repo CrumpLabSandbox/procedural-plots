@@ -15,7 +15,7 @@ Every bank in `data/` was written for this project, except the ones listed here.
 
 **Historical worlds.** `worlds/historical.json` was written for this project from general knowledge and not checked against sources. It is meant for fiction. The jobs listed for societies that left no written records are inferred.
 
-**The designs.** Ascent, Threads and Paper Theatre in `designs/` load [three.js](https://threejs.org/) 0.160.0 from jsDelivr, under the [MIT licence](https://github.com/mrdoob/three.js/blob/r160/LICENSE). All five load typefaces from [Google Fonts](https://fonts.google.com/). The pictures are made by the code in `designs/`.
+**The designs.** Ascent, Threads and Paper Theatre in `designs/` load [three.js](https://threejs.org/) 0.160.0 from jsDelivr, under the [MIT licence](https://github.com/mrdoob/three.js/blob/r160/LICENSE). These, Title Sequence and the site itself load typefaces from [Google Fonts](https://fonts.google.com/). The pictures are made by the code in `designs/` and `js/ink.js`.
 
 **The film.** The narration in `movie/` is made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open speech model under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) licence, run locally. It is a synthetic voice. The drawings and music are made by the code in `movie/`.
 

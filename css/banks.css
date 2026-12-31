@@ -1,0 +1,44 @@
+/* The bank browser, in the paper and type of the site */
+:root {
+  color-scheme: light dark;
+  --ground: #f6f3ec; --panel: #fffdf8; --ink: #17161a; --soft: #5b5862; --line: #17161a30;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ground: #0d0c10; --panel: #1a181f; --ink: #f7f3ea; --soft: #bcb7c2; --line: #f7f3ea38; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.55 Literata, Georgia, serif; }
+a { color: inherit; }
+.site, .layout, footer { max-width: 82rem; margin: auto; padding-left: max(1.5rem, env(safe-area-inset-left)); padding-right: max(1.5rem, env(safe-area-inset-right)); }
+.site { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem; padding-block: 1.1rem; font-size: 0.95rem; }
+.site a { padding: 0.4rem 0; }
+.home { text-decoration: none; }
+.layout { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 3.5rem; padding-block: 1.5rem 4rem; align-items: start; }
+footer { padding-block: 1rem 2rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85rem; }
+
+form { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; padding: 3px; }
+form label { display: block; margin-bottom: 0.9rem; font-size: 0.95rem; }
+form select, form input { display: block; width: 100%; min-height: 2.75rem; margin-top: 0.25rem; padding: 0.3rem 0.6rem; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 0; }
+.hint { color: var(--soft); font-size: 0.85rem; line-height: 1.4; }
+button { font: inherit; font-size: 0.95rem; min-height: 2.75rem; padding: 0.4rem 1rem; color: var(--ink); background: none; border: 1px solid var(--line); cursor: pointer; }
+button:hover { border-color: currentColor; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+h2 { font: 500 clamp(2.6rem, 6vw, 5rem)/0.95 "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif; letter-spacing: -0.025em; text-wrap: balance; margin: 0; }
+.meta, .role { color: var(--soft); }
+.meta { margin: 0.6rem 0 1.5rem; }
+.role { font-size: 0.875rem; }
+.entries { list-style: none; padding: 0; columns: 14rem; }
+.entries li { break-inside: avoid; padding: 0.2rem 0; }
+.entries p { margin: 0; }
+.entries.long { columns: auto; max-width: 44rem; }
+.entries.long li { padding: 1rem 0; border-top: 1px solid var(--line); }
+.entries .also, .entries .rule { margin-top: 0.3rem; }
+.entries .rule { color: var(--soft); font-size: 0.9rem; }
+
+@media (max-width: 48rem) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 0.5rem 3rem; }
+  .site, .layout, footer { padding-left: max(1rem, env(safe-area-inset-left)); padding-right: max(1rem, env(safe-area-inset-right)); }
+  form { position: static; max-height: none; }
+}

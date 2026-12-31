@@ -1,7 +1,7 @@
 // The plot as ink in water. Every character is an ink, every event is a way of moving, and the page is never the same twice.
 // The water is a stable-fluids simulation (Stam, 1999) run on the graphics card. Ink is stored as how much light it takes out of the paper.
-import { show, flat, narrow, stacked, still } from '../shell.js';
-import { clamp, dice, smooth } from '../random.js';
+import { show, flat, narrow, stacked, still } from './shell.js';
+import { clamp, dice, smooth } from './random.js';
 
 // Iron gall, vermilion, indigo, gamboge, malachite, carmine, violet, sepia, turquoise
 const INKS = ['#1b1c2b', '#d8321c', '#1d43a8', '#e2a010', '#0f7a5c', '#c01460', '#6a2c9c', '#7a4320', '#1593a8'];

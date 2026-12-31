@@ -4,8 +4,8 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-import { show, flat, hasWebGL, narrow, stacked, still } from '../shell.js';
-import { clamp, dice, lerp, smooth, weatherOf } from '../random.js';
+import { show, flat, hasWebGL, narrow, stacked, still } from '../../js/shell.js';
+import { clamp, dice, lerp, smooth, weatherOf } from '../../js/random.js';
 import { use, TAU, trace, paint, blob, poly, disc, line, at, glow, mix, ridge, cloud, moon, grass, stars, person } from '../../movie/art.js';
 
 const COSTUMES = ['#d9992b', '#2d8f86', '#c03a3a', '#5a57a8', '#7f9a3c', '#d2703a', '#a64a7e', '#3f7fb0', '#8a6a4a'];
