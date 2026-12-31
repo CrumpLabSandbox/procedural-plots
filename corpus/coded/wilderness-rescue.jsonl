@@ -1,0 +1,4 @@
+{"id":"wilderness-rescue-05","codes":["disaster","recruit","travel","death.found+find.person","obstacle","tell.confess","plan","accident","attempt.win","escape+undertake","reconcile"],"ending":"win","twist":"none"}
+{"id":"wilderness-rescue-10","codes":["vanish","recruit","search","find.evidence","find.evidence","accident+give","find.truth","find.person","illness+protect","expose","leave"],"ending":"mixed","twist":"plan"}
+{"id":"wilderness-rescue-15","codes":["undertake+contact","institution","sacrifice+recruit","bargain","obstacle","find.evidence","attempt.fail","make+attempt.win","find.person","protect","refuse"],"ending":"win","twist":"none"}
+{"id":"wilderness-rescue-20","codes":["arrive+tell.explain","disbelieve","threaten","travel","find.evidence","tell.explain","bargain","protect","sacrifice","escape","grieve"],"ending":"win.cost","twist":"none"}
