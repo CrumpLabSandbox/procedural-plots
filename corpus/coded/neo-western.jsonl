@@ -1,0 +1,4 @@
+{"id":"neo-western-05","codes":["undertake","persuade","destroy","refuse","tell.explain","bargain","find.truth","institution+threaten","protect","loss+undertake","settle"],"ending":"mixed","twist":"none"}
+{"id":"neo-western-10","codes":["arrive","tell.warn","find.evidence","deceive","tell.explain","threaten","find.thing","kill","protect+death","escape+attempt.win","punish"],"ending":"win.cost","twist":"none"}
+{"id":"neo-western-15","codes":["death.found","find.evidence","deceive","find.evidence","find.evidence","persuade","destroy+threaten","travel","protect+fight","capture","give"],"ending":"win","twist":"none"}
+{"id":"neo-western-20","codes":["gain","institution","threaten","bargain","arrive","arrive","expose","tell.confess","disaster+protect","give","reconcile+settle"],"ending":"better","twist":"self"}

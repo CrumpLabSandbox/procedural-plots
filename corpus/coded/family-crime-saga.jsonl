@@ -1,0 +1,4 @@
+{"id":"family-crime-saga-05","codes":["deceive","deceive","ritual","institution","give","attempt.fail+recruit","find.truth","find.truth","deceive","gain","gain+settle"],"ending":"win","twist":"fake"}
+{"id":"family-crime-saga-10","codes":["steal+love.declare","undertake","capture+bargain","sacrifice","mistake","gain","punish","tell.explain","refuse","punish+death","reconcile"],"ending":"win.cost","twist":"none"}
+{"id":"family-crime-saga-15","codes":["steal+gain","deceive","arrive+find.truth","hide","love.declare+bond","find.truth+give","confront+tell.confess","mistake+kill","illness+protect","arrive+threaten","protect+bargain"],"ending":"win.cost","twist":"none"}
+{"id":"family-crime-saga-20","codes":["bargain","love.declare+gain","betray","find.truth+steal","arrive+threaten","accuse","find.truth","escape","loss","settle"],"ending":"lose","twist":"none"}

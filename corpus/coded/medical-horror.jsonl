@@ -1,0 +1,4 @@
+{"id":"medical-horror-05","codes":["gain","gain","omen","disbelieve","find.person","omen","find.truth","hide","kill","protect+destroy","give+recover"],"ending":"better","twist":"identity"}
+{"id":"medical-horror-10","codes":["illness","find.evidence","institution","protect","find.truth","omen","find.truth","ritual","recover","death","settle"],"ending":"win","twist":"rule"}
+{"id":"medical-horror-15","codes":["illness+find.evidence","institution","find.evidence","illness","find.truth","betray","recover","expose+uprising","attempt.fail+illness","destroy+steal","transform+punish"],"ending":"win.cost","twist":"none"}
+{"id":"medical-horror-20","codes":["mistake","omen","omen+plan","omen","protect","tell.warn","escape+illness","obstacle","undertake","death","omen+resolve"],"ending":"lose","twist":"rule"}

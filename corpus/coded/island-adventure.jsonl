@@ -1,0 +1,4 @@
+{"id":"island-adventure-05","codes":["destroy","find.thing","undertake+recruit","capture+bargain","arrive+find.thing","find.thing","quarrel","arrive+threaten","undertake","destroy+attempt.win","settle+death"],"ending":"win","twist":"none"}
+{"id":"island-adventure-10","codes":["illness+kill","deceive","recover","arrive","find.thing+death.found","make","arrive","deceive","destroy","protect+punish","gain+arrive"],"ending":"win","twist":"none"}
+{"id":"island-adventure-15","codes":["undertake+arrive","tell.explain","find.evidence+vanish","disaster","search","find.evidence","quarrel","find.person","kill","find.thing","gain"],"ending":"win","twist":"none"}
+{"id":"island-adventure-20","codes":["find.thing","tell.confess","find.truth","recruit","capture","find.thing","protect","find.person","protect+tell.confess","persuade","reconcile"],"ending":"win","twist":"none"}

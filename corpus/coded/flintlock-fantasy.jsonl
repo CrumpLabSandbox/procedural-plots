@@ -1,0 +1,4 @@
+{"id":"flintlock-fantasy-05","codes":["everyday","institution","bond","tell.explain","threaten","bargain","omen","refuse+institution","destroy","settle","arrive+omen"],"ending":"win","twist":"rule"}
+{"id":"flintlock-fantasy-10","codes":["everyday","make","institution","refuse+make","omen","tell.explain","find.truth","institution","make","attempt.fail","punish+escape"],"ending":"win","twist":"rule"}
+{"id":"flintlock-fantasy-15","codes":["institution","arrive","tell.warn","make","loss","loss","undertake","fight","omen+find.truth","destroy","reconcile+tell.explain"],"ending":"better","twist":"none"}
+{"id":"flintlock-fantasy-20","codes":["gain+capture","everyday","deceive","quarrel","bargain","uprising+capture","give","obstacle","give","transform","escape+settle"],"ending":"win","twist":"none"}
