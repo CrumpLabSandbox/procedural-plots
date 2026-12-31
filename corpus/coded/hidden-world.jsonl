@@ -1,0 +1,4 @@
+{"id":"hidden-world-05","codes":["find.evidence","find.evidence","find.thing","everyday","persuade","obstacle","tell.confess+tell.explain","threaten","protect","settle","settle"],"ending":"win","twist":"identity"}
+{"id":"hidden-world-10","codes":["escape+find.thing","everyday","mistake+bargain","betray","bargain","capture","betray","capture","fight","death+escape","loss"],"ending":"mixed","twist":"none"}
+{"id":"hidden-world-15","codes":["omen","everyday","bargain","bargain","undertake","death","threaten","persuade+tell.explain","find.truth","punish","settle"],"ending":"win","twist":"identity"}
+{"id":"hidden-world-20","codes":["omen","find.thing","tell.explain","tell.explain","bargain","recruit","capture","find.truth+destroy","transform+persuade","make+bargain","recover"],"ending":"win","twist":"rule"}
