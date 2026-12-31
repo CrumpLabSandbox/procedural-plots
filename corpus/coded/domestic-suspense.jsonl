@@ -1,0 +1,25 @@
+{"id":"domestic-suspense-01","codes":["bargain","find.evidence","find.evidence","hide+deceive","tell.explain","find.truth","tell.confess","kill","protect+expose","institution"],"ending":"mixed","twist":"identity"}
+{"id":"domestic-suspense-02","codes":["arrive","illness","find.evidence","disbelieve","find.truth","tell.explain","deceive+expose","find.truth","expose","recover+leave"],"ending":"win.cost","twist":"none"}
+{"id":"domestic-suspense-03","codes":["love.declare","find.truth","illness","interrupt","accuse","find.truth","tell.explain","tell.confess","punish+give","quarrel"],"ending":"mixed","twist":"culprit"}
+{"id":"domestic-suspense-04","codes":["illness","persuade","tell.explain","threaten","hide","search+deceive","death+ritual","tell.confess","tell.confess","expose"],"ending":"mixed","twist":"known"}
+{"id":"domestic-suspense-05","codes":["find.truth","arrive+bond","hide","steal+accuse","find.evidence","tell.explain","tell.confess","kill+protect","tell.confess","punish+quarrel"],"ending":"mixed","twist":"culprit"}
+{"id":"domestic-suspense-06","codes":["undertake","find.evidence","teach+persuade","disbelieve","arrive+find.truth","tell.explain","find.evidence","tell.confess","find.truth","death.found","hide"],"ending":"mixed","twist":"identity"}
+{"id":"domestic-suspense-07","codes":["arrive","find.evidence","tell.explain","quarrel+hide","find.evidence","escape+disbelieve","capture","escape","find.truth","death"],"ending":"win","twist":"culprit"}
+{"id":"domestic-suspense-08","codes":["bargain","tell.explain","find.evidence","find.evidence","refuse","find.evidence","tell.confess","tell.confess","quarrel+give","settle"],"ending":"win","twist":"ally"}
+{"id":"domestic-suspense-09","codes":["arrive","find.evidence","deceive","expose+persuade","hide","tell.confess","tell.explain","tell.confess","persuade","leave+give"],"ending":"mixed","twist":"motive"}
+{"id":"domestic-suspense-10","codes":["bargain","illness","protect","find.evidence+hide","tell.explain","accuse","tell.confess","tell.confess","accident","death","deceive"],"ending":"reversal","twist":"plan"}
+{"id":"domestic-suspense-11","codes":["arrive+tell.warn","tell.warn","find.evidence","accuse+punish","overhear","recruit","find.truth","interrupt+give","tell.confess","punish+expose","give"],"ending":"win","twist":"enemy"}
+{"id":"domestic-suspense-12","codes":["bargain","deceive","refuse","find.evidence","tell.explain","illness+quarrel","overhear","protect","birth+recover","gain"],"ending":"better","twist":"none"}
+{"id":"domestic-suspense-13","codes":["gain","return.dead","deceive","hide","find.evidence","find.truth","threaten","fight","protect+expose","loss+love.declare"],"ending":"win.cost","twist":"alive"}
+{"id":"domestic-suspense-14","codes":["persuade","disguise","vanish","find.evidence","find.evidence","tell.explain","find.truth","tell.confess+plan","kill","punish"],"ending":"win","twist":"ally"}
+{"id":"domestic-suspense-15","codes":["other: sets up control over his wife","deceive","obstacle","deceive","recruit","find.truth+punish","attempt.win","escape","bargain","leave+punish"],"ending":"win","twist":"none"}
+{"id":"domestic-suspense-16","codes":["obstacle","illness+find.evidence","find.evidence","tell.explain","tell.explain","accuse","find.evidence","escape","protect","vanish"],"ending":"open","twist":"none"}
+{"id":"domestic-suspense-17","codes":["vanish+find.evidence","hide","hide","mistake","deceive+punish","hide","find.person","tell.explain","institution","leave+expose"],"ending":"lose","twist":"nothing"}
+{"id":"domestic-suspense-18","codes":["deceive","illness","bargain","tell.explain+punish","deceive","overhear","disguise+deceive","disbelieve","deceive","gain"],"ending":"win","twist":"turned"}
+{"id":"domestic-suspense-19","codes":["undertake","find.evidence","tell.explain","hide","tell.confess","find.evidence","find.truth","tell.confess","bargain+fight","ritual+death"],"ending":"mixed","twist":"identity"}
+{"id":"domestic-suspense-20","codes":["overhear","deceive","disbelieve","attempt.fail","find.evidence","capture+destroy","find.person","tell.explain","protect","punish+tell.confess","settle"],"ending":"win","twist":"known"}
+{"id":"domestic-suspense-21","codes":["bargain","destroy","destroy","attempt.fail+destroy","tell.explain","recruit","illness","find.evidence","tell.confess","reconcile"],"ending":"better","twist":"culprit"}
+{"id":"domestic-suspense-22","codes":["give","accuse","hide","threaten","threaten","find.truth","accuse","tell.confess","refuse","tell.confess","expose"],"ending":"lose","twist":"motive"}
+{"id":"domestic-suspense-23","codes":["find.evidence","find.evidence","kill","tell.explain","kill","tell.confess","make","everyday","death","gain"],"ending":"win","twist":"turned"}
+{"id":"domestic-suspense-24","codes":["undertake","accuse","illness+accuse","tell.explain","search","find.evidence","find.truth","find.person","refuse","settle"],"ending":"better","twist":"motive"}
+{"id":"domestic-suspense-25","codes":["capture","disguise+deceive","accuse","bargain","tell.confess","find.person","protect","overhear","expose+punish","punish+reconcile"],"ending":"win.cost","twist":"motive"}

@@ -1,0 +1,25 @@
+{"id":"grief-story-01","codes":["death","loss","arrive","recruit","bond+illness","find.truth","grieve+destroy","overhear+resolve","give","leave+settle"],"ending":"better","twist":"known"}
+{"id":"grief-story-02","codes":["everyday","institution","attempt.fail","find.thing","find.truth","tell.confess","quarrel","ritual+loss","give","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-03","codes":["vanish","refuse","institution","hide","deceive","quarrel","find.evidence","deceive","ritual","birth+settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-04","codes":["death","recruit","quarrel","tell.explain","find.evidence","accuse+fight","leave","grieve","attempt.win","loss+give"],"ending":"mixed","twist":"none"}
+{"id":"grief-story-05","codes":["tell.explain","give","undertake","tell.explain","persuade","tell.explain","find.truth","find.person","resolve","give+destroy"],"ending":"better","twist":"identity"}
+{"id":"grief-story-06","codes":["obstacle","attempt.fail","quarrel","leave","search","find.person","tell.confess","bond","bond","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-07","codes":["death","obstacle","undertake","find.truth","find.truth","arrive","tell.confess","make+bond","make","ritual"],"ending":"better","twist":"known"}
+{"id":"grief-story-08","codes":["death","everyday","everyday","grieve","hide","search","tell.confess","tell.explain","resolve","death+ritual"],"ending":"better","twist":"none"}
+{"id":"grief-story-09","codes":["undertake","obstacle","tell.explain","quarrel","find.evidence","find.truth","find.truth","teach","grieve","resolve"],"ending":"better","twist":"other: his wife had a hidden pastime"}
+{"id":"grief-story-10","codes":["death","travel","arrive","quarrel","obstacle","tell.explain","overhear","refuse","give","give","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-11","codes":["hide","arrive+find.evidence","bond","disguise","arrive","quarrel+accuse","tell.confess","leave","find.truth","reconcile+give","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-12","codes":["death","ritual","hide","hide","grieve","institution","tell.confess","leave","bond","leave","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-13","codes":["everyday","death.found","death.found","leave","arrive","bond","give","grieve","tell.confess","reconcile+leave","gain"],"ending":"better","twist":"none"}
+{"id":"grief-story-14","codes":["persuade","refuse","grieve","quarrel","leave","search","find.person","protect","tell.explain","bond+death","resolve"],"ending":"better","twist":"none"}
+{"id":"grief-story-15","codes":["death","quarrel","bargain+make","quarrel","persuade","deceive","find.truth","find.evidence","find.truth","reconcile+grieve","settle"],"ending":"better","twist":"other: a dead brother was never mentioned"}
+{"id":"grief-story-16","codes":["travel","deceive","interrupt","bond","tell.explain","quarrel","accident","travel","leave","tell.confess","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-17","codes":["grieve+make","give","arrive","persuade","make","love.declare","tell.explain","persuade","attempt.fail+leave","make","gain+death"],"ending":"mixed","twist":"none"}
+{"id":"grief-story-18","codes":["death.found","persuade","everyday","hide","ritual","grieve","persuade","tell.explain","persuade","tell.explain","give"],"ending":"better","twist":"known"}
+{"id":"grief-story-19","codes":["give","search","travel","overhear","undertake+deceive","threaten","tell.explain","bond","resolve","death.found","grieve"],"ending":"better","twist":"none"}
+{"id":"grief-story-20","codes":["death","grieve","quarrel","hide","interrupt","quarrel","find.thing","tell.confess","reconcile","destroy+reconcile","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-21","codes":["illness","illness","illness","leave","love.declare","disguise","refuse","death+grieve","death+grieve","ritual"],"ending":"mixed","twist":"none"}
+{"id":"grief-story-22","codes":["death","death.found","search","search+ritual","threaten","tell.explain","mistake","persuade","resolve+make","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-23","codes":["undertake","find.evidence+hide","tell.warn","quarrel","give","tell.explain","find.truth","persuade","find.truth+grieve","punish","settle"],"ending":"better","twist":"fake"}
+{"id":"grief-story-24","codes":["deceive","find.truth","mistake","deceive","accuse","hide","find.thing+grieve","tell.confess","tell.explain+bond","deceive","find.truth+hide"],"ending":"better","twist":"none"}
+{"id":"grief-story-25","codes":["ritual","make","tell.confess","tell.confess","find.truth","destroy","other: rescues a wrecked manuscript and reads it aloud","find.truth","bond","resolve","settle"],"ending":"better","twist":"none"}

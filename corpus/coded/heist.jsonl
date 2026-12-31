@@ -1,0 +1,25 @@
+{"id":"heist-01","codes":["persuade","refuse+find.truth","recruit","plan","obstacle","attempt.win","find.thing+steal","protect+fight","deceive","loss","gain+settle"],"ending":"win","twist":"none"}
+{"id":"heist-02","codes":["threaten","find.evidence","find.thing","plan","disaster","interrupt+tell.explain","bargain","deceive+steal","fight","betray","kill+settle"],"ending":"mixed","twist":"other: the money belongs to the creditor"}
+{"id":"heist-03","codes":["loss","tell.explain","recruit","plan","threaten+overhear","obstacle","attempt.win","tell.confess","bargain","gain"],"ending":"win","twist":"fake"}
+{"id":"heist-04","codes":["death","find.truth","obstacle","recruit","plan","obstacle","steal","kill","death","expose","punish"],"ending":"win.cost","twist":"none"}
+{"id":"heist-05","codes":["institution","find.truth","plan","plan","hide","obstacle","attempt.win","interrupt","recruit","punish+expose"],"ending":"win","twist":"none"}
+{"id":"heist-06","codes":["recruit","persuade+find.truth","obstacle","plan","undertake","deceive","disaster","attempt.win+illness","protect","punish","hide"],"ending":"win.cost","twist":"none"}
+{"id":"heist-07","codes":["mistake+find.evidence","find.truth","overhear","bargain","deceive+resolve","steal","betray","punish","refuse","gain","punish"],"ending":"win","twist":"identity"}
+{"id":"heist-08","codes":["disaster","undertake","recruit","disguise","steal","find.truth","deceive","bargain","deceive","death+leave","ritual"],"ending":"win.cost","twist":"fake"}
+{"id":"heist-09","codes":["obstacle","bargain","interrupt","deceive","capture","tell.confess","quarrel+resolve","sacrifice","sacrifice","disaster","recover+deceive"],"ending":"better","twist":"motive"}
+{"id":"heist-10","codes":["disaster","obstacle","recruit","arrive+tell.warn","obstacle","bargain","deceive","sacrifice+death","escape","give","institution"],"ending":"win.cost","twist":"none"}
+{"id":"heist-11","codes":["love.declare","persuade","undertake","steal","betray","arrive","find.truth","find.truth","vanish","punish+settle"],"ending":"mixed","twist":"ally"}
+{"id":"heist-12","codes":["plan","quarrel+plan","recruit","deceive","steal","tell.explain","illness","protect","sacrifice","protect","punish+gain"],"ending":"better","twist":"none"}
+{"id":"heist-13","codes":["arrive","interrupt","find.truth","bargain","deceive+capture","attempt.fail","find.truth","persuade","steal","loss","steal"],"ending":"win","twist":"motive"}
+{"id":"heist-14","codes":["death","uprising","plan","plan","steal","find.thing","find.truth","betray+deceive","kill","leave","give+settle"],"ending":"win.cost","twist":"ally"}
+{"id":"heist-15","codes":["arrive","tell.confess","bargain","recruit","disguise","mistake","destroy","deceive","interrupt+bargain","find.truth","bond"],"ending":"better","twist":"fake"}
+{"id":"heist-16","codes":["tell.explain","persuade","tell.explain","recruit","undertake","threaten","attempt.fail","attempt.win","death","expose","punish+gain"],"ending":"win.cost","twist":"none"}
+{"id":"heist-17","codes":["threaten","plan","make","steal","find.truth","find.truth","obstacle","expose","kill","threaten","bargain+sacrifice"],"ending":"win.cost","twist":"culprit"}
+{"id":"heist-18","codes":["institution","accuse","recruit","find.truth","plan","accident","resolve","protect+attempt.fail","punish","expose","punish+gain"],"ending":"win.cost","twist":"none"}
+{"id":"heist-19","codes":["persuade+refuse","persuade","bond+give","find.thing","resolve","steal","interrupt","protect","punish+escape","punish","ritual"],"ending":"win.cost","twist":"none"}
+{"id":"heist-20","codes":["recruit","overhear","deceive","overhear","deceive","disguise","capture","tell.confess","kill","overhear","settle"],"ending":"win","twist":"ally"}
+{"id":"heist-21","codes":["disguise","find.truth","undertake","recruit","bargain+tell.warn","interrupt+mistake","destroy","steal","loss","attempt.win","loss"],"ending":"lose","twist":"none"}
+{"id":"heist-22","codes":["obstacle","persuade","find.evidence","capture","find.truth","loss","search+refuse","death","kill","find.thing","tell.confess"],"ending":"lose","twist":"nothing"}
+{"id":"heist-23","codes":["institution","resolve","tell.explain","find.truth","steal","ritual","deceive","hide","sacrifice","fight+kill","ritual"],"ending":"win.cost","twist":"none"}
+{"id":"heist-24","codes":["find.truth","plan","plan","find.truth","interrupt","bargain","steal","search","punish","expose","gain+give"],"ending":"win.cost","twist":"none"}
+{"id":"heist-25","codes":["loss","tell.confess","give","overhear","plan","obstacle","protect","gain","deceive","gain","tell.confess+punish"],"ending":"win.cost","twist":"none"}

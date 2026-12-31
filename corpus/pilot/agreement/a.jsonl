@@ -1,0 +1,50 @@
+{"id":"cozy-mystery-02","codes":["find.evidence","find.truth","threaten","find.evidence","find.person","tell.confess","find.evidence","find.evidence","tell.confess","ritual"],"ending":"win","twist":"culprit"}
+{"id":"cozy-mystery-07","codes":["death","find.evidence","tell.confess","find.truth","tell.confess","find.truth","find.truth","tell.confess","hide","settle+give"],"ending":"win","twist":"culprit"}
+{"id":"cozy-mystery-12","codes":["find.thing+disguise","find.truth","capture","protect","find.truth","find.evidence","tell.confess","threaten","gain+loss","quarrel"],"ending":"win","twist":"culprit"}
+{"id":"cozy-mystery-17","codes":["steal","punish","find.evidence","find.evidence","tell.confess","find.truth","tell.confess","tell.confess","tell.confess+punish","reconcile"],"ending":"better","twist":"fake"}
+{"id":"cozy-mystery-22","codes":["death+escape","persuade","find.evidence","find.evidence","find.truth","tell.confess","tell.explain","tell.explain","hide","ritual"],"ending":"win","twist":"motive"}
+{"id":"domestic-suspense-02","codes":["arrive","illness","find.evidence","accuse","find.truth","tell.explain","deceive","find.truth","punish","recover+leave"],"ending":"win.cost","twist":"none"}
+{"id":"domestic-suspense-07","codes":["arrive","find.evidence","tell.explain","quarrel+hide","find.evidence","attempt.fail","capture","escape","find.truth","death"],"ending":"win","twist":"culprit"}
+{"id":"domestic-suspense-12","codes":["persuade","deceive","refuse","find.evidence","tell.explain","obstacle","overhear","protect","other: a baby is born and healed","gain"],"ending":"better","twist":"none"}
+{"id":"domestic-suspense-17","codes":["other: a person goes missing","hide","hide","mistake","deceive+capture","hide","find.person","tell.explain","institution","leave+expose"],"ending":"lose","twist":"culprit"}
+{"id":"domestic-suspense-22","codes":["give","find.evidence","hide","threaten","threaten","find.truth","accuse","tell.confess","refuse","tell.confess","expose"],"ending":"reversal","twist":"motive"}
+{"id":"farce-02","codes":["death","hide+disguise","mistake","gain","interrupt+escape","disguise","hide","recover","overhear","give+punish"],"ending":"reversal","twist":"other: the dead man was alive"}
+{"id":"farce-07","codes":["plan","interrupt","mistake","mistake+deceive","arrive+mistake","hide","mistake","deceive+mistake","other: an intoxicated character loses all restraint","fight","leave"],"ending":"lose","twist":"none"}
+{"id":"farce-12","codes":["obstacle","recruit","deceive","deceive","obstacle","deceive","deceive","obstacle+hide","hide","deceive","find.truth"],"ending":"win","twist":"fake"}
+{"id":"farce-17","codes":["deceive","arrive","capture","find.truth","mistake","mistake","attempt.fail","threaten","tell.confess","tell.explain+reconcile","settle"],"ending":"win","twist":"known"}
+{"id":"farce-22","codes":["obstacle","bargain","deceive","mistake","deceive","mistake","obstacle","deceive","find.truth","tell.confess","mistake"],"ending":"reversal","twist":"other: the deceived women were cheating too"}
+{"id":"first-contact-02","codes":["find.thing","omen","persuade","institution","bargain","tell.explain","find.truth","threaten","sacrifice+protect","gain+loss","gain"],"ending":"better","twist":"none"}
+{"id":"first-contact-07","codes":["illness","persuade","find.evidence","attempt.win","find.truth","destroy","omen","persuade","reconcile","recover+transform"],"ending":"win","twist":"rule"}
+{"id":"first-contact-12","codes":["find.evidence","mistake","find.evidence","mistake","attempt.win","find.truth","obstacle","protect","destroy","settle","omen"],"ending":"mixed","twist":"none"}
+{"id":"first-contact-17","codes":["omen","mistake","find.evidence","tell.explain","institution","refuse","attempt.fail","attempt.win","bond","settle"],"ending":"mixed","twist":"none"}
+{"id":"first-contact-22","codes":["capture+mistake","obstacle","bond","find.truth","capture+bargain","disguise","institution","tell.confess+punish","punish","settle"],"ending":"win","twist":"none"}
+{"id":"folk-horror-02","codes":["love.declare","tell.warn","refuse","give+omen","omen","tell.confess","death.found","transform","give+punish","transform+settle"],"ending":"reversal","twist":"rule"}
+{"id":"folk-horror-07","codes":["undertake","give","everyday","omen","find.truth","tell.explain","tell.explain","transform","destroy+recover","escape+disaster"],"ending":"win.cost","twist":"rule"}
+{"id":"folk-horror-12","codes":["institution","find.thing","tell.explain","omen","death.found","tell.explain","tell.explain","refuse+deceive","kill+attempt.fail","sacrifice","settle"],"ending":"lose","twist":"rule"}
+{"id":"folk-horror-17","codes":["arrive+illness","undertake","ritual+death","transform","attempt.fail","tell.confess","tell.explain","kill+fight","ritual+sacrifice","transform+death","destroy+death"],"ending":"win.cost","twist":"rule"}
+{"id":"folk-horror-22","codes":["arrive","find.truth","persuade","tell.explain","persuade","find.truth","plan","capture","kill","settle","leave+settle"],"ending":"win","twist":"other: the elders' wives had secretly turned against them"}
+{"id":"grief-story-02","codes":["everyday","obstacle","attempt.fail","find.thing","find.truth","tell.confess","quarrel","ritual+reconcile","give","settle"],"ending":"better","twist":"known"}
+{"id":"grief-story-07","codes":["death","persuade+find.truth","undertake","find.truth","find.truth","arrive+persuade","tell.confess","make+bond","make","ritual"],"ending":"win","twist":"known"}
+{"id":"grief-story-12","codes":["death","ritual","give+refuse","hide","grieve","institution","tell.confess","leave","bond","leave","settle"],"ending":"better","twist":"none"}
+{"id":"grief-story-17","codes":["grieve","loss+give","arrive","persuade","make","love.declare","expose","persuade","attempt.fail+leave","make","gain+death"],"ending":"mixed","twist":"none"}
+{"id":"grief-story-22","codes":["death","give","undertake","ritual","threaten","tell.explain","mistake","persuade","make","leave+give"],"ending":"better","twist":"identity"}
+{"id":"heist-02","codes":["threaten","find.evidence","find.thing","plan","disaster+capture","interrupt+tell.explain","bargain","deceive","arrive+fight","betray","kill+settle"],"ending":"mixed","twist":"ally"}
+{"id":"heist-07","codes":["find.evidence+mistake","find.truth","overhear","recruit","deceive+resolve","steal","betray","punish","refuse","gain+leave","punish"],"ending":"win","twist":"identity"}
+{"id":"heist-12","codes":["find.evidence","plan","recruit","deceive","steal+disguise","find.truth+persuade","illness","protect","sacrifice","recover+deceive","punish+gain"],"ending":"better","twist":"none"}
+{"id":"heist-17","codes":["threaten","plan","make","steal","find.thing","find.truth","obstacle","expose","kill","threaten","bargain+settle"],"ending":"win.cost","twist":"culprit"}
+{"id":"heist-22","codes":["obstacle","plan","overhear","capture","find.truth","loss","refuse","fight+death","kill","find.thing","tell.confess"],"ending":"lose","twist":"other: nobody had stolen the diamond"}
+{"id":"migration-story-02","codes":["undertake","settle","bargain","institution","love.declare","quarrel","institution","find.truth+bargain","reconcile","give+resolve"],"ending":"better","twist":"none"}
+{"id":"migration-story-07","codes":["leave","protect","bargain","capture","arrive","undertake","find.person","institution","refuse+give","deceive+quarrel"],"ending":"lose","twist":"none"}
+{"id":"migration-story-12","codes":["leave","deceive","obstacle","expose","bargain","leave+tell.explain","refuse+institution","death","leave","destroy+punish","leave"],"ending":"lose","twist":"none"}
+{"id":"migration-story-17","codes":["arrive+death.found","settle","persuade","recruit","other: a mass protest march","fight","fight","kill","bargain","sacrifice+refuse","punish"],"ending":"win.cost","twist":"none"}
+{"id":"migration-story-22","codes":["institution","make+hide","bargain","leave","threaten","deceive","arrive+illness","tell.explain+death","obstacle","give","make"],"ending":"win.cost","twist":"none"}
+{"id":"quest-fantasy-02","codes":["steal+omen","bargain","travel+disguise","omen","destroy","find.truth","obstacle","persuade","reconcile","recover+give"],"ending":"win","twist":"culprit"}
+{"id":"quest-fantasy-07","codes":["obstacle","undertake","hide","travel","find.thing","tell.explain","bargain","mistake+steal","attempt.fail+disaster","arrive+protect"],"ending":"lose","twist":"enemy"}
+{"id":"quest-fantasy-12","codes":["arrive","recover+omen","gain","disaster","undertake","protect","obstacle","undertake+tell.warn","sacrifice","settle"],"ending":"win.cost","twist":"none"}
+{"id":"quest-fantasy-17","codes":["death+undertake","obstacle","bargain","tell.explain","sacrifice+refuse","attempt.win","obstacle","attempt.win","sacrifice","escape+death"],"ending":"win.cost","twist":"none"}
+{"id":"quest-fantasy-22","codes":["find.truth+undertake","recruit","travel","leave","arrive","steal","find.truth","sacrifice","sacrifice","settle"],"ending":"win.cost","twist":"none"}
+{"id":"second-chance-02","codes":["persuade","arrive","obstacle+find.truth","give+bond","tell.confess+reconcile","find.truth","tell.confess+leave","tell.warn","reconcile"],"ending":"win","twist":"motive"}
+{"id":"second-chance-07","codes":["arrive","threaten","bond","find.thing+tell.confess","find.truth","plan","attempt.win","punish","love.declare"],"ending":"win.cost","twist":"none"}
+{"id":"second-chance-12","codes":["arrive","refuse","plan","tell.confess","tell.confess+reconcile","love.declare","find.truth","threaten+tell.confess","punish+reconcile","attempt.fail+settle"],"ending":"win.cost","twist":"known"}
+{"id":"second-chance-17","codes":["love.declare+leave","refuse","find.thing","find.truth","tell.confess","find.truth","find.person","grieve","refuse+death","reconcile"],"ending":"win.cost","twist":"culprit"}
+{"id":"second-chance-22","codes":["recruit","gain","everyday","bargain","bond","find.truth+leave","disaster+bond","grieve+bond","find.person","reconcile+leave"],"ending":"win","twist":"none"}
