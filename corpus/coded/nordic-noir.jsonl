@@ -1,0 +1,4 @@
+{"id":"nordic-noir-05","codes":["death.found","arrive+capture","institution","find.evidence","find.truth","tell.explain","find.truth","betray","escape+capture","leave"],"ending":"mixed","twist":"culprit"}
+{"id":"nordic-noir-10","codes":["death.found","find.evidence","tell.explain","find.evidence","persuade","tell.explain","find.truth","find.truth","tell.confess","persuade","death+expose"],"ending":"win.cost","twist":"culprit"}
+{"id":"nordic-noir-15","codes":["death.found","undertake","tell.explain","hide","tell.explain","find.truth","hide","obstacle+protect","tell.confess","tell.confess","punish+tell.confess"],"ending":"win.cost","twist":"culprit"}
+{"id":"nordic-noir-20","codes":["death.found","find.evidence","search","hide","search","tell.explain","deceive","find.truth","find.truth","refuse","hide"],"ending":"better","twist":"identity"}

@@ -1,0 +1,4 @@
+{"id":"bounty-hunter-western-05","codes":["capture","recruit","accident","bargain","find.truth+destroy","obstacle","give","leave","illness","kill","protect+deceive"],"ending":"mixed","twist":"ally"}
+{"id":"bounty-hunter-western-10","codes":["ritual","make","undertake","persuade","find.person","death","ritual","tell.confess+persuade","kill","interrupt","tell.confess+destroy"],"ending":"win.cost","twist":"none"}
+{"id":"bounty-hunter-western-15","codes":["institution","find.evidence","deceive+find.truth","tell.confess","capture+death","destroy","punish","destroy","uprising","loss","destroy"],"ending":"win","twist":"none"}
+{"id":"bounty-hunter-western-20","codes":["capture+escape","capture","deceive","capture","find.truth","tell.explain","accuse","institution","capture+protect","bargain","find.person+gain"],"ending":"better","twist":"ally"}

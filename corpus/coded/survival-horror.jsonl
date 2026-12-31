@@ -1,0 +1,4 @@
+{"id":"survival-horror-05","codes":["capture","omen","find.evidence","attempt.fail","find.truth+plan","travel","tell.confess","kill","attempt.win","escape","grieve"],"ending":"win.cost","twist":"none"}
+{"id":"survival-horror-10","codes":["undertake","omen","tell.explain","obstacle","transform","find.truth","attempt.win","destroy+capture","protect","transform"],"ending":"win","twist":"none"}
+{"id":"survival-horror-15","codes":["transform","omen","transform","reconcile+plan","find.truth","tell.explain","find.person","protect","protect","protect","recover+punish"],"ending":"win","twist":"alive"}
+{"id":"survival-horror-20","codes":["omen","give","obstacle","overhear","tell.explain","refuse+destroy","protect","confront","leave","capture","protect+settle"],"ending":"win.cost","twist":"none"}

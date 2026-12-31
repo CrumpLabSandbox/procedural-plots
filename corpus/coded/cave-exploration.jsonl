@@ -1,0 +1,4 @@
+{"id":"cave-exploration-05","codes":["undertake","tell.warn","mistake","attempt.win","obstacle","refuse","travel","find.truth","undertake","contact","find.person+reconcile"],"ending":"win","twist":"enemy"}
+{"id":"cave-exploration-10","codes":["arrive","tell.explain","undertake+recruit","hide","find.evidence","find.evidence","tell.warn","refuse+find.evidence","protect","disaster","settle"],"ending":"win","twist":"none"}
+{"id":"cave-exploration-15","codes":["accident","find.thing","travel","capture","reconcile","arrive","find.evidence","find.truth","escape","find.evidence","refuse+reconcile"],"ending":"win","twist":"none"}
+{"id":"cave-exploration-20","codes":["undertake","attempt.fail","tell.explain","undertake","find.thing","tell.confess","destroy","find.truth","attempt.win","institution","bargain"],"ending":"better","twist":"none"}

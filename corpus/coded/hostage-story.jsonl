@@ -1,0 +1,4 @@
+{"id":"hostage-story-05","codes":["capture","bargain","refuse","protect","expose","plan","fight+betray","kill","attempt.win","death+escape","expose"],"ending":"win.cost","twist":"fake"}
+{"id":"hostage-story-10","codes":["capture+threaten","everyday","threaten+deceive","hide","quarrel","find.evidence","tell.explain","tell.explain","tell.confess","punish+reconcile","institution"],"ending":"better","twist":"fake"}
+{"id":"hostage-story-15","codes":["capture","arrive+death.found","deceive","bond","find.truth","tell.explain+gain","bargain","arrive","find.person","refuse+quarrel","bargain"],"ending":"better","twist":"none"}
+{"id":"hostage-story-20","codes":["threaten","threaten","ritual","everyday","protect","bond","tell.explain","give","teach","attempt.win","loss+gain"],"ending":"mixed","twist":"none"}
