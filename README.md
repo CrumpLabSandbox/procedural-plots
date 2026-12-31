@@ -1,3 +1,25 @@
 # procedural-plots
 
-A CrumpLab sandbox project for procedural plots.
+A procedural plot generator. It samples from banks of genres, characters, places and events under a grammar that decides what can happen next, and gives you a storyboard with a cast, scenes, conversations and planted twists.
+
+**Try it:** https://crumplabsandbox.github.io/procedural-plots/
+
+Set what you care about and leave the rest random. You can reroll one character or everything from one scene on, choose a different next event, share a plot by link, and download it as JSON or Markdown.
+
+The banks are starter size for now. [PLAN.md](PLAN.md) covers what comes next, including turning a plot into a short movie.
+
+## Run it locally
+
+There is no build step. The site needs a local server because it loads JSON files:
+
+```bash
+npm run serve                      # then open http://localhost:8000
+npm test                           # checks 1,000 random plots
+node tests/print.js myseed 3 long  # print three long plots
+```
+
+## Files
+
+- `data/`: the banks. Add an entry to a list and the generator uses it.
+- `js/engine/`: the generator. It has no browser code, so it also runs in Node.
+- `js/app.js`, `index.html`, `css/`: the site.

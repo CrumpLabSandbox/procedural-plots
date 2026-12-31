@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedural Plots</title>
+<meta name="description" content="Generate story plots and storyboards from banks of characters, places, events and twists.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="site">
+  <h1>Procedural Plots</h1>
+  <p>Set what you care about and leave the rest random.</p>
+</header>
+<div class="layout">
+  <form id="controls" autocomplete="off">
+    <button type="submit" class="primary">New plot</button>
+    <details id="settings" open>
+      <summary>Settings</summary>
+      <label>Genre <select name="genre"></select></label>
+      <label>Subgenre <select name="subgenre"></select></label>
+      <label>Main conflict <select name="conflict"></select></label>
+      <label>Structure <select name="structure"></select></label>
+      <label>Length <select name="length"></select></label>
+      <label>Ending <select name="ending"></select></label>
+      <label>Twists <select name="twists"></select></label>
+      <label>Cast size <select name="castSize"></select></label>
+      <label>Chaos <input type="range" name="chaos" min="0" max="1" step="0.1" value="0.5">
+        <span class="hint">Low follows the likeliest next event. High allows surprises.</span></label>
+      <label>Seed <input type="text" name="seed" maxlength="40" spellcheck="false">
+        <span class="hint">The same seed and settings always give the same plot.</span></label>
+    </details>
+  </form>
+  <main id="plot" aria-live="polite"><p>Loading…</p></main>
+</div>
+<div id="toast" role="status"></div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { loadBank } from '../js/engine/load-node.js';
+import { generate } from '../js/engine/generate.js';
+
+const bank = loadBank();
+const SEEDS = Number(process.env.SEEDS ?? 1000);
+const lengths = ['short', 'standard', 'long'];
+const plots = Array.from({ length: SEEDS }, (_, i) => generate(bank, { seed: `t${i}`, length: lengths[i % 3], chaos: (i % 5) / 4 }));
+
+const each = check => plots.forEach(p => {
+  try { check(p); } catch (e) { e.message = `seed ${p.options.seed} (${p.conflict.id}, ${p.options.length}): ${e.message}`; throw e; }
+});
+
+test('every plot settles its main conflict and closes its threads', () => each(p => {
+  assert.ok(p.ending, 'no climax');
+  assert.deepEqual(p.openThreads, []);
+  assert.equal(p.scenes.at(-1).phase, 'epilogue');
+}));
+
+test('nobody acts after dying or leaving for good', () => each(p => {
+  p.scenes.forEach((s, i) => {
+    const before = p.scenes[i - 1]?.status ?? [];
+    for (const id of s.present) for (const u of ['dead', 'gone']) assert.ok(!before.includes(`${u}(${id})`), `${id} is ${u} in scene ${i}`);
+  });
+}));
+
+test('no template slots are left in the text', () => each(p => {
+  assert.doesNotMatch(JSON.stringify([p.title, p.logline, p.scenes.map(s => [s.events.map(e => e.text), s.talk, s.clues])]), /undefined|\{[A-Z][.}]|NaN/);
+}));
+
+test('first names are distinct within a plot', () => each(p => assert.equal(new Set(p.cast.map(c => c.first)).size, p.cast.length)));
+
+test('each planted clue comes before its twist', () => each(p => {
+  for (const s of p.scenes) for (const c of s.clues) assert.ok(s.n < c.paysOff);
+}));
+
+test('twists appear when asked for, and not otherwise', () => {
+  const count = p => p.scenes.flatMap(s => s.events).filter(e => e.family === 'twist').length;
+  for (let i = 0; i < 100; i++) {
+    assert.equal(count(generate(bank, { seed: `w${i}`, twists: 0 })), 0);
+    assert.ok(count(generate(bank, { seed: `w${i}`, twists: 2 })) >= 1);
+  }
+});
+
+test('the same seed gives the same plot', () => {
+  for (let i = 0; i < 20; i++) assert.deepEqual(generate(bank, { seed: `d${i}` }), generate(bank, { seed: `d${i}` }));
+});
+
+test('rerolling a scene keeps every earlier event', () => {
+  const events = p => p.scenes.slice(0, 5).map(s => s.events);
+  for (let i = 0; i < 50; i++) {
+    assert.deepEqual(events(generate(bank, { seed: `r${i}` })), events(generate(bank, { seed: `r${i}`, rerolls: { s5: 1 } })));
+  }
+});
+
+test('picking an alternative uses it', () => {
+  for (let i = 0; i < 50; i++) {
+    const p = generate(bank, { seed: `p${i}` });
+    const alt = p.scenes[3].alternatives[0];
+    if (alt) assert.equal(generate(bank, { seed: `p${i}`, picks: { 3: alt.key } }).scenes[3].events[0].key, alt.key);
+  }
+});
+
+test('every ending can be requested for every conflict', () => {
+  for (const c of bank.conflicts) for (const ending of ['win', 'lose', 'mixed']) {
+    assert.equal(generate(bank, { seed: 'e', conflict: c.id, ending }).ending, ending);
+  }
+});
+
+test('every event is reachable and none dominates', { skip: SEEDS < 1000 }, () => {
+  const count = {};
+  for (const p of plots) for (const id of new Set(p.scenes.flatMap(s => s.events.map(e => e.id)))) count[id] = (count[id] ?? 0) + 1;
+  assert.deepEqual(bank.events.filter(e => !count[e.id]).map(e => e.id), []);
+  const common = Object.entries(count).filter(([, n]) => n > SEEDS * 0.6);
+  assert.deepEqual(common, []);
+});

@@ -1,0 +1,359 @@
+// Builds a complete plot from the banks and a set of options.
+import { makeRng } from './rng.js';
+import { State, parse, ground, threadArgs } from './state.js';
+import { fill, article, definite, bare } from './text.js';
+import { compileEvents, candidates, candidateKey } from './grammar.js';
+
+export const VERSION = 1;
+
+export function prepare(raw) {
+  return { ...raw.worlds, ...raw.grammar, characters: raw.characters, events: compileEvents(raw.events) };
+}
+
+// options: seed, genre, subgenre, conflict, structure, length, ending, twists, castSize, chaos,
+//   rerolls: { c2: 1, s5: 3 }, picks: { 5: candidateKey }. Anything left out is random.
+export function generate(bank, options = {}) {
+  const seed = String(options.seed ?? 'plot');
+  const rerolls = options.rerolls ?? {};
+  const picks = options.picks ?? {};
+  const chaos = options.chaos ?? 0.5;
+  const stream = name => makeRng(`${seed}:${name}:${rerolls[name] ?? 0}`);
+
+  // Premise. Each choice has its own stream, so fixing one leaves the rest alone.
+  const genre = bank.genres.find(g => g.id === options.genre) ?? stream('genre').pick(bank.genres);
+  const subgenre = genre.subgenres.includes(options.subgenre) ? options.subgenre : stream('subgenre').pick(genre.subgenres);
+  const worldId = stream('world').pick(genre.worlds);
+  const world = bank.worlds[worldId];
+  const setting = stream('setting').pick(world.settings);
+  const conflict = bank.conflicts.find(c => c.id === options.conflict) ??
+    stream('conflict').weighted(bank.conflicts, c => genre.conflicts[c.id] ?? 0.1);
+  const structure = bank.structures.find(s => s.id === options.structure) ??
+    stream('structure').weighted(bank.structures, s => (genre.structures?.includes(s.id) ? 4 : ['three_act', 'five_act', 'kishotenketsu'].includes(s.id) ? 1 : 0));
+  const lengthId = bank.lengths[options.length] ? options.length : 'standard';
+  const length = bank.lengths[lengthId];
+  const twistCount = options.twists ?? length.twists;
+  const theme = stream('theme').pick(bank.themes);
+  const tone = stream('tone').pick(bank.tones);
+  const endings = options.ending ? { win: 0, lose: 0, mixed: 0, [options.ending]: 1 } : genre.endings ?? { win: 1.3, mixed: 1.2, lose: 1 };
+
+  const castSize = options.castSize ?? { short: 5, standard: 6, long: 8 }[lengthId];
+  const cast = makeCast(bank.characters, world, conflict, castSize, stream);
+  const [protagonist, antagonist] = [cast[0].id, cast[1].id];
+  const third = conflict.needs.some(n => ['victim', 'beloved', 'missing'].includes(n)) ? cast[2].id : null;
+
+  const objects = stream('objects').sample(bank.objects, 3).map((text, i) => ({ id: `o${i}`, text }));
+  const places = stream('places').sample(world.places, { short: 4, standard: 6, long: 9 }[lengthId]);
+
+  // Starting state
+  const state = new State();
+  const roles = { A: protagonist, B: antagonist, C: third, V: third, O: 'o0', S: 's0' };
+  const add = (pattern, binding = {}) => state.apply([parse(pattern)], binding);
+  add(`protagonist(${protagonist})`);
+  add(`antagonist(${antagonist})`);
+  for (const p of conflict.setup) add(p, roles);
+  if (conflict.needs.includes('object')) add('mainObject(o0)');
+  for (const o of objects) if (![...state.facts].some(f => f.startsWith('has(') && f.endsWith(`,${o.id})`))) add(`unowned(${o.id})`);
+
+  for (const a of cast) for (const b of cast) if (a.age - b.age >= 17) add(`elder(${a.id},${b.id})`);
+
+  const lateArrivals = castSize >= 7 ? 2 : castSize >= 5 ? 1 : 0;
+  for (const c of cast.slice(castSize - lateArrivals)) add(`offstage(${c.id})`);
+
+  const names = Object.fromEntries(cast.map(c => [c.id, c.first]));
+  const secrets = makeSecrets(bank.secretTexts, conflict, cast, names, roles, state, stream('secrets'));
+  for (const s of secrets) {
+    if (s.about) { add(`about(${s.id},${s.about})`); add(`knows(${s.about},${s.id})`); }
+    if (s.main) add(`mainSecret(${s.id})`);
+  }
+  const mainThread = `${conflict.thread}(${protagonist},${antagonist})`;
+  state.threads.add(mainThread);
+
+  const story = {
+    cast, secrets, objects, protagonist, antagonist,
+    key: [protagonist, antagonist, third].filter(Boolean),
+    guard: (conflict.guard ?? []).map(p => ground(parse(p), roles)),
+    mainObject: conflict.needs.includes('object') ? 'o0' : null,
+    settled: false,
+    maxThreads: { short: 4, standard: 5, long: 7 }[lengthId],
+  };
+
+  const slots = binding => {
+    const out = {};
+    for (const [v, id] of Object.entries(binding)) {
+      if (id[0] === 'c') out[v] = names[id];
+      if (id[0] === 's') out[v] = secrets.find(s => s.id === id).text;
+      if (id[0] === 'o') {
+        const text = objects.find(o => o.id === id).text;
+        out[v] = definite(text);
+        out[`${v}.bare`] = bare(text);
+      }
+    }
+    return out;
+  };
+
+  // Plan the scenes of each phase, and which of them carry a twist.
+  const plan = planScenes(structure, length.scenes);
+  const twistScenes = placeTwists(plan, structure, twistCount, stream('twists'));
+
+  const scenes = [];
+  const used = {};
+  const plants = [];
+  let last = 'start';
+  let place = null;
+
+  const context = (phase, extra = {}) => ({
+    phase, last, used, chaos, conflict: conflict.id, endings, genre, transitions: bank.transitions, target: bank.tensionTargets[phase], ...extra,
+  });
+
+  const runScene = (phase, label, { mode = 'open', count = 1, twist = false } = {}) => {
+    const n = scenes.length;
+    const rng = stream(`s${n}`);
+    if (!place || rng.chance(0.75)) place = rng.pick(places.filter(p => p !== place));
+    const scene = { n, phase, label, place, events: [], talk: [], present: [], opened: [], closed: [], alternatives: [], clues: [] };
+
+    for (let k = 0; k < count; k++) {
+      let list = twist && k === 0 ? candidates(bank.events, state, story, context('crisis', { anyPhase: true, filter: e => e.family === 'twist' })) : [];
+      if (!list.length) list = optionsFor(mode, phase, scene, k);
+      if (!list.length) break;
+      let choice = k === 0 && picks[n] ? list.find(c => c.key === picks[n]) : null;
+      choice ??= rng.weighted(list, c => c.weight);
+      if (k === 0) scene.alternatives = alternatives(list, choice, slots, scene.place);
+      perform(choice, scene, rng);
+      if (mode === 'climax') break;
+    }
+    if (!scene.events.length) return null;
+
+    const talkers = scene.present.filter(id => state.available(id));
+    if (talkers.length >= 2 && mode !== 'epilogue' && !scene.events.some(e => e.tension >= 2.5) && rng.chance(0.6)) converse(scene, talkers, rng);
+    scene.tension = Math.max(...scene.events.map(e => e.tension));
+    scene.relations = [...state.facts].filter(f => /^(trusts|loves|resents|owes|suspects)\(/.test(f));
+    scene.status = [...state.facts].filter(f => /^(dead|captive|away|offstage|missing|gone|hurt)\(/.test(f));
+    scenes.push(scene);
+    return scene;
+  };
+
+  const optionsFor = (mode, phase, scene, k) => {
+    const blocked = id => story.key.includes(id) && ['captive', 'away'].some(u => state.has(`${u}(${id})`));
+    // Open on the main conflict, whenever it has someone free to act.
+    if (scene.n === 0 && k === 0) {
+      const opening = candidates(bank.events, state, story, context('setup', { filter: e => e.conflict }));
+      if (opening.length) return opening;
+    }
+    if (mode === 'climax') return candidates(bank.events, state, story, context('climax', { filter: e => e.closes.some(c => c.name === conflict.thread) }));
+    if (mode === 'free') return candidates(bank.events, state, story, context('crisis', {
+      anyPhase: true,
+      filter: e => e.family !== 'twist' && e.effects.some(p => p.neg && ['captive', 'away'].includes(p.name)),
+      bindingFilter: (e, b) => e.effects.some(p => p.neg && blocked(b[p.args[0]])),
+    }));
+    if (mode === 'close') return candidates(bank.events, state, story, context('resolution', { filter: e => e.closes.length && !e.opens.length }));
+    if (mode === 'epilogue') {
+      const lead = state.available(protagonist) ? (e, b) => b.A === protagonist : null;
+      return candidates(bank.events, state, story, context('epilogue', { bindingFilter: lead }));
+    }
+    // A second event in a scene must involve someone already there.
+    // It must not undo or settle what the first event just started.
+    const shared = k > 0 ? (e, b) => scene.present.some(id => Object.values(b).includes(id)) &&
+      !e.closes.some(c => scene.opened.includes(ground(c, b))) : null;
+    return candidates(bank.events, state, story, context(phase, { filter: e => e.family !== 'twist', bindingFilter: shared }));
+  };
+
+  const perform = ({ event, binding }, scene, rng) => {
+    const values = { ...slots(binding), P: scene.place };
+    const closes = event.closes.map(p => ground(p, binding));
+    const opens = event.opens.map(p => ground(p, binding));
+    closes.forEach(t => state.threads.delete(t));
+    if (closes.includes(mainThread)) story.settled = true;
+    opens.forEach(t => state.threads.add(t));
+    const lapsed = state.apply(event.effects, binding);
+
+    // Anyone who was already dead, gone or lost beforehand is mentioned, not present.
+    const present = event.vars.filter(v => binding[v][0] === 'c' && !['dead', 'gone'].includes(event.exempt[v])).map(v => binding[v]);
+    scene.present = [...new Set([...scene.present, ...present])];
+    scene.opened.push(...opens);
+    scene.closed.push(...closes, ...lapsed);
+    scene.events.push({
+      id: event.id, key: candidateKey(event, binding), family: event.family, tension: event.tension,
+      text: fill(rng.pick(event.text), values), binding, ...(event.outcome && { outcome: event.outcome }),
+    });
+    if (event.plant) plants.push({ scene: scene.n, text: rng.pick(event.plant), values, characters: present });
+    used[event.id] = (used[event.id] ?? 0) + 1;
+    last = event.family;
+  };
+
+  const converse = (scene, talkers, rng) => {
+    let [a, b] = rng.sample(talkers, 2);
+    let options = bank.moveStarts;
+    const turns = rng.int(3, 6);
+    const said = new Set();
+    for (let i = 0; i < turns; i++) {
+      const secret = secrets.find(s => s.about && state.has(`knows(${a},${s.id})`) && !state.has(`knows(${b},${s.id})`) &&
+        !state.has(`public(${s.id})`) && (story.settled || !story.guard.includes(`knows(${b},${s.id})`)));
+      const moves = bank.moves.filter(m => options[m.id] && !said.has(m.id) && (!m.reveals || secret));
+      if (!moves.length) break;
+      const move = rng.weighted(moves, m => options[m.id] * mood(m.id, a, b));
+      const binding = { A: a, B: b, ...(move.reveals && { S: secret.id }) };
+      const values = slots(binding);
+      if (move.reveals && secret.about === a) values.S = ownSecret(secret.text, a, b);
+      scene.talk.push({ move: move.id, speaker: a, listener: b, text: fill(rng.pick(move.text), values) });
+      if (move.reveals) state.apply([parse('knows(B,S)')], binding);
+      said.add(move.id);
+      options = move.next;
+      if (move.id === 'leave') break;
+      [a, b] = [b, a];
+    }
+  };
+
+  const mood = (move, a, b) => {
+    if (state.has(`resents(${a},${b})`) && bank.warmMoves.includes(move)) return 0.15;
+    if (state.has(`trusts(${a},${b})`) && bank.hostileMoves.includes(move)) return 0.3;
+    return 1;
+  };
+
+  // "Kofi tells Ana that he ..." when the pronoun is clear and agrees with the verb.
+  const ownSecret = (text, a, b) => {
+    const pronoun = id => cast.find(c => c.id === id).pronouns.subject;
+    if (pronoun(a) === 'they' || pronoun(a) === pronoun(b)) return text;
+    return text.replace(`that ${names[a]} `, `that ${pronoun(a)} `);
+  };
+
+  // Tell the story
+  plan.forEach(({ phase, label }, i) => {
+    if (phase === 'climax') {
+      const isLast = i === plan.length - 1;
+      if (!isLast) { runScene('crisis', label, { twist: twistScenes.has(i) }); return; }
+      for (let guard = 0; guard < 6 && runScene('crisis', label, { mode: 'free' }); guard++);
+      runScene('climax', label, { mode: 'climax' });
+      return;
+    }
+    const doubled = stream(`double${i}`).chance(lengthId === 'short' ? 0.55 : 0.4);
+    runScene(phase, label, { count: doubled ? 2 : 1, twist: twistScenes.has(i) });
+  });
+  for (let guard = 0; guard < 12 && state.threads.size; guard++) {
+    if (!runScene('resolution', 'Aftermath', { mode: 'close', count: 2 })) break;
+  }
+  runScene('epilogue', 'Ending', { mode: 'epilogue' });
+
+  plantClues(plants, scenes, stream('clues'));
+
+  const seen = new Set([...story.key, ...scenes.flatMap(s => s.present)]);
+  const climax = scenes.flatMap(s => s.events).find(e => e.outcome);
+  const premise = fill(conflict.premise, slots(Object.fromEntries(Object.entries(roles).filter(([v, id]) =>
+    id && (v !== 'O' || story.mainObject) && (v !== 'S' || conflict.needs.includes('secret'))))));
+
+  return {
+    version: VERSION,
+    options: { ...options, seed },
+    title: makeTitle(stream('title'), { cast, objects, story, places, world }),
+    genre: { id: genre.id, label: genre.label, subgenre },
+    world: { id: worldId, label: world.label, setting },
+    structure: { id: structure.id, label: structure.label },
+    conflict: { id: conflict.id, label: conflict.label },
+    theme, tone, premise,
+    logline: `${article(cast[0].traits[0])} ${cast[0].job} in ${setting}. ${premise}`.replace(/^./, c => c.toUpperCase()),
+    ending: climax?.outcome ?? null,
+    cast: cast.filter(c => seen.has(c.id)),
+    secrets, objects, places,
+    scenes,
+    openThreads: [...state.threads],
+  };
+}
+
+function makeCast(bank, world, conflict, size, stream) {
+  const taken = new Set();
+  const role3 = { murder: 'victim', forbidden: 'beloved', missing: 'missing person' }[conflict.id];
+  const origins = stream('origins');
+  // Ages have their own stream because the plot depends on them, and rerolling
+  // a character should not change the plot.
+  const years = stream('ages');
+  const ages = Array.from({ length: size }, () => years.int(18, 78));
+  if (role3 === 'beloved') ages[2] = Math.max(18, ages[0] + years.int(-6, 6));
+  const support = stream('roles').sample(bank.supportRoles, size);
+  return Array.from({ length: size }, (_, i) => {
+    const rng = stream(`c${i}`);
+    const people = i < 2 ? rng.pick(bank.names) : rng.chance(0.4) ? origins.pick(bank.names) : rng.pick(bank.names);
+    // First names in one plot start with different letters, so readers can tell people apart.
+    const free = people.first.filter(f => !taken.has(f[0]));
+    let first = rng.pick(free.length ? free : people.first);
+    if (!free.length) first = rng.pick(bank.names.flatMap(p => p.first).filter(f => !taken.has(f[0])));
+    taken.add(first[0]);
+    const [subject, object, possessive, reflexive] = rng.weighted(bank.pronouns, p => bank.pronounWeights[bank.pronouns.indexOf(p)]);
+    return {
+      id: `c${i}`, first, last: rng.pick(people.last), origin: people.origin,
+      role: i === 0 ? 'protagonist' : i === 1 ? 'antagonist' : i === 2 && role3 ? role3 : support[i],
+      pronouns: { subject, object, possessive, reflexive },
+      age: ages[i],
+      job: rng.pick(world.jobs),
+      traits: rng.sample(bank.traitPairs, rng.int(2, 4)).map(pair => rng.pick(pair)),
+      want: rng.pick(bank.wants), fear: rng.pick(bank.fears), habit: rng.pick(bank.habits),
+      look: rng.pick(bank.looks), skill: rng.pick(bank.skills), speech: rng.pick(bank.speech),
+    };
+  });
+}
+
+function makeSecrets(texts, conflict, cast, names, roles, state, rng) {
+  const secrets = [];
+  if (conflict.needs.includes('secret')) {
+    const values = Object.fromEntries(Object.entries(roles).filter(([, id]) => names[id]).map(([v, id]) => [v, names[id]]));
+    secrets.push({ id: 's0', main: true, about: conflict.id === 'murder' ? roles.B : roles.A, text: raw(rng.pick(texts[conflict.id]), values) });
+  }
+  const owners = rng.sample(cast.filter(c => state.available(c.id) && !secrets.some(s => s.about === c.id)), 2);
+  const chosen = rng.sample(texts.other, owners.length);
+  owners.forEach((c, i) => secrets.push({ id: `s${i + 1}`, main: false, about: c.id, text: raw(chosen[i], { X: names[c.id] }) }));
+  return secrets;
+}
+
+// Secrets sit inside sentences, so they keep their lower-case start.
+const raw = (template, values) => template.replace(/\{(\w)\}/g, (_, v) => values[v]);
+
+function planScenes(structure, total) {
+  const counts = structure.phases.map(([, , share]) => Math.max(1, Math.round(total * share / 100)));
+  return structure.phases.flatMap(([phase, label], i) => Array.from({ length: counts[i] }, () => ({ phase, label })));
+}
+
+function placeTwists(plan, structure, count, rng) {
+  const slots = new Set();
+  const open = kind => plan.map((p, i) => i).filter(i => i > 0 && i < plan.length - 1 && !slots.has(i) && (!kind || plan[i].phase === kind));
+  for (let i = 0; i < count; i++) {
+    const wanted = open(structure.twists[i]);
+    // Prefer the end of a phase, where a reversal changes what comes next.
+    if (wanted.length) slots.add(rng.weighted(wanted, x => wanted.indexOf(x) + 1));
+    else if (open('crisis').length) slots.add(rng.pick(open('crisis')));
+    else if (open('rising').length) slots.add(rng.pick(open('rising')));
+  }
+  return slots;
+}
+
+// Put a clue for each twist into an earlier scene with the same people in it.
+function plantClues(plants, scenes, rng) {
+  for (const p of plants) {
+    const named = [...p.text.matchAll(/\{([A-Z])\}/g)].map(m => p.values[m[1]]);
+    const earlier = scenes.filter(s => s.n < p.scene && !s.clues.length);
+    const shared = s => p.characters.filter(id => s.present.includes(id)).length;
+    const best = Math.max(0, ...earlier.map(shared));
+    if (!best) continue;
+    const scene = rng.pick(earlier.filter(s => shared(s) === best));
+    scene.clues.push({ text: fill(p.text, p.values), paysOff: p.scene, named });
+  }
+}
+
+function alternatives(list, choice, slots, place) {
+  const best = new Map();
+  for (const c of list) if (!best.has(c.event.id) || best.get(c.event.id).weight < c.weight) best.set(c.event.id, c);
+  best.delete(choice.event.id);
+  const total = list.reduce((a, c) => a + c.weight, 0);
+  return [...best.values()].sort((a, b) => b.weight - a.weight).slice(0, 6).map(c => ({
+    key: c.key, family: c.event.family,
+    share: list.filter(x => x.event === c.event).reduce((a, x) => a + x.weight, 0) / total,
+    text: fill(c.event.text[0], { ...slots(c.binding), P: place }),
+  }));
+}
+
+function makeTitle(rng, { cast, objects, story, places }) {
+  const cap = s => s.replace(/(^|[ -])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()).replace(/(?<= )(Of|The|A|And|To|At|In|With|That|For)(?= )/g, m => m.toLowerCase());
+  const place = places[0].replace(/^the /, '');
+  const object = bare(objects[story.mainObject ? 0 : 1].text);
+  return cap(rng.pick([
+    `the ${object}`, `the ${place}`, `what ${cast[0].first} knew`, `a stranger at the ${place}`, `the last of the ${cast[1].last}s`,
+    `${cast[0].first} and ${cast[1].first}`, `night at the ${place}`, `the ${cast[0].job}'s ${object}`, `before the ${place}`,
+  ]));
+}
