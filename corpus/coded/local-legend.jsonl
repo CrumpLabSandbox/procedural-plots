@@ -1,0 +1,4 @@
+{"id": "local-legend-05", "codes": ["undertake", "bargain", "undertake", "omen", "omen", "undertake", "find.person", "threaten", "leave", "teach"], "ending": "lose", "twist": "none"}
+{"id": "local-legend-10", "codes": ["refuse+death", "steal+hide", "omen", "omen", "illness", "attempt.fail+omen", "give", "omen", "give+death", "settle"], "ending": "better", "twist": "none"}
+{"id": "local-legend-15", "codes": ["loss+bargain", "gain", "bargain", "disaster", "tell.explain", "disguise", "bargain+deceive", "attempt.win", "return.dead", "vanish+punish", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "local-legend-20", "codes": ["arrive+steal", "institution", "tell.warn", "destroy+threaten", "omen", "tell.warn+disbelieve", "protect", "transform", "transform", "love.declare+settle"], "ending": "win", "twist": "none"}

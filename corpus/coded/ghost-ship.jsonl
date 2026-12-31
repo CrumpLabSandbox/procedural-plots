@@ -1,0 +1,4 @@
+{"id":"ghost-ship-05","codes":["undertake","omen","death.found","find.truth","illness","capture","tell.explain","protect","kill","sacrifice","protect"],"ending":"win.cost","twist":"rule"}
+{"id":"ghost-ship-10","codes":["refuse","institution","hide+death","omen","omen+persuade","give+tell.explain","omen","apologise+punish","tell.confess","reconcile","death"],"ending":"better","twist":"none"}
+{"id":"ghost-ship-15","codes":["omen","omen+capture","omen","search","tell.explain","find.truth","bargain+attempt.fail","make","make+sacrifice","leave+punish","vanish+ritual"],"ending":"win.cost","twist":"none"}
+{"id":"ghost-ship-20","codes":["make","omen","omen","omen","find.truth","refuse","disaster","protect","death.found","expose+omen"],"ending":"win","twist":"none"}

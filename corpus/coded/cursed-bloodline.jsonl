@@ -1,0 +1,4 @@
+{"id": "cursed-bloodline-05", "codes": ["bargain+deceive", "punish", "transform", "everyday", "everyday", "love.declare+illness", "deceive", "transform+recover", "omen", "give", "settle"], "ending": "win.cost", "twist": "rule"}
+{"id": "cursed-bloodline-10", "codes": ["kill+steal", "persuade", "death", "death", "capture", "contact", "tell.explain", "teach", "make+gain", "kill+omen", "give+settle"], "ending": "win", "twist": "rule"}
+{"id": "cursed-bloodline-15", "codes": ["bargain", "kill", "everyday", "vanish", "tell.warn", "overhear+deceive", "attempt.win", "tell.explain", "give", "refuse+kill", "settle"], "ending": "win", "twist": "none"}
+{"id": "cursed-bloodline-20", "codes": ["deceive+punish", "loss", "deceive", "omen+deceive", "disaster", "teach", "loss+make", "destroy+make", "death", "accuse", "make"], "ending": "win", "twist": "none"}

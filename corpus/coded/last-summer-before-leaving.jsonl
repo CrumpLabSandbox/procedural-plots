@@ -1,0 +1,4 @@
+{"id": "last-summer-before-leaving-05", "codes": ["gain+hide", "obstacle", "make", "tell.explain", "hide+make", "interrupt+tell.confess", "bargain", "attempt.win", "leave+give"], "ending": "win", "twist": "none"}
+{"id": "last-summer-before-leaving-10", "codes": ["undertake", "bond", "loss", "accuse+punish", "hide", "find.evidence+tell.confess", "expose", "refuse", "apologise", "leave+ritual"], "ending": "mixed", "twist": "culprit"}
+{"id": "last-summer-before-leaving-15", "codes": ["plan", "bond", "other: a friend takes control of another's daily choices", "confront", "persuade+hide", "expose", "betray+expose", "resolve", "apologise+refuse", "settle"], "ending": "better", "twist": "none"}
+{"id": "last-summer-before-leaving-20", "codes": ["obstacle+resolve", "recruit", "steal+hide", "accident", "tell.confess", "institution", "hide", "tell.confess", "find.thing", "leave+give"], "ending": "better", "twist": "none"}
