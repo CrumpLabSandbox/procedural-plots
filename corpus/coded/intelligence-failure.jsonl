@@ -1,0 +1,4 @@
+{"id":"intelligence-failure-05","codes":["everyday","find.evidence","disbelieve","deceive","capture","overhear","disbelieve","deceive+attempt.win","capture+loss","grieve"],"ending":"win.cost","twist":"none"}
+{"id":"intelligence-failure-10","codes":["tell.explain","mistake","mistake","find.evidence","hide","undertake+death","deceive","attempt.win+expose","deceive+expose","punish"],"ending":"win.cost","twist":"none"}
+{"id":"intelligence-failure-15","codes":["give","mistake","persuade+institution","give+mistake","institution+leave","give","persuade","find.thing","death.found","mistake"],"ending":"lose","twist":"none"}
+{"id":"intelligence-failure-20","codes":["everyday","find.evidence","tell.warn","refuse","plan","accuse","institution+disaster","disaster","find.person","contact+bargain"],"ending":"mixed","twist":"none"}
