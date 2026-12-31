@@ -1,0 +1,4 @@
+{"id": "complaint-letters-05", "codes": ["omen+persuade", "refuse", "contact", "mistake", "confront", "give", "attempt.fail", "gain", "leave", "other: a customer complains that the promised wonder never appeared", "disguise+expose"], "ending": "reversal", "twist": "none"}
+{"id": "complaint-letters-10", "codes": ["accuse", "institution", "punish", "tell.explain", "disaster+death", "punish", "confront", "persuade", "expose", "gain", "refuse"], "ending": "win", "twist": "identity"}
+{"id": "complaint-letters-15", "codes": ["accuse", "refuse", "quarrel", "make+give", "bond", "find.truth", "threaten", "find.truth", "expose+escape", "gain", "love.declare"], "ending": "win", "twist": "motive"}
+{"id": "complaint-letters-20", "codes": ["persuade", "refuse", "persuade", "persuade", "disbelieve", "punish", "persuade", "find.truth+accident", "protect", "gain+punish", "teach"], "ending": "win", "twist": "none"}

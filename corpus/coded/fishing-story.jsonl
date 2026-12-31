@@ -1,0 +1,4 @@
+{"id": "fishing-story-05", "codes": ["everyday", "obstacle", "persuade", "undertake", "attempt.win+obstacle", "obstacle", "give", "attempt.win", "escape", "settle", "settle+hide"], "ending": "win", "twist": "none"}
+{"id": "fishing-story-10", "codes": ["everyday", "arrive+recruit", "deceive", "bond", "bond+tell.explain", "betray", "loss", "destroy+uprising", "punish+death", "apologise+give", "loss+escape"], "ending": "lose", "twist": "none"}
+{"id": "fishing-story-15", "codes": ["institution", "obstacle", "deceive", "interrupt+threaten", "find.truth", "tell.confess", "illness+recover", "punish", "loss", "grieve", "give+reconcile"], "ending": "mixed", "twist": "none"}
+{"id": "fishing-story-20", "codes": ["everyday", "institution", "obstacle", "loss", "refuse", "undertake", "persuade", "bargain", "attempt.win", "give", "loss+make"], "ending": "better", "twist": "none"}

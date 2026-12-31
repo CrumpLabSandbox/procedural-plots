@@ -1,0 +1,4 @@
+{"id": "sacred-site-dispute-05", "codes": ["obstacle", "institution", "attempt.win", "attempt.win", "find.evidence", "steal+expose", "bargain", "threaten", "uprising", "institution", "quarrel+settle"], "ending": "win", "twist": "other: one moneylender and a clerk were driving both sides' bids"}
+{"id": "sacred-site-dispute-10", "codes": ["arrive+tell.explain", "institution", "plan", "persuade", "refuse", "deceive", "protect", "obstacle", "institution", "deceive+protect", "make+punish"], "ending": "win", "twist": "none"}
+{"id": "sacred-site-dispute-15", "codes": ["quarrel", "institution", "quarrel", "tell.explain", "undertake", "find.truth", "tell.confess", "refuse", "leave", "make"], "ending": "better", "twist": "known"}
+{"id": "sacred-site-dispute-20", "codes": ["ritual", "ritual", "institution", "refuse", "attempt.win", "bargain", "betray", "find.truth", "grieve", "tell.confess+punish", "death+give"], "ending": "win.cost", "twist": "none"}

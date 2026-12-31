@@ -1,0 +1,4 @@
+{"id": "labyrinth-story-05", "codes": ["undertake", "contact", "bond", "tell.explain", "institution", "give", "attempt.fail", "tell.explain+travel", "attempt.fail", "sacrifice", "vanish"], "ending": "better", "twist": "known"}
+{"id": "labyrinth-story-10", "codes": ["find.thing", "omen", "disaster+escape", "find.evidence", "omen", "persuade", "illness", "find.evidence", "find.truth", "search", "leave"], "ending": "mixed", "twist": "rule"}
+{"id": "labyrinth-story-15", "codes": ["institution", "arrive", "tell.explain", "institution+travel", "everyday", "destroy+overhear", "search", "find.person", "tell.explain", "deceive+protect", "undertake"], "ending": "better", "twist": "other: an apparent cry for help was only a greeting"}
+{"id": "labyrinth-story-20", "codes": ["ritual", "persuade", "tell.explain", "persuade", "attempt.win", "settle", "disaster", "quarrel", "interrupt", "bond", "reconcile+hide"], "ending": "open", "twist": "none"}
