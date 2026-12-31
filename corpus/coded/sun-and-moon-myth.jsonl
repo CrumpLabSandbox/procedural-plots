@@ -1,0 +1,4 @@
+{"id":"sun-and-moon-myth-05","codes":["give","recover","omen","bargain","search+deceive","transform","mistake+capture","tell.explain","attempt.fail+transform","give","settle"],"ending":"lose","twist":"none"}
+{"id":"sun-and-moon-myth-10","codes":["give","teach","expose","institution","death","undertake","interrupt+loss","attempt.fail","persuade","bargain","settle"],"ending":"win","twist":"none"}
+{"id":"sun-and-moon-myth-15","codes":["capture","bargain","bargain+tell.warn","bargain+hide","transform","find.truth","capture+persuade","interrupt+destroy","sacrifice+death","give","settle"],"ending":"win.cost","twist":"none"}
+{"id":"sun-and-moon-myth-20","codes":["quarrel","everyday","persuade","deceive","arrive","quarrel","refuse","persuade","make","refuse","settle"],"ending":"better","twist":"none"}

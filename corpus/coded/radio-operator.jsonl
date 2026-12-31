@@ -1,0 +1,4 @@
+{"id":"radio-operator-05","codes":["everyday","find.evidence","find.truth","institution+hide","destroy+kill","escape","find.person","bargain","quarrel","travel+death","contact"],"ending":"win.cost","twist":"none"}
+{"id":"radio-operator-10","codes":["everyday","vanish+persuade","refuse","resolve","contact+mistake","find.truth+expose","expose+search","betray","protect","capture","gain"],"ending":"win.cost","twist":"none"}
+{"id":"radio-operator-15","codes":["everyday","contact","tell.explain","institution","tell.explain","protect","threaten+refuse","attempt.win","arrive+give","find.truth","deceive"],"ending":"win","twist":"none"}
+{"id":"radio-operator-20","codes":["arrive","give","recruit","obstacle","quarrel","reconcile","attempt.win+find.evidence","protect+deceive","contact","arrive","give"],"ending":"win","twist":"none"}

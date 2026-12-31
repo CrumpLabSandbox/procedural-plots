@@ -1,0 +1,4 @@
+{"id":"bank-story-05","codes":["institution","institution","obstacle","tell.explain+betray","uprising","attempt.fail","steal","undertake","threaten","attempt.win","settle"],"ending":"better","twist":"none"}
+{"id":"bank-story-10","codes":["plan","persuade","bargain","threaten","quarrel","persuade","gain","obstacle","give","attempt.win","gain"],"ending":"win","twist":"none"}
+{"id":"bank-story-15","codes":["obstacle","obstacle","deceive","tell.confess","deceive","attempt.win","bargain","bargain","attempt.win","loss","find.truth+bargain"],"ending":"reversal","twist":"ally"}
+{"id":"bank-story-20","codes":["bargain","everyday","obstacle","deceive","find.truth+sacrifice","arrive","tell.explain","give","obstacle","attempt.fail","give"],"ending":"win","twist":"none"}
