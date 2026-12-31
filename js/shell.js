@@ -34,14 +34,43 @@ const FORM = `
 
 const CREDITS = `<a href="https://github.com/CrumpLabSandbox/procedural-plots">Code and banks</a>. Names come from Wikidata. Job titles are adapted from the <a href="https://www.onetcenter.org/database.html">O*NET 30.2 Database</a> by USDOL/ETA (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/CrumpLabSandbox/procedural-plots/blob/main/SOURCES.md">All sources</a>.`;
 
-const button = (label, onclick, props = {}) => el('button', { type: 'button', onclick, ...props }, label);
+export const button = (label, onclick, props = {}) => el('button', { type: 'button', onclick, ...props }, label);
 
-function drawer(id, title, ...content) {
+export function drawer(id, title, ...content) {
   const body = el('div', { class: 'body' }, ...content);
   const dialog = el('dialog', { id, 'aria-label': title }, el('header', {}, el('h2', {}, title), button('Close', () => dialog.close())), body);
   dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
   document.body.append(dialog);
   return { body, show: () => dialog.showModal(), close: () => dialog.close() };
+}
+
+export const credits = () => { const p = el('p', { class: 'credits' }); p.innerHTML = CREDITS; return p; };
+
+// A link to another view of the same plot. The address holds the plot.
+export const view = (label, href) => el('a', { class: 'link', href, onclick: e => { e.currentTarget.href = href + location.hash; } }, label);
+
+// The bar with its menus, and the settings, relationships and share drawers. showing() gives the plot and the scene on screen.
+export function menus({ home, tools = [], links, showing }) {
+  const toast = el('div', { id: 'toast', role: 'status' });
+  const form = el('form', { id: 'controls', autocomplete: 'off' });
+  form.innerHTML = FORM;
+  const settings = drawer('settings', 'Settings', form);
+  const ties = drawer('ties', 'Relationships');
+  const share = drawer('share', 'Share',
+    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', () => download('json')), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
+    credits());
+  const showTies = () => {
+    const { plot, scene } = showing();
+    ties.body.replaceChildren(relationshipMap(plot, Math.min(Math.max(scene, 1), plot.scenes.length)));
+    ties.show();
+  };
+  const menu = el('div', { class: 'menu' },
+    button('Settings', settings.show), tools, button('Relationships', showTies), button('Share', share.show), links);
+  const toggle = button('Menu', () => { toggle.setAttribute('aria-expanded', bar.classList.toggle('open')); }, { class: 'toggle', 'aria-expanded': 'false' });
+  menu.addEventListener('click', () => { bar.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+  const bar = el('header', { class: 'bar' },
+    el('a', { class: 'home', href: home }, 'Procedural Plots'), menu, toggle, button('New plot', newPlot, { class: 'new' }));
+  return { bar, form, toast, share };
 }
 
 export async function show({ id, mode, art }) {
@@ -55,35 +84,17 @@ export async function show({ id, mode, art }) {
   let waited = 0;
 
   const story = el('main', { id: 'story' }, el('p', { class: 'loading' }, 'Loading…'));
-  const toast = el('div', { id: 'toast', role: 'status' });
-  const form = el('form', { id: 'controls', autocomplete: 'off' });
-  form.innerHTML = FORM;
-  const settings = drawer('settings', 'Settings', form);
   const cast = drawer('people', 'Cast');
-  const ties = drawer('ties', 'Relationships');
-  const share = drawer('share', 'Share',
-    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', () => download('json')), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
-    el('p', { class: 'credits' }));
-  const credits = () => { const p = el('p', { class: 'credits' }); p.innerHTML = CREDITS; return p; };
-  share.body.lastChild.replaceWith(credits());
-
-  const showTies = () => {
-    ties.body.replaceChildren(relationshipMap(plot, Math.min(Math.max(Math.round(place), 1), plot.scenes.length)));
-    ties.show();
-  };
   const main = id === 'ink';
   // The site links to the banks, and the other designs to each other.
-  const versions = main ? el('a', { class: 'link', href: 'banks.html' }, 'Banks') : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
+  const versions = main ? [view('Script', 'script.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')] : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
     el('a', { href: key === 'ink' ? '../../' : `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
   // The address holds the plot, so every design can open the same one.
   if (!main) versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });
 
-  const tools = el('div', { class: 'menu' },
-    button('Settings', settings.show), button('Cast', cast.show), button('Relationships', showTies), button('Share', share.show), versions);
-  const menu = button('Menu', () => { menu.setAttribute('aria-expanded', bar.classList.toggle('open')); }, { class: 'toggle', 'aria-expanded': 'false' });
-  tools.addEventListener('click', () => { bar.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); });
-  const bar = el('header', { class: 'bar' },
-    el('a', { class: 'home', href: main ? './' : '../' }, 'Procedural Plots'), tools, menu, button('New plot', newPlot, { class: 'new' }));
+  const { bar, form, toast, share } = menus({
+    home: main ? './' : '../', tools: [button('Cast', cast.show)], links: versions, showing: () => ({ plot, scene: Math.round(place) }),
+  });
 
   const count = el('output', { class: 'count' });
   const slider = el('input', { type: 'range', min: 0, max: 1, value: 0, 'aria-label': 'Scene', oninput: () => { stop(); go(Number(slider.value)); } });
