@@ -1,0 +1,4 @@
+{"id":"circus-family-05","codes":["everyday","find.truth","fight","resolve","persuade","attempt.win+persuade","attempt.win+threaten","resolve","leave","gain"],"ending":"win.cost","twist":"none"}
+{"id":"circus-family-10","codes":["undertake","love.declare","birth","illness+persuade","quarrel+leave","loss","refuse","arrive","recruit","bargain"],"ending":"win","twist":"none"}
+{"id":"circus-family-15","codes":["teach","attempt.win","hide","disguise","mistake","institution","expose","destroy","make+ritual","hide+reconcile"],"ending":"win","twist":"none"}
+{"id":"circus-family-20","codes":["tell.warn","protect","hide","betray","capture+escape","find.truth+punish","fight","death+arrive","quarrel","arrive+give","search"],"ending":"lose","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"sword-maker-05","codes":["punish+death","find.truth","steal+deceive","undertake","plan","capture","bargain+escape","obstacle","arrive","expose","punish+death"],"ending":"win","twist":"none"}
+{"id":"sword-maker-10","codes":["bargain","bargain","give","love.declare+find.truth","punish","attempt.fail","arrive+tell.explain","make","fight","death","refuse"],"ending":"win","twist":"none"}
+{"id":"sword-maker-15","codes":["obstacle","bargain","teach","disguise","fight","find.truth+deceive","deceive","attempt.win+fight","attempt.fail","kill","love.declare"],"ending":"win.cost","twist":"none"}
+{"id":"sword-maker-20","codes":["deceive","expose","escape+disguise","capture+threaten","tell.explain","find.truth","find.truth","arrive","deceive","capture","gain+steal"],"ending":"reversal","twist":"culprit"}

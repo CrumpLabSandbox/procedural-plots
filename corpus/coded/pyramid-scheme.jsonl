@@ -1,0 +1,4 @@
+{"id":"pyramid-scheme-05","codes":["plan","tell.explain","hide","overhear","bargain","deceive+steal","expose","uprising+steal","attempt.fail","expose+give"],"ending":"lose","twist":"none"}
+{"id":"pyramid-scheme-10","codes":["bargain","gain","find.truth","bargain","refuse","uprising","give+uprising","deceive+expose","punish","gain"],"ending":"lose","twist":"none"}
+{"id":"pyramid-scheme-15","codes":["bargain","gain","recruit","refuse","find.evidence","bargain+find.truth","tell.confess","punish+reconcile","punish","sacrifice"],"ending":"better","twist":"self"}
+{"id":"pyramid-scheme-20","codes":["plan","threaten","find.evidence","tell.warn+disbelieve","arrive","threaten","tell.confess","protect","mistake","recruit"],"ending":"reversal","twist":"none"}

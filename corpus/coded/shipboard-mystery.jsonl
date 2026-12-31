@@ -1,0 +1,4 @@
+{"id":"shipboard-mystery-05","codes":["death.found","deceive","find.evidence","find.evidence","tell.confess","find.truth","kill","capture+illness","bargain","recover+death"],"ending":"win","twist":"other: an apparent accident was murder by the doctor"}
+{"id":"shipboard-mystery-10","codes":["disaster","find.evidence","hide","find.evidence","illness+protect","find.truth","obstacle","contact","deceive","fight+capture"],"ending":"win","twist":"other: the epidemic was a cover for poisoning"}
+{"id":"shipboard-mystery-15","codes":["death.found","kill","find.evidence","find.evidence","tell.explain","find.truth","accuse+find.truth","kill","kill","hide"],"ending":"mixed","twist":"culprit"}
+{"id":"shipboard-mystery-20","codes":["accident+protect","find.evidence","find.evidence","find.truth","tell.confess","refuse","find.truth","deceive","confront+death","search+hide"],"ending":"lose","twist":"plan"}

@@ -1,0 +1,4 @@
+{"id":"gothic-doctor-05","codes":["illness","bargain","bargain+recover","gain","transform","transform","find.truth","persuade+tell.explain","persuade","sacrifice+illness","transform+settle"],"ending":"mixed","twist":"rule"}
+{"id":"gothic-doctor-10","codes":["arrive+tell.warn","find.evidence","tell.explain","find.evidence","accuse+tell.explain","tell.confess","kill","capture+protect","protect+death","settle"],"ending":"win","twist":"culprit"}
+{"id":"gothic-doctor-15","codes":["arrive","bargain","omen","tell.explain","find.evidence","find.truth","find.truth+steal","find.truth","attempt.win","recover","punish+recover"],"ending":"win","twist":"ally"}
+{"id":"gothic-doctor-20","codes":["arrive","persuade","find.truth","deceive+bond","omen","kill","find.truth","confront","tell.confess+death","persuade+refuse","bond"],"ending":"better","twist":"other: a war death was murder by his own doctor"}

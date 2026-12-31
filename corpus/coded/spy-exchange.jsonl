@@ -1,0 +1,4 @@
+{"id":"spy-exchange-05","codes":["bargain","find.evidence","hide","return.dead","bargain","find.truth","expose","arrive+escape","escape+capture","punish","punish+undertake"],"ending":"better","twist":"alive"}
+{"id":"spy-exchange-10","codes":["everyday","persuade","refuse","bargain","arrive","persuade","refuse","give","gain","grieve","find.truth"],"ending":"win.cost","twist":"motive"}
+{"id":"spy-exchange-15","codes":["bargain","undertake","mistake","deceive","fight","illness+protect","persuade","arrive","gain+illness","mistake+kill","grieve"],"ending":"win.cost","twist":"none"}
+{"id":"spy-exchange-20","codes":["undertake","death.found","find.evidence+hide","obstacle","search","find.truth","kill","resolve","destroy","punish","deceive"],"ending":"win","twist":"culprit"}

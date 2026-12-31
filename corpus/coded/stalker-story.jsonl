@@ -1,0 +1,4 @@
+{"id":"stalker-story-05","codes":["teach","find.evidence","disguise","tell.explain","find.truth","find.evidence","deceive","find.person","find.truth","leave+settle"],"ending":"win.cost","twist":"identity"}
+{"id":"stalker-story-10","codes":["find.evidence","everyday","disbelieve","protect+punish","obstacle","threaten","protect","protect","capture","mistake"],"ending":"win","twist":"none"}
+{"id":"stalker-story-15","codes":["arrive","search","find.truth","tell.explain","deceive","mistake+quarrel","find.truth","plan","attempt.fail+illness","protect"],"ending":"win","twist":"none"}
+{"id":"stalker-story-20","codes":["deceive","search","bond","find.evidence","tell.explain","tell.confess","institution","tell.confess+deceive","disguise","disbelieve","vanish"],"ending":"open","twist":"self"}
