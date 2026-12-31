@@ -1,0 +1,4 @@
+{"id":"oracle-story-05","codes":["death","omen","gain","tell.warn","persuade","refuse+loss","persuade","find.truth","protect+sacrifice","punish+travel","find.thing"],"ending":"win.cost","twist":"none"}
+{"id":"oracle-story-10","codes":["everyday","tell.explain","find.truth","tell.confess","hide","institution","threaten","protect+deceive","undertake","attempt.win+disaster","settle"],"ending":"win","twist":"rule"}
+{"id":"oracle-story-15","codes":["tell.explain+arrive","bond","arrive+bargain","refuse+bond","protect","death+attempt.fail","disaster","escape","kill+fight","death","gain"],"ending":"mixed","twist":"none"}
+{"id":"oracle-story-20","codes":["omen","omen","find.evidence","loss","find.truth","tell.explain","persuade+plan","persuade","arrive","sacrifice+death","find.evidence"],"ending":"win.cost","twist":"other: the bad omen is the work of a wronged ghost"}

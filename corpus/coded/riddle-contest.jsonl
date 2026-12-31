@@ -1,0 +1,4 @@
+{"id":"riddle-contest-05","codes":["obstacle+bargain","attempt.fail","attempt.fail+fight","undertake","attempt.win","tell.explain","persuade","persuade","attempt.win","recover","bargain+leave"],"ending":"win","twist":"none"}
+{"id":"riddle-contest-10","codes":["bargain+accident","bargain","attempt.fail","attempt.fail","undertake","persuade","attempt.fail","attempt.win","make+steal","settle"],"ending":"mixed","twist":"none"}
+{"id":"riddle-contest-15","codes":["arrive+find.evidence","betray+bargain","bargain","attempt.win","attempt.win","attempt.win","tell.explain","omen","persuade","death+reconcile","give+leave"],"ending":"win","twist":"rule"}
+{"id":"riddle-contest-20","codes":["kill+death","attempt.fail+kill","punish+persuade","attempt.win","persuade+arrive","persuade","recover","grieve","attempt.win","apologise","apologise+refuse"],"ending":"better","twist":"none"}

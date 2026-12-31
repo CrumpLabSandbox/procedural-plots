@@ -1,0 +1,4 @@
+{"id":"body-image-story-05","codes":["tell.warn","tell.warn","hide","illness","persuade","deceive+teach","give","attempt.win+arrive","gain","settle"],"ending":"win","twist":"none"}
+{"id":"body-image-story-10","codes":["obstacle","tell.explain","hide","steal","quarrel+find.truth","interrupt+bargain","attempt.fail","destroy+give","make","apologise"],"ending":"better","twist":"none"}
+{"id":"body-image-story-15","codes":["loss","overhear","bargain","illness+hide","bond","illness","arrive","tell.confess","ritual+gain","settle"],"ending":"win.cost","twist":"none"}
+{"id":"body-image-story-20","codes":["loss","sacrifice","hide+attempt.win","accident","illness+hide","mistake+find.evidence","tell.confess+refuse","tell.confess","refuse","settle"],"ending":"better","twist":"motive"}

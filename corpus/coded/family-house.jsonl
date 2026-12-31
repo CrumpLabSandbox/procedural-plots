@@ -1,0 +1,4 @@
+{"id":"family-house-05","codes":["make","tell.warn+ritual","obstacle+travel","settle+death","arrive+unrestrained","punish+deceive","find.truth","find.person","punish+reconcile","travel"],"ending":"win","twist":"none"}
+{"id":"family-house-10","codes":["ritual","persuade","refuse+make","quarrel","ritual+death","leave+give","deceive","arrive+quarrel","tell.explain","persuade","leave+give"],"ending":"win","twist":"none"}
+{"id":"family-house-15","codes":["make","everyday","death","grieve","grieve","disaster+leave","destroy","find.truth","quarrel+destroy","bargain","settle+recover"],"ending":"better","twist":"none"}
+{"id":"family-house-20","codes":["make","make","find.truth","punish","leave","settle","find.truth","deceive+hide","death+institution","persuade+destroy","tell.confess"],"ending":"mixed","twist":"culprit"}
