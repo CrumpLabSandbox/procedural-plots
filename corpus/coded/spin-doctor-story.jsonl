@@ -1,0 +1,4 @@
+{"id":"spin-doctor-story-05","codes":["tell.confess","undertake","plan","attempt.fail","bargain","deceive","tell.explain","refuse","loss","leave"],"ending":"better","twist":"none"}
+{"id":"spin-doctor-story-10","codes":["undertake","deceive","other: rain falls by lucky chance","mistake+deceive","persuade","deceive","attempt.fail+loss","tell.explain","make+deceive","find.truth+deceive"],"ending":"win","twist":"none"}
+{"id":"spin-doctor-story-15","codes":["undertake","everyday","find.truth","deceive","expose","persuade","illness+protect","gain+institution","refuse","undertake","refuse"],"ending":"win","twist":"none"}
+{"id":"spin-doctor-story-20","codes":["everyday","institution","institution","persuade","teach","vanish","mistake","hide","death.found","deceive","settle"],"ending":"lose","twist":"none"}

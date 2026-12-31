@@ -1,0 +1,4 @@
+{"id":"veterinary-story-05","codes":["find.truth","institution","hide","arrive","escape+hide","persuade","find.person+persuade","persuade","give","kill","sacrifice+bond"],"ending":"mixed","twist":"none"}
+{"id":"veterinary-story-10","codes":["undertake","tell.warn","hide","confront","find.truth","plan","make","escape","accident","gain","settle"],"ending":"win","twist":"none"}
+{"id":"veterinary-story-15","codes":["undertake","everyday","find.truth","protect+deceive","everyday","find.evidence","accident","institution","uprising","illness+protect","institution"],"ending":"win","twist":"other: a robot pet hides a live animal"}
+{"id":"veterinary-story-20","codes":["arrive","obstacle","tell.explain","undertake","attempt.fail","find.truth","bond","ritual","death","persuade","ritual"],"ending":"better","twist":"none"}
