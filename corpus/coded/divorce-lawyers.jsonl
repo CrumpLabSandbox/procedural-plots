@@ -1,0 +1,4 @@
+{"id":"divorce-lawyers-05","codes":["recruit","find.thing","attempt.fail","punish","find.evidence","tell.confess","betray","leave+hide","find.truth","capture+accuse","settle"],"ending":"mixed","twist":"turned"}
+{"id":"divorce-lawyers-10","codes":["quarrel","quarrel","refuse","steal","accident","find.truth+accuse","obstacle","expose","attempt.fail+loss","undertake+recruit"],"ending":"lose","twist":"none"}
+{"id":"divorce-lawyers-15","codes":["undertake","refuse","obstacle","deceive","bond+tell.explain","vanish","find.person","persuade","institution","sacrifice+settle"],"ending":"win","twist":"none"}
+{"id":"divorce-lawyers-20","codes":["deceive","deceive","death.found","accuse","obstacle","find.truth","threaten","tell.confess+expose","punish+gain","punish"],"ending":"better","twist":"culprit"}

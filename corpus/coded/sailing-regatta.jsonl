@@ -1,0 +1,4 @@
+{"id":"sailing-regatta-05","codes":["gain+accident","teach+bond","everyday","institution","recruit+plan","attempt.win","accident","protect+sacrifice","bond","gain+undertake"],"ending":"win","twist":"none"}
+{"id":"sailing-regatta-10","codes":["bargain","tell.warn","deceive","overhear+tell.warn","hide","attempt.win","mistake","attempt.fail","loss+confront","give+recruit"],"ending":"lose","twist":"none"}
+{"id":"sailing-regatta-15","codes":["undertake","quarrel+plan","arrive","find.truth","refuse","accident","resolve","protect+tell.explain","attempt.fail","reconcile"],"ending":"better","twist":"enemy"}
+{"id":"sailing-regatta-20","codes":["everyday","obstacle","find.truth","confront+threaten","attempt.win","attempt.fail+threaten","refuse+expose","punish+quarrel","loss","leave"],"ending":"mixed","twist":"none"}

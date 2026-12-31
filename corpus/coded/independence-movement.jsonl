@@ -1,0 +1,4 @@
+{"id":"independence-movement-05","codes":["give","make+persuade","institution","deceive","betray","tell.warn","undertake","uprising","find.truth+resolve","leave+protect"],"ending":"win","twist":"none"}
+{"id":"independence-movement-10","codes":["uprising","persuade","find.truth","tell.confess","deceive","find.truth+uprising","death","tell.confess+expose","punish+loss","gain","settle"],"ending":"mixed","twist":"identity"}
+{"id":"independence-movement-15","codes":["institution","undertake+recruit","make+deceive","plan","find.truth","capture","plan+persuade","uprising","gain+recruit","death+gain"],"ending":"win.cost","twist":"none"}
+{"id":"independence-movement-20","codes":["everyday","everyday","find.truth","hide","tell.confess","persuade","gain","arrive+mistake","mistake","settle"],"ending":"win","twist":"known"}
