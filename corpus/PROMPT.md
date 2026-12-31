@@ -24,7 +24,7 @@ One file per subgenre: `corpus/outlines/<slug>.jsonl`, with one JSON object per 
 - Choose names that fit the place, period and family. The pilot leaned on these, so leave them out: Marsh, Voss, Finch, Vane, Quill, Pruitt, Pike, Achterberg, Philippa, Moira, Kenji.
 - Vary the endings: some good, some bad, some mixed, and some without a twist.
 - Stay recognisably inside the subgenre.
-- Use no real living people and no characters or plots from existing works.
+- Use no real living people and no characters or plots from existing works. Traditional motifs are fine in folklore and myth, but don't retell a known tale.
 - Write the outlines yourself. Don't use a script to combine parts.
 
 In `cast`, put the given name first, without a rank or title, even for people whose family name normally comes first. The checker reads the first word as the given name.
