@@ -1,0 +1,4 @@
+{"id":"immortality-question-05","codes":["obstacle","persuade","accuse","tell.confess+bargain","tell.confess+persuade","confront","tell.confess","sacrifice+refuse","ritual","sacrifice+death"],"ending":"mixed","twist":"motive"}
+{"id":"immortality-question-10","codes":["undertake","bargain","tell.explain","search","tell.confess","protect","refuse+persuade","protect+punish","death+ritual","transform"],"ending":"better","twist":"none"}
+{"id":"immortality-question-15","codes":["everyday","everyday","persuade","quarrel","refuse","birth+find.truth","institution","persuade+find.truth","tell.confess","birth","sacrifice"],"ending":"win.cost","twist":"known"}
+{"id":"immortality-question-20","codes":["search","refuse","everyday","refuse","attempt.fail","institution","persuade","tell.confess","bond","attempt.win+disaster"],"ending":"better","twist":"none"}

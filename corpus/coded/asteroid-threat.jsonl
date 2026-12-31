@@ -1,0 +1,4 @@
+{"id":"asteroid-threat-05","codes":["accident","find.truth","hide","overhear+expose","punish+obstacle","sacrifice","attempt.win","death","attempt.win","travel","protect+punish"],"ending":"win.cost","twist":"none"}
+{"id":"asteroid-threat-10","codes":["find.evidence","find.truth","find.truth","tell.confess","steal","persuade","expose","accuse","attempt.win","punish"],"ending":"win","twist":"none"}
+{"id":"asteroid-threat-15","codes":["disaster","obstacle","institution","steal+give","find.truth","tell.warn","undertake","search","find.person","escape","give"],"ending":"win","twist":"none"}
+{"id":"asteroid-threat-20","codes":["disaster+obstacle","everyday","recruit+bargain","refuse","make","undertake","obstacle+attempt.win","attempt.win","arrive","love.declare"],"ending":"win","twist":"none"}
