@@ -1,0 +1,4 @@
+{"id":"prison-camp-survival-05","codes":["capture","protect","tell.explain","plan","obstacle","tell.confess+recruit","escape+fight","sacrifice","arrive","sacrifice","birth+hide"],"ending":"win.cost","twist":"none"}
+{"id":"prison-camp-survival-10","codes":["punish","settle","attempt.win","illness+persuade","deceive","recover","bargain","deceive+contact","find.truth+expose","gain+vanish","settle"],"ending":"win.cost","twist":"none"}
+{"id":"prison-camp-survival-15","codes":["arrive+tell.explain","tell.explain","deceive+escape","escape+bargain","find.evidence","bargain+hide","deceive","find.evidence","sacrifice+deceive","escape+death.found","settle+death.found"],"ending":"win.cost","twist":"none"}
+{"id":"prison-camp-survival-20","codes":["capture+bond","disguise+protect","persuade","protect","disaster+refuse","protect","give+punish","institution","persuade","institution+loss","find.person"],"ending":"win.cost","twist":"none"}
