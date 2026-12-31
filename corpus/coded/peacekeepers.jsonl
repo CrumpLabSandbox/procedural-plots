@@ -1,0 +1,4 @@
+{"id":"peacekeepers-05","codes":["institution","everyday","kill","find.evidence","persuade","attempt.win+gain","find.truth","kill","protect+death","tell.confess","leave+arrive"],"ending":"lose","twist":"none"}
+{"id":"peacekeepers-10","codes":["undertake","obstacle","bargain","search","tell.explain","tell.explain","persuade","ritual+tell.explain","attempt.win","find.truth","give+search"],"ending":"win","twist":"other: the missing son was shot, not drowned"}
+{"id":"peacekeepers-15","codes":["give","find.evidence","deceive","tell.warn","tell.explain","tell.explain","give","protect","tell.confess","persuade","refuse+settle"],"ending":"better","twist":"self"}
+{"id":"peacekeepers-20","codes":["everyday","give+love.declare","fight+obstacle","capture","undertake+death.found","leave","deceive+overhear","gain+grieve","tell.confess","persuade","find.truth+make"],"ending":"better","twist":"alive"}

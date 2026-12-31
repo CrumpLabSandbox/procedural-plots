@@ -1,0 +1,4 @@
+{"id":"village-story-05","codes":["death.found","accuse","confront+tell.confess","give","threaten","find.truth","hide+quarrel","find.truth","threaten","persuade","bond"],"ending":"better","twist":"none"}
+{"id":"village-story-10","codes":["bargain","recruit","refuse","tell.explain","deceive","institution","find.truth+betray","refuse","uprising+disaster","leave","loss+arrive"],"ending":"win.cost","twist":"none"}
+{"id":"village-story-15","codes":["everyday","find.truth","protect","teach","find.evidence+expose","institution","plan","deceive+accident","protect","punish","bond"],"ending":"mixed","twist":"none"}
+{"id":"village-story-20","codes":["arrive","everyday","accuse+tell.explain","deceive","attempt.win","birth","attempt.fail+recruit","bond","recover+death","teach","leave+arrive"],"ending":"better","twist":"none"}

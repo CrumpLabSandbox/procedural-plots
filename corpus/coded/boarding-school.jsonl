@@ -1,0 +1,4 @@
+{"id": "boarding-school-05", "codes": ["punish", "recruit", "overhear+threaten", "punish+bargain", "refuse+bond", "make+obstacle", "sacrifice", "escape", "expose", "death.found"], "ending": "win.cost", "twist": "none"}
+{"id": "boarding-school-10", "codes": ["disguise", "institution", "find.truth+hide", "bond", "disaster+tell.warn", "expose", "punish+tell.explain", "refuse", "give", "settle"], "ending": "better", "twist": "known"}
+{"id": "boarding-school-15", "codes": ["bargain", "tell.explain", "recruit", "accuse+vanish", "find.truth", "find.truth", "tell.confess+persuade", "betray+gain", "tell.explain+return.dead", "betray"], "ending": "win", "twist": "identity"}
+{"id": "boarding-school-20", "codes": ["bargain", "undertake", "attempt.win+obstacle", "find.evidence", "bargain", "refuse+threaten", "tell.confess", "punish", "expose", "settle"], "ending": "mixed", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "family-feud-05", "codes": ["loss+persuade", "refuse+steal", "destroy", "steal+destroy", "illness+protect", "tell.explain", "find.thing", "tell.confess", "punish", "death+reconcile"], "ending": "win.cost", "twist": "fake"}
+{"id": "family-feud-10", "codes": ["accuse", "recruit", "deceive", "destroy+death", "undertake", "loss", "tell.explain", "find.truth", "tell.explain+threaten", "leave"], "ending": "lose", "twist": "nothing"}
+{"id": "family-feud-15", "codes": ["death", "bargain", "destroy", "threaten", "find.truth", "refuse+deceive", "make+attempt.win", "deceive+expose", "gain", "settle"], "ending": "win", "twist": "none"}
+{"id": "family-feud-20", "codes": ["bargain", "expose", "deceive", "hide", "tell.explain", "hide", "attempt.win", "expose+find.truth", "ritual", "refuse"], "ending": "win.cost", "twist": "other: a man thought alive was already dead"}

@@ -1,0 +1,4 @@
+{"id":"rare-disease-05","codes":["illness","illness","search+disbelieve","find.evidence","deceive","find.evidence","find.truth","tell.confess","expose+punish","recover","arrive+illness"],"ending":"win.cost","twist":"ally"}
+{"id":"rare-disease-10","codes":["everyday","deceive","love.declare","tell.explain","illness","refuse","protect+travel","recover","refuse+undertake","make","arrive+leave"],"ending":"win","twist":"none"}
+{"id":"rare-disease-15","codes":["illness","disbelieve","find.evidence","find.truth","recover","find.truth","deceive","make","expose","leave","gain+illness"],"ending":"mixed","twist":"none"}
+{"id":"rare-disease-20","codes":["birth+illness","find.truth","find.truth","tell.confess+institution","persuade+find.truth","undertake","disaster","sacrifice","loss+expose","protect","recover"],"ending":"win.cost","twist":"self"}

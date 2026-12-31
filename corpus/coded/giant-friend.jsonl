@@ -1,0 +1,4 @@
+{"id": "giant-friend-05", "codes": ["find.thing", "persuade", "undertake+deceive", "arrive+bargain", "find.truth", "betray+resolve", "threaten", "deceive", "escape", "give"], "ending": "win", "twist": "none"}
+{"id": "giant-friend-10", "codes": ["find.thing", "illness", "tell.explain", "obstacle", "give", "refuse", "make+give", "recover", "protect", "birth"], "ending": "win", "twist": "none"}
+{"id": "giant-friend-15", "codes": ["disbelieve", "find.person", "disguise", "obstacle", "disguise", "attempt.win", "give+expose", "tell.explain", "give", "settle"], "ending": "win", "twist": "known"}
+{"id": "giant-friend-20", "codes": ["omen", "obstacle", "tell.explain", "obstacle", "persuade", "resolve", "attempt.fail+recruit", "attempt.win", "omen", "settle"], "ending": "win", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id":"royal-succession-05","codes":["bargain","undertake","persuade","plan","attempt.win","gain","kill","escape+threaten","uprising","death","settle"],"ending":"win.cost","twist":"none"}
+{"id":"royal-succession-10","codes":["death+ritual","persuade","ritual+refuse","find.truth","tell.explain","bargain","refuse","disaster","deceive","fight+death","gain"],"ending":"win.cost","twist":"identity"}
+{"id":"royal-succession-15","codes":["institution","bargain","deceive","find.truth+tell.warn","death+quarrel","disaster","capture","tell.confess+punish","persuade","bargain","kill+destroy"],"ending":"lose","twist":"none"}
+{"id":"royal-succession-20","codes":["everyday","tell.explain","institution","protect","find.truth","attempt.fail","illness+search","find.truth","expose+kill","death","refuse+loss"],"ending":"better","twist":"rule"}

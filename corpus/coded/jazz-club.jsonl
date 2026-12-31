@@ -1,0 +1,4 @@
+{"id": "jazz-club-05", "codes": ["illness", "disguise", "attempt.win", "obstacle", "attempt.fail", "protect", "attempt.win", "bargain", "confront", "refuse", "gain+punish"], "ending": "better", "twist": "known"}
+{"id": "jazz-club-10", "codes": ["omen", "kill", "tell.warn", "omen", "illness", "contact", "search", "find.truth", "expose", "death", "leave"], "ending": "win", "twist": "other: the owner killed him to steal a song"}
+{"id": "jazz-club-15", "codes": ["illness", "hide", "loss", "obstacle", "persuade+teach", "teach", "betray", "steal", "attempt.win", "gain", "tell.confess+death"], "ending": "win.cost", "twist": "none"}
+{"id": "jazz-club-20", "codes": ["deceive", "unrestrained", "everyday", "interrupt", "deceive", "obstacle", "ritual+obstacle", "accident", "protect", "escape", "settle"], "ending": "better", "twist": "none"}

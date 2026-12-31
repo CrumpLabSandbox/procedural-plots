@@ -1,0 +1,4 @@
+{"id": "museum-staff-05", "codes": ["undertake", "find.evidence", "persuade", "disbelieve", "confront+quarrel", "find.truth", "resolve", "expose+leave", "gain", "death", "give"], "ending": "win.cost", "twist": "none"}
+{"id": "museum-staff-10", "codes": ["illness+hide", "institution", "find.truth+bargain", "deceive", "unrestrained", "find.evidence", "find.truth", "threaten", "tell.confess", "punish", "settle"], "ending": "better", "twist": "none"}
+{"id": "museum-staff-15", "codes": ["persuade", "refuse", "quarrel", "find.evidence", "find.evidence", "search", "find.truth", "loss", "bond", "bargain+loss", "settle"], "ending": "better", "twist": "fake"}
+{"id": "museum-staff-20", "codes": ["gain", "refuse", "undertake", "give", "accuse", "tell.explain", "find.truth", "obstacle", "tell.confess", "gain", "settle"], "ending": "win", "twist": "none"}

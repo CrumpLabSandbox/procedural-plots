@@ -1,0 +1,4 @@
+{"id": "cautionary-tale-05", "codes": ["steal+deceive", "persuade", "bargain", "deceive", "omen", "omen", "find.truth+attempt.fail", "make+give", "gain", "settle"], "ending": "better", "twist": "identity"}
+{"id": "cautionary-tale-10", "codes": ["tell.warn", "everyday", "give+tell.warn", "kill", "refuse+leave", "find.thing", "attempt.fail", "travel", "death", "settle"], "ending": "lose", "twist": "rule"}
+{"id": "cautionary-tale-15", "codes": ["tell.warn", "make", "arrive+persuade", "bargain", "find.truth", "deceive", "plan", "attempt.fail", "omen", "vanish"], "ending": "lose", "twist": "identity"}
+{"id": "cautionary-tale-20", "codes": ["tell.warn", "find.thing", "steal", "unrestrained", "protect", "vanish", "search", "deceive", "protect", "attempt.win+hide"], "ending": "win.cost", "twist": "none"}

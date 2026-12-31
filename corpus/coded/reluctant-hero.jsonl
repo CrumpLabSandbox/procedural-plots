@@ -1,0 +1,4 @@
+{"id":"reluctant-hero-05","codes":["death","bargain","disguise+attempt.win","tell.explain+bargain","find.truth","disguise+give","find.truth","capture+threaten","sacrifice","resolve","tell.confess"],"ending":"better","twist":"none"}
+{"id":"reluctant-hero-10","codes":["everyday","vanish","accuse+capture","hide","vanish","escape+tell.explain","recruit+search","find.truth","obstacle","protect","protect+capture"],"ending":"win","twist":"motive"}
+{"id":"reluctant-hero-15","codes":["gain+tell.explain","everyday","refuse","find.truth","punish","persuade","obstacle","disguise","expose","institution","undertake"],"ending":"better","twist":"other: the hero framed an innocent man"}
+{"id":"reluctant-hero-20","codes":["everyday","persuade","everyday","love.declare","bond","capture","obstacle","disguise","protect+steal","sacrifice","loss"],"ending":"mixed","twist":"none"}
