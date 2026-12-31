@@ -1,0 +1,4 @@
+{"id":"debt-story-05","codes":["punish","bargain","make","threaten","find.truth","bargain+tell.explain","bargain+gain","obstacle","destroy+sacrifice","gain+loss"],"ending":"win.cost","twist":"none"}
+{"id":"debt-story-10","codes":["loss+threaten","threaten","gain","loss","find.truth","leave","gain+bargain","deceive+protect","punish","gain"],"ending":"better","twist":"none"}
+{"id":"debt-story-15","codes":["bargain","love.declare","disaster+loss","threaten","leave","protect","obstacle","expose","institution+find.truth","love.declare+refuse"],"ending":"win","twist":"other: the creditor was really the debtor"}
+{"id":"debt-story-20","codes":["kill+institution","death","everyday","threaten","escape","bond","sacrifice","bargain","gain","love.declare+refuse"],"ending":"win.cost","twist":"none"}

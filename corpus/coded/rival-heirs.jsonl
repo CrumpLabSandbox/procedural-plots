@@ -1,0 +1,4 @@
+{"id":"rival-heirs-05","codes":["death","illness","illness","persuade+mistake","punish+illness","interrupt","kill","recover","find.truth","hide+deceive","settle"],"ending":"win.cost","twist":"enemy"}
+{"id":"rival-heirs-10","codes":["everyday","tell.warn","bond","find.truth","protect","death+accuse","capture","ritual","death.found","gain+give"],"ending":"mixed","twist":"none"}
+{"id":"rival-heirs-15","codes":["death+quarrel","institution","plan","illness","kill","tell.explain","hide","death","destroy+grieve","institution","gain"],"ending":"win.cost","twist":"other: the poison is the family's own product"}
+{"id":"rival-heirs-20","codes":["tell.confess+death","undertake","bond","omen","refuse","find.truth","find.truth","find.truth","expose","disaster+escape","gain+settle"],"ending":"win","twist":"identity"}

@@ -1,0 +1,4 @@
+{"id":"white-collar-crime-05","codes":["find.evidence","find.truth","persuade","give","punish+accuse","institution","deceive","expose","institution","expose","punish+give"],"ending":"win","twist":"none"}
+{"id":"white-collar-crime-10","codes":["bargain","deceive","find.truth+hide","bargain","plan","find.truth","tell.explain","bargain+hide","institution+find.truth","punish+accuse","gain"],"ending":"lose","twist":"none"}
+{"id":"white-collar-crime-15","codes":["deceive","bargain","tell.confess","give","find.evidence","undertake","deceive","confront","expose","sacrifice+deceive","punish+protect"],"ending":"lose","twist":"none"}
+{"id":"white-collar-crime-20","codes":["bargain","deceive","deceive","loss","persuade","find.truth","refuse+threaten","tell.confess","expose","punish+loss","loss+bond"],"ending":"better","twist":"none"}

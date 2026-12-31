@@ -1,0 +1,4 @@
+{"id":"changeling-story-05","codes":["find.evidence","everyday","find.truth","persuade","tell.explain","tell.explain","hide+protect","expose","transform+death","grieve+quarrel","omen"],"ending":"lose","twist":"enemy"}
+{"id":"changeling-story-10","codes":["arrive","punish","loss","find.truth","find.truth","tell.confess","uprising","omen","leave","escape","settle"],"ending":"win.cost","twist":"identity"}
+{"id":"changeling-story-15","codes":["threaten","search","accuse","everyday","capture","protect+escape","arrive","betray","tell.explain","loss","gain+loss"],"ending":"lose","twist":"nothing"}
+{"id":"changeling-story-20","codes":["arrive","deceive","find.evidence","find.evidence","tell.explain","tell.explain","find.truth","threaten","protect+deceive","give+threaten","hide"],"ending":"win.cost","twist":"identity"}
