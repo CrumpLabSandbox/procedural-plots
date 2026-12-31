@@ -1,0 +1,4 @@
+{"id":"market-stall-05","codes":["bargain","find.thing","search","obstacle","bargain","find.truth","quarrel+leave","give","find.truth","bond"],"ending":"better","twist":"motive"}
+{"id":"market-stall-10","codes":["tell.explain","mistake+bargain","find.truth","find.truth","disbelieve+quarrel","institution","expose","gain","gain+loss","give+bargain"],"ending":"mixed","twist":"none"}
+{"id":"market-stall-15","codes":["everyday","arrive","loss","deceive","omen","deceive","gain","tell.confess","disbelieve","gain+punish"],"ending":"win","twist":"none"}
+{"id":"market-stall-20","codes":["everyday","refuse","make","interrupt+find.truth","tell.confess","persuade","institution","tell.confess","grieve","reconcile","make"],"ending":"better","twist":"identity"}

@@ -1,0 +1,4 @@
+{"id":"broken-oath-05","codes":["bargain","kill","obstacle","tell.warn+deceive","kill","tell.confess+refuse","tell.confess","tell.explain","kill","gain+betray"],"ending":"lose","twist":"identity"}
+{"id":"broken-oath-10","codes":["deceive","kill","teach+love.declare","find.truth+tell.warn","kill","tell.confess","tell.explain","persuade","punish","settle"],"ending":"win.cost","twist":"motive"}
+{"id":"broken-oath-15","codes":["ritual","bargain","refuse+destroy","bargain","bargain","attempt.fail","threaten","deceive","gain","make+punish"],"ending":"win","twist":"known"}
+{"id":"broken-oath-20","codes":["undertake","overhear","accuse","punish","attempt.fail","deceive+kill","fight","expose","death+tell.confess","give","undertake"],"ending":"win.cost","twist":"motive"}

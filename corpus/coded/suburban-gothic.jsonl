@@ -1,0 +1,4 @@
+{"id":"suburban-gothic-05","codes":["bargain","tell.explain","mistake","gain","tell.explain","find.truth","tell.explain","steal","death.found","settle"],"ending":"mixed","twist":"identity"}
+{"id":"suburban-gothic-10","codes":["omen","transform","disbelieve","find.truth","find.evidence","confront","tell.explain","sacrifice+deceive","destroy","transform","loss"],"ending":"win.cost","twist":"none"}
+{"id":"suburban-gothic-15","codes":["everyday","omen","omen","omen","find.truth","find.truth","illness","persuade+accuse","tell.confess","recover"],"ending":"better","twist":"identity"}
+{"id":"suburban-gothic-20","codes":["loss","deceive","omen","bargain","find.evidence","find.truth","find.truth","tell.confess","attempt.win","sacrifice"],"ending":"win.cost","twist":"rule"}

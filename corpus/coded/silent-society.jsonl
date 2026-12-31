@@ -1,0 +1,4 @@
+{"id":"silent-society-05","codes":["everyday","arrive","persuade","obstacle","resolve+institution","persuade","refuse","interrupt","tell.confess+persuade","institution+leave"],"ending":"win.cost","twist":"none"}
+{"id":"silent-society-10","codes":["everyday","everyday","threaten","find.evidence","find.truth","deceive","capture","attempt.fail","tell.confess","disbelieve"],"ending":"lose","twist":"none"}
+{"id":"silent-society-15","codes":["ritual","accident","capture+threaten","hide","illness+accuse","protect","protect","accident","hide","escape+death"],"ending":"win","twist":"none"}
+{"id":"silent-society-20","codes":["everyday","arrive+bargain","protect","bond","interrupt+threaten","arrive","deceive","mistake","persuade","give"],"ending":"win","twist":"none"}
