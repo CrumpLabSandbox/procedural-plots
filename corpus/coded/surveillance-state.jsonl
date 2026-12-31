@@ -1,0 +1,4 @@
+{"id":"surveillance-state-05","codes":["everyday","find.evidence","undertake+accuse","find.person","tell.confess","tell.explain+capture","make+deceive","find.truth","uprising+escape","refuse"],"ending":"win","twist":"nothing"}
+{"id":"surveillance-state-10","codes":["bargain","hide","confront","find.truth","tell.warn+leave","death","search","tell.confess+find.truth","tell.explain","leave"],"ending":"lose","twist":"culprit"}
+{"id":"surveillance-state-15","codes":["everyday","recruit","find.truth","tell.warn","overhear+plan","arrive+disguise","deceive","escape","leave+destroy"],"ending":"win.cost","twist":"none"}
+{"id":"surveillance-state-20","codes":["arrive","find.truth","bond","gain","mistake","undertake+bargain","refuse+kill","tell.explain+disbelieve","make"],"ending":"lose","twist":"none"}

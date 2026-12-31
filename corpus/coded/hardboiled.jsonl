@@ -1,0 +1,4 @@
+{"id":"hardboiled-05","codes":["undertake+deceive","find.truth","tell.explain","threaten","deceive","fight","death","expose+tell.confess","punish+give","punish"],"ending":"win.cost","twist":"fake"}
+{"id":"hardboiled-10","codes":["undertake","find.evidence","bargain","find.truth","tell.explain","tell.confess+threaten","kill","expose","betray","kill"],"ending":"lose","twist":"enemy"}
+{"id":"hardboiled-15","codes":["death.found","find.evidence","tell.explain","threaten","find.evidence","tell.explain","find.truth","search+find.evidence","capture","find.person+protect","tell.confess"],"ending":"win.cost","twist":"self"}
+{"id":"hardboiled-20","codes":["undertake","death.found","find.truth","tell.warn","find.evidence","find.truth","tell.explain","bargain","betray+protect","punish+ritual"],"ending":"win","twist":"known"}

@@ -1,0 +1,4 @@
+{"id":"wandering-swordsman-05","codes":["everyday","disaster","give","obstacle","protect","arrive","fight","destroy","attempt.win","deceive+make","return.dead"],"ending":"win.cost","twist":"alive"}
+{"id":"wandering-swordsman-10","codes":["recruit","fight","bargain","gain","bond","betray+find.truth","illness","protect+tell.explain","uprising+refuse","recover","destroy+leave"],"ending":"better","twist":"none"}
+{"id":"wandering-swordsman-15","codes":["undertake+death","bargain","refuse+protect","tell.explain","arrive+fight","tell.confess","bargain","tell.confess","disguise","sacrifice+deceive","gain+ritual"],"ending":"win.cost","twist":"known"}
+{"id":"wandering-swordsman-20","codes":["persuade","tell.confess","hide","undertake","kill","attempt.fail","omen","capture+threaten","bargain+omen","destroy+find.thing","make+recover"],"ending":"win","twist":"none"}

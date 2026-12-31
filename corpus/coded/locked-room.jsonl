@@ -1,0 +1,4 @@
+{"id":"locked-room-05","codes":["death.found","find.evidence","find.evidence","accuse","accuse","find.evidence","find.truth","find.truth","tell.explain+find.evidence","hide"],"ending":"mixed","twist":"fake"}
+{"id":"locked-room-10","codes":["death.found","find.evidence","refuse+omen","find.evidence","find.evidence+destroy","tell.explain","find.truth","find.truth","bargain+refuse","punish+loss"],"ending":"win","twist":"fake"}
+{"id":"locked-room-15","codes":["death.found","accuse","attempt.fail","tell.explain","tell.explain","find.evidence","find.truth","find.truth","leave"],"ending":"win","twist":"culprit"}
+{"id":"locked-room-20","codes":["vanish","threaten","find.evidence","threaten+tell.explain","find.evidence","find.person","find.truth","tell.explain+deceive","escape","deceive"],"ending":"win","twist":"fake"}

@@ -1,0 +1,4 @@
+{"id":"crumbling-mansion-05","codes":["undertake","omen","find.evidence","tell.explain","omen","vanish","tell.explain","find.truth+capture","find.person","escape+omen","tell.warn"],"ending":"win","twist":"motive"}
+{"id":"crumbling-mansion-10","codes":["everyday","threaten","ritual+omen","find.truth","give+ritual","tell.explain","attempt.fail+omen","find.truth+give","ritual+omen","disaster+give"],"ending":"better","twist":"identity"}
+{"id":"crumbling-mansion-15","codes":["undertake","find.evidence","omen","tell.explain","tell.warn+disbelieve","attempt.fail+omen","tell.confess","capture","protect+omen","protect+disaster","omen"],"ending":"win","twist":"motive"}
+{"id":"crumbling-mansion-20","codes":["gain","find.evidence","omen","tell.explain","bargain+tell.warn","find.evidence","tell.explain","plan","attempt.win","ritual","settle"],"ending":"win","twist":"none"}
