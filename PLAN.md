@@ -110,6 +110,7 @@ Weight of a candidate next event:
 `base × genre fit × phase fit × transition from last event × tension fit × open-thread bonus × novelty`
 
 - A **chaos** control flattens or sharpens these weights.
+- A **rare events** control multiplies the weight of events that are uncommon in the corpus. At its lowest setting plots follow the measured frequencies; higher settings bring in more unusual events. It differs from chaos, which also favours events that fit the moment badly: a rare event still has to meet its preconditions and suit the scene. It is built once the corpus gives real rarity values.
 - Later phases favour events that close threads. Generation ends when the main conflict is resolved and required threads are closed.
 - The banks must include enough general-purpose events that something valid can always happen. The tests check this.
 - Subplots run as separate threads that share characters with the main plot (phase 5).
@@ -143,7 +144,7 @@ Writing banks top-down only yields the categories we think of. The second route 
 | Main | 100 | 2,500 | 400,000 | Find the categories |
 | Full | 1,000 | 25,000 | 4 million | Fill the banks and measure genre differences |
 
-The full round runs only if the main round is still turning up new categories. It is a large amount of generation, so it needs your go-ahead.
+All three rounds will run. The full round is there for the **rare events**, which a smaller corpus would miss. Its 1,000 subgenres are listed in `corpus/subgenres.json`. The new-category curve is checked after each round, to show what the extra plots are adding.
 
 **Step 2: open coding.** Read a sample of about 300 plots and label every plot point in plain words, without a fixed list. Do the same for characters, places, objects, stakes, twists and endings.
 
@@ -161,6 +162,7 @@ The full round runs only if the main round is still turning up new categories. I
 | What follows what, counted | Transition weights in `grammar.json`, replacing hand-set ones |
 | What must already be true | Event preconditions |
 | How often each category occurs in each genre | Genre weights |
+| How rare each event is over the whole corpus | A `rarity` value on each event, used by the rare-events control |
 | Twist types, and how each is prepared | Twist events and their clues |
 | Characters, places, objects | The other banks |
 
@@ -243,4 +245,6 @@ Avoid [name-dataset](https://github.com/philipperemy/name-dataset): it is large,
 ## 12. Decisions
 
 - **Made:** the repository is public, because GitHub Pages on the free organization plan requires it.
-- **Open:** whether to run the full 25,000-plot round, decided after the main round.
+- **Made:** run the full 25,000-plot round, for the rare events, and add a control that makes them more frequent.
+- **Made:** carry on through all the phases.
+- **Open:** approval of the movie's animatic and final cut.
