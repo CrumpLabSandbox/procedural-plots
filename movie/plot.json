@@ -1,0 +1,835 @@
+{
+  "version": 7,
+  "options": {
+    "seed": "movie7",
+    "genre": "fantasy",
+    "length": "short",
+    "rare": 0.4,
+    "twists": 1
+  },
+  "title": "A Stranger at the Dream-Word Spring",
+  "genre": {
+    "id": "fantasy",
+    "label": "Fantasy",
+    "subgenre": "Cozy fantasy"
+  },
+  "world": {
+    "id": "split_tongue",
+    "label": "the day the first language broke into many",
+    "setting": "a camp sorting itself by sound"
+  },
+  "structure": {
+    "id": "single_night",
+    "label": "One night"
+  },
+  "conflict": {
+    "id": "catastrophe",
+    "label": "Stop a coming disaster"
+  },
+  "theme": "forests",
+  "tone": "anxious",
+  "premise": "Marcos knows that a disaster is coming. Frederick has good reasons to keep it quiet.",
+  "narrator": "a translator who has added notes",
+  "logline": "A planned-out brick carrier in a camp sorting itself by sound. Marcos knows that a disaster is coming. Frederick has good reasons to keep it quiet.",
+  "ending": "win",
+  "cast": [
+    {
+      "id": "c0",
+      "first": "Marcos",
+      "last": "Asumu",
+      "origin": "Equatorial Guinea",
+      "role": "protagonist",
+      "pronouns": {
+        "subject": "he",
+        "object": "him",
+        "possessive": "his",
+        "reflexive": "himself"
+      },
+      "age": 37,
+      "job": "brick carrier",
+      "traits": [
+        "easy to please",
+        "easy to scare",
+        "planned-out"
+      ],
+      "want": "to learn to swim before it is too late",
+      "fear": "being sober",
+      "habit": "writes on his own hands",
+      "look": "bitten nails",
+      "skill": "laying out the dead",
+      "speech": "repeats the question to gain time",
+      "wound": "Marcos was caught cheating at the only thing that mattered",
+      "belief": "no one remembers a kindness",
+      "line": "play the song for money",
+      "tell": "yawns",
+      "possession": "a clean handkerchief for other people",
+      "reputation": "fair wages"
+    },
+    {
+      "id": "c1",
+      "first": "Frederick",
+      "last": "Griffith",
+      "origin": "Barbados",
+      "role": "antagonist",
+      "pronouns": {
+        "subject": "he",
+        "object": "him",
+        "possessive": "his",
+        "reflexive": "himself"
+      },
+      "age": 22,
+      "job": "camp cook",
+      "traits": [
+        "rustic",
+        "lucid",
+        "upright",
+        "simple-hearted"
+      ],
+      "want": "to pay the workers what the work is worth",
+      "fear": "a bad harvest",
+      "habit": "touches wood, then checks that it was wood",
+      "look": "a dancer's walk",
+      "skill": "delivering calves",
+      "speech": "laughs before the joke",
+      "wound": "Frederick fell in love with an enemy and was found out",
+      "belief": "doing it alone is quicker",
+      "line": "abandon a ship with people still aboard",
+      "tell": "answers before the question is finished",
+      "possession": "a pot of rouge",
+      "reputation": "what happened at the harvest supper"
+    },
+    {
+      "id": "c2",
+      "first": "Anne",
+      "last": "Kankare",
+      "origin": "Finland",
+      "role": "go-between",
+      "pronouns": {
+        "subject": "she",
+        "object": "her",
+        "possessive": "her",
+        "reflexive": "herself"
+      },
+      "age": 39,
+      "job": "hum leader",
+      "traits": [
+        "fair-spoken",
+        "hindsighted",
+        "youthful",
+        "autocratic"
+      ],
+      "want": "to get home before dark",
+      "fear": "thunder",
+      "habit": "crosses the street to avoid a certain shop",
+      "look": "long nails, painted black",
+      "skill": "climbing",
+      "speech": "chooses each word like fruit at a market",
+      "wound": "the king smiled at Anne, and that was enough to ruin a household",
+      "belief": "an enemy can be recognised by the handshake",
+      "line": "be carried",
+      "tell": "swears softly in another language",
+      "possession": "a will, revised weekly",
+      "reputation": "honest scales"
+    }
+  ],
+  "secrets": [
+    {
+      "id": "s1",
+      "main": false,
+      "about": "c0",
+      "text": "that Marcos can see perfectly well"
+    },
+    {
+      "id": "s2",
+      "main": false,
+      "about": "c2",
+      "text": "that Anne buried the money and cannot find it"
+    }
+  ],
+  "objects": [
+    {
+      "id": "o0",
+      "text": "a chisel with initials"
+    },
+    {
+      "id": "o1",
+      "text": "a weathervane"
+    },
+    {
+      "id": "o2",
+      "text": "a pitchfork with a bent tine"
+    }
+  ],
+  "places": [
+    "the dream-word spring",
+    "the bitumen vats",
+    "the old speaker's cave",
+    "the silent couple's tent"
+  ],
+  "subplots": [],
+  "scenes": [
+    {
+      "n": 0,
+      "phase": "setup",
+      "label": "Dusk",
+      "place": "the bitumen vats",
+      "events": [
+        {
+          "id": "catastrophe.sign",
+          "key": "catastrophe.sign|A=c0",
+          "family": "discovery",
+          "tension": 1.5,
+          "text": "At the bitumen vats, Marcos sees the first crack, and measures it.",
+          "binding": {
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0"
+      ],
+      "opened": [],
+      "closed": [],
+      "alternatives": [],
+      "clues": [],
+      "share": 1,
+      "weather": "Salt has dried on the windows",
+      "tension": 1.5,
+      "relations": [],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 1,
+      "phase": "rising",
+      "label": "Before midnight",
+      "place": "the bitumen vats",
+      "events": [
+        {
+          "id": "fantasy.guarded_crossing",
+          "key": "fantasy.guarded_crossing|A=c0",
+          "family": "journey",
+          "tension": 1,
+          "text": "The troll at the bridge has no use for gold. It wants a song it has not heard, and Marcos stands there an hour before one comes.",
+          "binding": {
+            "A": "c0"
+          }
+        },
+        {
+          "id": "uncanny.animals_turn",
+          "key": "uncanny.animals_turn|A=c0",
+          "family": "uncanny",
+          "tension": 1,
+          "text": "Moths settle on Marcos at the bitumen vats, hundreds of them, and on nobody else. They come again the next evening.",
+          "binding": {
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0"
+      ],
+      "opened": [
+        "haunting(c0)"
+      ],
+      "closed": [],
+      "alternatives": [
+        {
+          "key": "catastrophe.ignored|A=c0,B=c1",
+          "family": "conflict",
+          "share": 0.029700032637990943,
+          "text": "Marcos takes the warning to Frederick, who thanks Marcos and files it."
+        },
+        {
+          "key": "fantasy.beast_found|A=c0",
+          "family": "discovery",
+          "share": 0.03555155440911327,
+          "text": "The smooth stone that Marcos has been using as a doorstop cracks open. A small dragon looks up at Marcos and sneezes."
+        },
+        {
+          "key": "fantasy.wrong_chosen|A=c0,B=c1",
+          "family": "uncanny",
+          "share": 0.07813895507943072,
+          "text": "The prophecy was always taken to mean Frederick. At the bitumen vats the old letters light up one by one, and they spell Marcos."
+        },
+        {
+          "key": "journey.childhood_place|A=c0",
+          "family": "journey",
+          "share": 0.02446487402222468,
+          "text": "Marcos goes back to a childhood hiding place. The mark Marcos once cut there has a fresh one beside it."
+        },
+        {
+          "key": "fantasy.spell_works|A=c0",
+          "family": "uncanny",
+          "share": 0.02196223674814266,
+          "text": "Marcos tries a spell at the bitumen vats that has failed for everyone else. It works at once, and a voice says that the bill will follow."
+        },
+        {
+          "key": "fantasy.summer_for_sale|A=c1,B=c0",
+          "family": "bargain",
+          "share": 0.014885209976930198,
+          "text": "Frederick has caught the summer in a cellar, and sells it by the hour. Marcos buys one afternoon on credit."
+        }
+      ],
+      "clues": [
+        {
+          "text": "Frederick glances at an attendant before answering Marcos.",
+          "paysOff": 3,
+          "named": [
+            "Frederick",
+            "Marcos"
+          ]
+        }
+      ],
+      "share": 0.06413780244991245,
+      "weather": "Dew has soaked every shoe",
+      "tension": 1,
+      "relations": [],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 2,
+      "phase": "rising",
+      "label": "Before midnight",
+      "place": "the dream-word spring",
+      "events": [
+        {
+          "id": "fantasy.beast_found",
+          "key": "fantasy.beast_found|A=c0",
+          "family": "discovery",
+          "tension": 0.5,
+          "text": "Something scaled and starving is hiding at the dream-word spring. Marcos feeds it once, out of pity, and wakes with it asleep across his feet.",
+          "binding": {
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0"
+      ],
+      "opened": [
+        "fantasy_beast(c0)"
+      ],
+      "closed": [],
+      "alternatives": [
+        {
+          "key": "fantasy.wrong_chosen|A=c0,B=c1",
+          "family": "uncanny",
+          "share": 0.1880287996279555,
+          "text": "The prophecy was always taken to mean Frederick. At the dream-word spring the old letters light up one by one, and they spell Marcos."
+        },
+        {
+          "key": "uncanny.laid_to_rest|A=c0",
+          "family": "uncanny",
+          "share": 0.026786231597193583,
+          "text": "Marcos speaks to the thing at the dream-word spring, and it does not come again."
+        },
+        {
+          "key": "catastrophe.worse|A=c0",
+          "family": "accident",
+          "share": 0.013828519532259916,
+          "text": "Marcos finds a second crack at the dream-word spring, wider than the first."
+        },
+        {
+          "key": "uncanny.foretold|A=c0",
+          "family": "uncanny",
+          "share": 0.0296061023041298,
+          "text": "Three strangers, on three different days, stop Marcos at the dream-word spring and describe the same future, in the same words."
+        },
+        {
+          "key": "uncanny.sign|A=c1",
+          "family": "uncanny",
+          "share": 0.0296061023041298,
+          "text": "At the dream-word spring, Frederick sees something that cannot be there. It is there again the next night."
+        },
+        {
+          "key": "fantasy.tastes_lies|S=s1,B=c0,A=c1",
+          "family": "uncanny",
+          "share": 0.046170151403551137,
+          "text": "Frederick has a gift for tasting whatever a cook is hiding. One bite of the bread that Marcos baked tells Frederick that Marcos can see perfectly well."
+        }
+      ],
+      "clues": [],
+      "share": 0.028195495136898487,
+      "tension": 0.5,
+      "relations": [],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 3,
+      "phase": "crisis",
+      "label": "The small hours",
+      "place": "the bitumen vats",
+      "events": [
+        {
+          "id": "twist.captive_enemy",
+          "key": "twist.captive_enemy|A=c0,B=c1",
+          "family": "twist",
+          "tension": 2,
+          "text": "Frederick slips Marcos a note at the bitumen vats. It says only: I have not been allowed to choose anything for years.",
+          "binding": {
+            "A": "c0",
+            "B": "c1"
+          }
+        }
+      ],
+      "talk": [
+        {
+          "move": "flatter.which_people",
+          "act": "flatter",
+          "speaker": "c1",
+          "listener": "c0",
+          "text": "Frederick says that people speak highly of Marcos, and cannot say which people."
+        },
+        {
+          "move": "doubt.again",
+          "act": "doubt",
+          "speaker": "c0",
+          "listener": "c1",
+          "text": "Marcos asks Frederick to say that again, facing the light."
+        },
+        {
+          "move": "leave.bow",
+          "act": "leave",
+          "speaker": "c1",
+          "listener": "c0",
+          "text": "Frederick bows to Marcos, and goes."
+        }
+      ],
+      "present": [
+        "c0",
+        "c1"
+      ],
+      "opened": [],
+      "closed": [],
+      "alternatives": [
+        {
+          "key": "twist.false_victory|A=c0,B=c1",
+          "family": "twist",
+          "share": 0.10011685947239221,
+          "text": "Marcos celebrates getting the better of Frederick. Then the terms are read out again, slowly, and every one of them favours Frederick."
+        },
+        {
+          "key": "twist.list_misread|A=c0",
+          "family": "twist",
+          "share": 0.10011685947239221,
+          "text": "The names on the list were people to be protected. Marcos has treated every one of them as a suspect."
+        },
+        {
+          "key": "twist.same_patron|A=c0,B=c1",
+          "family": "twist",
+          "share": 0.10011685947239221,
+          "text": "Marcos and Frederick have both been taking help from the same hidden patron, who gains whichever of them wins."
+        },
+        {
+          "key": "twist.rescue_trap|A=c0,B=c1",
+          "family": "twist",
+          "share": 0.09104356228815288,
+          "text": "The people who hurried Marcos out of danger at the bitumen vats work for Frederick. Marcos has told them everything on the way."
+        },
+        {
+          "key": "twist.old_grave|A=c0",
+          "family": "twist",
+          "share": 0.08533905370296668,
+          "text": "Marcos knows the voice at the bitumen vats before seeing the face. It belongs to someone whose grave Marcos has tended for years."
+        },
+        {
+          "key": "twist.wrong_target|A=c0,B=c2",
+          "family": "twist",
+          "share": 0.10011685947239221,
+          "text": "The first threat that reached Marcos was meant for Anne. Anne recognised it at once, and kept quiet."
+        }
+      ],
+      "clues": [],
+      "share": 0.10011685947239221,
+      "weather": "Midnight, and still light in the north",
+      "tension": 2,
+      "relations": [],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 4,
+      "phase": "crisis",
+      "label": "The small hours",
+      "place": "the old speaker's cave",
+      "events": [
+        {
+          "id": "discovery.secret_on_show",
+          "key": "discovery.secret_on_show|S=s1,A=c0",
+          "family": "discovery",
+          "tension": 2,
+          "text": "An unsigned note is waiting among Marcos's things. All it says is that Marcos can see perfectly well.",
+          "binding": {
+            "S": "s1",
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0"
+      ],
+      "opened": [
+        "hidden_watcher(c0)"
+      ],
+      "closed": [],
+      "alternatives": [
+        {
+          "key": "catastrophe.panic|A=c0",
+          "family": "journey",
+          "share": 0.04592986228641901,
+          "text": "Half of the people at the old speaker's cave believe Marcos at last, and the only road is already blocked."
+        },
+        {
+          "key": "fantasy.beast_let_go|A=c0",
+          "family": "loss",
+          "share": 0.03518256260362373,
+          "text": "The beast that Marcos looked after has grown too large to hide. Marcos leads it to high ground, and shouts at it until it flies."
+        },
+        {
+          "key": "catastrophe.cover_up|A=c0,B=c1",
+          "family": "discovery",
+          "share": 0.02377478769099727,
+          "text": "Marcos finds proof that Frederick knew a year ago."
+        },
+        {
+          "key": "fantasy.spell_works|A=c0",
+          "family": "uncanny",
+          "share": 0.05414486843093057,
+          "text": "Marcos tries a spell at the old speaker's cave that has failed for everyone else. It works at once, and a voice says that the bill will follow."
+        },
+        {
+          "key": "uncanny.laid_to_rest|A=c0",
+          "family": "uncanny",
+          "share": 0.021298754534804402,
+          "text": "Marcos speaks to the thing at the old speaker's cave, and it does not come again."
+        },
+        {
+          "key": "conflict.ultimatum|A=c1,B=c0",
+          "family": "conflict",
+          "share": 0.018533986198494678,
+          "text": "Frederick gives Marcos until tomorrow to give up and leave."
+        }
+      ],
+      "clues": [],
+      "share": 0.01164643498456524,
+      "tension": 2,
+      "relations": [],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 5,
+      "phase": "climax",
+      "label": "Dawn",
+      "place": "the bitumen vats",
+      "events": [
+        {
+          "id": "climax.catastrophe.win_repair",
+          "key": "climax.catastrophe.win_repair|A=c0,B=c1",
+          "family": "climax",
+          "tension": 2.5,
+          "text": "Marcos has the plan, and Frederick has the only key. They work side by side at the bitumen vats until the danger passes, and neither mentions the reports.",
+          "binding": {
+            "A": "c0",
+            "B": "c1"
+          },
+          "outcome": "win"
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0",
+        "c1"
+      ],
+      "opened": [],
+      "closed": [
+        "catastrophe(c0,c1)"
+      ],
+      "alternatives": [
+        {
+          "key": "climax.catastrophe.mixed_gives_up_place|A=c0,B=c1",
+          "family": "climax",
+          "share": 0.15295347985292682,
+          "text": "Marcos can save the people or save the bitumen vats. Marcos lets the bitumen vats go, and stands with Frederick to watch a life's work vanish."
+        },
+        {
+          "key": "climax.catastrophe.lose_blamed|A=c0,B=c1",
+          "family": "climax",
+          "share": 0.12862849206200302,
+          "text": "The disaster falls on the bitumen vats. Before the dust has settled Frederick has found someone to blame, and it is Marcos, who seemed to know so much about it."
+        },
+        {
+          "key": "climax.catastrophe.win_crowd|A=c0,B=c1",
+          "family": "climax",
+          "share": 0.12411076018333356,
+          "text": "Marcos reads the true figures aloud at the bitumen vats over Frederick's objections. By nightfall a thousand people are at work, and by morning the danger is over."
+        },
+        {
+          "key": "climax.catastrophe.win|A=c0,B=c1",
+          "family": "climax",
+          "share": 0.10263452675426184,
+          "text": "Marcos gets the last person clear of the bitumen vats minutes before it is lost. Frederick can no longer deny anything."
+        },
+        {
+          "key": "climax.catastrophe.mixed|A=c0,B=c1",
+          "family": "climax",
+          "share": 0.09511948345485868,
+          "text": "Frederick stays behind at the bitumen vats to hold the disaster back, and Marcos lives because of it."
+        },
+        {
+          "key": "climax.catastrophe.lose|A=c0,B=c1",
+          "family": "climax",
+          "share": 0.07999213704898914,
+          "text": "The disaster reaches the bitumen vats exactly as Marcos said it would. Frederick had the warning in a drawer."
+        }
+      ],
+      "clues": [],
+      "share": 0.16503777617308746,
+      "weather": "Slush fills the gutters",
+      "tension": 2.5,
+      "relations": [
+        "trusts(c1,c0)"
+      ],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 6,
+      "phase": "resolution",
+      "label": "Aftermath",
+      "place": "the bitumen vats",
+      "events": [
+        {
+          "id": "fantasy.beast_let_go",
+          "key": "fantasy.beast_let_go|A=c0",
+          "family": "loss",
+          "tension": 1,
+          "text": "The beast that Marcos looked after has grown too large to hide. Marcos leads it to high ground, and shouts at it until it flies.",
+          "binding": {
+            "A": "c0"
+          }
+        },
+        {
+          "id": "inquiry.watcher_was_friend",
+          "key": "inquiry.watcher_was_friend|B=c2,A=c0",
+          "family": "inquiry",
+          "tension": 1,
+          "text": "The figure that has been following Marcos steps into the light. It is Anne, who was afraid for Marcos and too proud to say so.",
+          "binding": {
+            "B": "c2",
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [
+        {
+          "move": "open_small.sleep",
+          "act": "open_small",
+          "speaker": "c2",
+          "listener": "c0",
+          "text": "Anne says that nobody seems to have slept well."
+        },
+        {
+          "move": "joke.goat",
+          "act": "joke",
+          "speaker": "c0",
+          "listener": "c2",
+          "text": "Marcos tells a long story about a goat, and forgets how it ends."
+        },
+        {
+          "move": "laugh.relief",
+          "act": "laugh",
+          "speaker": "c2",
+          "listener": "c0",
+          "text": "Anne was afraid that Marcos had found out that she buried the money and cannot find it, and laughs with relief."
+        },
+        {
+          "move": "reveal.fast",
+          "act": "reveal",
+          "speaker": "c0",
+          "listener": "c2",
+          "text": "Marcos tells Anne, very fast and looking elsewhere, that he can see perfectly well."
+        }
+      ],
+      "present": [
+        "c0",
+        "c2"
+      ],
+      "opened": [],
+      "closed": [
+        "fantasy_beast(c0)",
+        "hidden_watcher(c0)"
+      ],
+      "alternatives": [
+        {
+          "key": "uncanny.laid_to_rest|A=c0",
+          "family": "uncanny",
+          "share": 0.2131173173092534,
+          "text": "Marcos speaks to the thing at the bitumen vats, and it does not come again."
+        },
+        {
+          "key": "uncanny.stays|A=c0",
+          "family": "uncanny",
+          "share": 0.13253447490853865,
+          "text": "The thing Marcos saw has moved in. Marcos has stopped mentioning it."
+        },
+        {
+          "key": "inquiry.watcher_caught|A=c0",
+          "family": "inquiry",
+          "share": 0.1062276835056439,
+          "text": "Marcos doubles back at the bitumen vats and catches the watcher at last: a frightened clerk, hired by a name that turns out to be false."
+        },
+        {
+          "key": "inquiry.watcher_was_friend|B=c2,A=c0",
+          "family": "inquiry",
+          "share": 0.04427622363953563,
+          "text": "The figure that has been following Marcos steps into the light. It is Anne, who was afraid for Marcos and too proud to say so."
+        }
+      ],
+      "clues": [],
+      "share": 0.5038443006370285,
+      "sound": "wind chimes argue",
+      "tension": 1,
+      "relations": [
+        "trusts(c1,c0)",
+        "trusts(c0,c2)",
+        "suspects(c0,c2)"
+      ],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 7,
+      "phase": "resolution",
+      "label": "Aftermath",
+      "place": "the old speaker's cave",
+      "events": [
+        {
+          "id": "uncanny.laid_to_rest",
+          "key": "uncanny.laid_to_rest|A=c0",
+          "family": "uncanny",
+          "tension": 1.5,
+          "text": "Marcos learns what the sign meant. It was asking for help.",
+          "binding": {
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0"
+      ],
+      "opened": [],
+      "closed": [
+        "haunting(c0)"
+      ],
+      "alternatives": [
+        {
+          "key": "uncanny.stays|A=c0",
+          "family": "uncanny",
+          "share": 0.3834334954786808,
+          "text": "The thing Marcos saw has moved in. Marcos has stopped mentioning it."
+        }
+      ],
+      "clues": [],
+      "share": 0.6165665045213193,
+      "tension": 1.5,
+      "relations": [
+        "trusts(c1,c0)",
+        "trusts(c0,c2)",
+        "suspects(c0,c2)"
+      ],
+      "status": [
+        "offstage(c4)"
+      ]
+    },
+    {
+      "n": 8,
+      "phase": "epilogue",
+      "label": "Ending",
+      "place": "the dream-word spring",
+      "events": [
+        {
+          "id": "epilogue.first_line",
+          "key": "epilogue.first_line|A=c0",
+          "family": "epilogue",
+          "tension": 0.5,
+          "text": "Marcos sits down at the dream-word spring to write it all out, fills a page, and crosses out everything but the first four words.",
+          "binding": {
+            "A": "c0"
+          }
+        }
+      ],
+      "talk": [],
+      "present": [
+        "c0"
+      ],
+      "opened": [],
+      "closed": [],
+      "alternatives": [
+        {
+          "key": "epilogue.road_again|A=c0",
+          "family": "epilogue",
+          "share": 0.11214231503610056,
+          "text": "Somebody at the dream-word spring mentions a place a month's journey away that nobody has ever mapped. Marcos asks, casually, which direction."
+        },
+        {
+          "key": "epilogue.old_tone|A=c0",
+          "family": "epilogue",
+          "share": 0.08762890857183404,
+          "text": "Marcos gives a small order at the dream-word spring, and everyone hurries to obey. Marcos recognises the tone, and it is not his own."
+        },
+        {
+          "key": "epilogue.knock|A=c0",
+          "family": "epilogue",
+          "share": 0.08282158314980832,
+          "text": "Every night at the same hour there is a knock. Marcos has stopped getting up to answer it."
+        },
+        {
+          "key": "epilogue.two_cups|A=c0",
+          "family": "epilogue",
+          "share": 0.0817056444287012,
+          "text": "Marcos sets out two cups at the dream-word spring, looks at them, and puts one back."
+        },
+        {
+          "key": "epilogue.sleeps|A=c0",
+          "family": "epilogue",
+          "share": 0.0592111513072626,
+          "text": "Marcos sleeps through a whole night at the dream-word spring, for the first time since it began, and wakes to somebody else's laughter."
+        },
+        {
+          "key": "epilogue.lost_glove|A=c0",
+          "family": "epilogue",
+          "share": 0.05130693991918688,
+          "text": "Marcos finds the glove that went missing on the very first day. It was in the other pocket."
+        }
+      ],
+      "clues": [],
+      "share": 0.059601181270495206,
+      "tension": 0.5,
+      "relations": [
+        "trusts(c1,c0)",
+        "trusts(c0,c2)",
+        "suspects(c0,c2)"
+      ],
+      "status": [
+        "offstage(c4)"
+      ]
+    }
+  ],
+  "openThreads": []
+}

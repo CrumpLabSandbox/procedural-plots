@@ -1,0 +1,4 @@
+{"id":"psychiatric-ward-05","codes":["punish","deceive","institution","teach","protect+deceive","deceive","illness","contact+find.truth","uprising+bargain","punish+settle"],"ending":"win.cost","twist":"none"}
+{"id":"psychiatric-ward-10","codes":["institution","attempt.fail","persuade","resolve","plan+recover","recover+find.truth","tell.warn","deceive","unrestrained","institution","sacrifice"],"ending":"win.cost","twist":"none"}
+{"id":"psychiatric-ward-15","codes":["illness","find.truth","tell.explain","everyday","make+illness","tell.explain","find.truth","teach+make","everyday","make+gain","settle"],"ending":"better","twist":"self"}
+{"id":"psychiatric-ward-20","codes":["illness","protect","everyday","persuade","escape+find.person","persuade","tell.explain","find.evidence","recover","find.truth+tell.confess","settle"],"ending":"win","twist":"none"}

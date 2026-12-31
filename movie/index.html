@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>A Stranger at the Dream-Word Spring</title>
+<style>body{margin:0;background:#120a16;color:#f4e8cc;font:16px Georgia,serif}canvas{display:block;width:100vw;max-height:92vh;object-fit:contain}input{width:80vw;margin:8px}</style>
+<canvas width="1920" height="1080"></canvas>
+<input type="range" min="0" step="0.04" value="0"><output></output>
+<script type="module">
+import { timeline } from './timeline.js';
+import { draw, missing } from './film.js';
+const [script, lengths] = await Promise.all(['script.json', 'lengths.json'].map(f => fetch(f).then(r => r.json())));
+const shots = timeline(script, lengths), canvas = document.querySelector('canvas'), slider = document.querySelector('input');
+const context = canvas.getContext('2d');
+slider.max = shots.at(-1).end;
+const show = t => { draw(context, shots, t); document.querySelector('output').value = `${t.toFixed(2)} ${shots.find(s => t < s.end)?.id}`; };
+slider.oninput = () => show(+slider.value);
+if (missing(shots).length) console.error('no picture for', missing(shots));
+// For render.mjs: set the size, then ask for frames.
+window.film = { shots, size: w => { canvas.width = w; canvas.height = w * 9 / 16; }, frame: t => { draw(context, shots, t); return canvas.toDataURL('image/jpeg', .93); } };
+show(+(new URLSearchParams(location.search).get('t') ?? 0));
+</script>

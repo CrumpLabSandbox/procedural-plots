@@ -1,0 +1,4 @@
+{"id":"dictators-fall-05","codes":["accuse","threaten","hide+accuse","kill","tell.explain","find.truth","tell.confess+uprising","betray","threaten+loss","quarrel+leave"],"ending":"lose","twist":"fake"}
+{"id":"dictators-fall-10","codes":["bargain","uprising+institution","deceive","hide","make","expose","uprising","return.dead","hide+escape","refuse+loss","quarrel"],"ending":"win","twist":"alive"}
+{"id":"dictators-fall-15","codes":["institution","loss+punish","resolve","punish","plan","give","disguise","mistake+capture","refuse","gain+institution","leave"],"ending":"lose","twist":"none"}
+{"id":"dictators-fall-20","codes":["everyday","find.truth","tell.explain","capture","make","expose","punish+loss","tell.explain","uprising+escape","find.person+destroy","persuade"],"ending":"win","twist":"none"}

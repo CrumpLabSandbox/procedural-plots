@@ -1,0 +1,60 @@
+{
+"title": "A Stranger at the Dream-Word Spring",
+"scenes": [
+{"id":"broke","place":"the tower","light":"dusk","from":[],"lines":[
+"On the day the first language broke, nobody heard it break.",
+"A man on the tower asked for a brick, and was handed a fish.",
+"By nightfall, the whole camp had sorted itself by sound."]},
+{"id":"crack","place":"the bitumen vats","light":"dusk","from":[0],"lines":[
+"Marcos carried bricks. He wrote his plans on his own hands, where nobody could borrow them.",
+"That evening, in the wall of the great vat, he saw the first crack. He measured it with his thumb.",
+"In the morning, it was two thumbs.",
+"He told everyone. He told them in the only language he had. They gave him soup."]},
+{"id":"key","place":"the cook tent","light":"day","from":[0,1],"lines":[
+"The soup came from Frederick, the camp cook, who wore the only key to the sluice.",
+"Open the sluice, and the pitch would run down the ravine. Leave it shut, and one day it would run through the tents.",
+"Marcos pointed at the crack. He pointed at the key. Frederick looked at the two attendants who always stood behind him. Then he shook his head, and gave Marcos more soup."]},
+{"id":"troll","place":"the bridge","light":"evening","from":[1],"lines":[
+"So Marcos went to find help. There was a bridge, and under the bridge there was a troll.",
+"It had no use for gold. It wanted a song it had not heard.",
+"Marcos stood there for an hour. Then he sang the only thing he had left: the sound of a hundred people, passing bricks from hand to hand.",
+"The troll asked for it twice."]},
+{"id":"moths","place":"the bitumen vats","light":"night","from":[1],"lines":[
+"That night, the moths came. Hundreds of them, to Marcos, and to nobody else.",
+"They settled in rows, like writing. He brushed them off.",
+"The next night they came again, in the same rows."]},
+{"id":"beast","place":"the dream-word spring","light":"night","from":[2],"lines":[
+"He went to wash at the dream-word spring, where the water talks in its sleep.",
+"Something scaled and starving was hiding there. He fed it once, out of pity, and woke with it asleep across his feet.",
+"He had not planned for that. He looked at his hands. There was no room left."]},
+{"id":"note","place":"the bitumen vats","light":"midnight","from":[3],"lines":[
+"At midnight, Frederick slipped him a note. It had no words, since words were no use. It was a drawing: a small man holding a key, and a large hand holding the small man.",
+"I would translate it like this. I have not been allowed to choose anything for years."]},
+{"id":"eye","place":"the old speaker's cave","light":"night","from":[4],"lines":[
+"In the old speaker's cave, there was a second note among his things, and nobody had signed it. It was a drawing of an eye, wide open.",
+"You can see perfectly well, it said. And he could. He had only been hoping that it was somebody else's job."]},
+{"id":"dawn","place":"the bitumen vats","light":"dawn","from":[5],"lines":[
+"At dawn, the wall made a sound like a throat being cleared.",
+"Marcos had the plan. Frederick had the key. The two attendants had, all at once, somewhere else to be.",
+"Marcos held out his hands, and Frederick read them. The key. The ropes. The wheel.",
+"But the wheel was built for twenty people, all pulling on one word. And there was no such word any more.",
+"Then, on the hill, somebody began to hum."]},
+{"id":"hum","place":"the sluice wheel","light":"dawn","from":[5],"lines":[
+"A hum is not in any language. It only has a beat. And on the beat, everybody pulled.",
+"The pitch went roaring down the ravine, and set. By noon, it was the best road in the country."]},
+{"id":"fly","place":"the high ground","light":"day","from":[6],"lines":[
+"By then, the beast had grown too large to hide. So Marcos led it to high ground, and shouted at it until it flew.",
+"He shouted every word he knew. It was a relief to use them on something that did not mind."]},
+{"id":"anne","place":"the high ground","light":"evening","from":[6],"lines":[
+"When he had finished, somebody passed him a handkerchief. It was Anne, who had led the humming, and drawn the eye.",
+"She had been following him for days, because she was afraid for him, and too proud to say so. He had no word for that. He gave her some soup."]},
+{"id":"sign","place":"the old speaker's cave","light":"night","from":[7],"lines":[
+"The moths came once more. This time, he held still, and read them.",
+"It was not a warning. It was the last sentence of the old language, going from door to door, looking for somebody who would not brush it off.",
+"It was asking for help."]},
+{"id":"words","place":"the dream-word spring","light":"morning","from":[8],"lines":[
+"Marcos sat down by the spring to write it all out. The crack, the key, the road, the beast. He filled a page.",
+"Then he crossed out everything but the first four words.",
+"I have put them into every language that we have now. They are the first thing we teach.",
+"Help me carry this."]}
+]}
