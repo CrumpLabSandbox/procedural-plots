@@ -1,0 +1,4 @@
+{"id":"restaurant-family-05","codes":["arrive","refuse","birth+bond","death","betray","destroy+punish","undertake","recruit","arrive+hide","other: sends change after an estranged relative"],"ending":"better","twist":"none"}
+{"id":"restaurant-family-10","codes":["leave","betray","undertake","find.truth","quarrel+leave","disguise","find.truth","deceive","apologise+give","reconcile"],"ending":"win.cost","twist":"other: the failed shop had been sold"}
+{"id":"restaurant-family-15","codes":["death","find.thing","find.evidence","accuse","tell.explain","resolve","deceive","tell.explain+mistake","apologise","settle"],"ending":"better","twist":"other: the heirs were only tenants"}
+{"id":"restaurant-family-20","codes":["mistake","everyday+hide","teach","betray","sacrifice+punish","death+threaten","expose","loss","settle","gain"],"ending":"better","twist":"none"}

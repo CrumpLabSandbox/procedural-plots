@@ -1,0 +1,4 @@
+{"id":"fashion-house-05","codes":["arrive","hide","persuade","bond","persuade+arrive","deceive","tell.confess+resolve","quarrel","ritual","reconcile"],"ending":"better","twist":"none"}
+{"id":"fashion-house-10","codes":["refuse","bargain","obstacle","accuse+tell.explain","betray","bargain","loss","quarrel","loss","grieve"],"ending":"lose","twist":"ally"}
+{"id":"fashion-house-15","codes":["undertake","bargain","teach+illness","make","mistake","tell.explain","expose","find.truth","resolve","gain"],"ending":"win","twist":"none"}
+{"id":"fashion-house-20","codes":["undertake+loss","find.evidence","accuse+deceive","interrupt","recruit","find.person","find.truth","tell.explain","deceive+protect","ritual+death","give"],"ending":"better","twist":"culprit"}
