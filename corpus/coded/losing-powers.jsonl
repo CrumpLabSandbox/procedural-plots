@@ -1,0 +1,4 @@
+{"id":"losing-powers-05","codes":["loss+persuade","institution","attempt.fail","institution","bond","bond+plan","attempt.win","gain","institution","persuade","gain"],"ending":"win","twist":"none"}
+{"id":"losing-powers-10","codes":["undertake","tell.warn","recover","accident","find.truth","tell.explain","bargain","obstacle","destroy+steal","expose","persuade+give"],"ending":"win","twist":"other: the drug trial is harvesting powers to sell"}
+{"id":"losing-powers-15","codes":["loss+disguise","disguise","deceive","attempt.win","betray","illness+sacrifice","threaten","bargain","tell.confess+expose","expose","give"],"ending":"win","twist":"ally"}
+{"id":"losing-powers-20","codes":["illness","find.truth","illness","arrive","mistake","plan","threaten","tell.confess","kill","protect","settle"],"ending":"better","twist":"none"}

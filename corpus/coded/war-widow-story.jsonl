@@ -1,0 +1,4 @@
+{"id":"war-widow-story-05","codes":["leave","death.found","institution","refuse","travel+obstacle","tell.explain","give","ritual","tell.confess","gain","settle"],"ending":"win","twist":"none"}
+{"id":"war-widow-story-10","codes":["hide","deceive","find.evidence","give","accuse","punish","tell.confess","persuade","leave+give","give"],"ending":"mixed","twist":"known"}
+{"id":"war-widow-story-15","codes":["accuse","undertake","death.found","everyday","search","search","protect","interrupt+threaten","protect","punish","settle"],"ending":"win.cost","twist":"none"}
+{"id":"war-widow-story-20","codes":["love.declare+death","arrive","refuse","give","everyday","accuse","institution","give+refuse","bond+illness","recover+reconcile","leave"],"ending":"better","twist":"none"}
