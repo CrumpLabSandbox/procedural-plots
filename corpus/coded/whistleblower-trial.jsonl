@@ -1,0 +1,4 @@
+{"id": "whistleblower-trial-05", "codes": ["expose", "accuse+punish", "threaten", "undertake", "accuse", "tell.explain", "hide", "steal", "expose+loss", "gain", "loss"], "ending": "win.cost", "twist": "enemy"}
+{"id": "whistleblower-trial-10", "codes": ["find.truth", "expose", "institution", "accuse", "expose", "institution", "find.truth", "tell.confess", "punish", "give", "leave+tell.warn"], "ending": "mixed", "twist": "none"}
+{"id": "whistleblower-trial-15", "codes": ["expose", "accuse", "accuse", "institution", "find.truth", "persuade", "expose", "institution", "bargain", "refuse+institution", "gain+apologise"], "ending": "win", "twist": "self"}
+{"id": "whistleblower-trial-20", "codes": ["refuse", "obstacle", "deceive", "capture", "bargain", "search", "find.truth", "steal", "institution", "punish", "punish+reconcile"], "ending": "win.cost", "twist": "none"}

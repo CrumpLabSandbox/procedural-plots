@@ -1,0 +1,4 @@
+{"id": "cricket-story-05", "codes": ["arrive", "bargain", "recruit", "attempt.win", "find.truth", "threaten", "tell.confess", "gain", "disaster", "give+leave"], "ending": "mixed", "twist": "identity"}
+{"id": "cricket-story-10", "codes": ["punish", "make", "steal+betray", "attempt.win", "gain", "deceive", "attempt.fail", "punish", "confront", "tell.confess+quarrel"], "ending": "lose", "twist": "none"}
+{"id": "cricket-story-15", "codes": ["obstacle", "persuade", "tell.warn", "mistake", "quarrel", "obstacle", "accuse", "protect", "disaster", "loss+give", "settle"], "ending": "better", "twist": "none"}
+{"id": "cricket-story-20", "codes": ["undertake", "disguise", "find.truth", "give", "quarrel", "attempt.win+find.truth", "persuade", "threaten", "expose", "punish", "reconcile"], "ending": "win.cost", "twist": "none"}

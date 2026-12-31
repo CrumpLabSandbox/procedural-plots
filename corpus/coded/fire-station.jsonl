@@ -1,0 +1,4 @@
+{"id": "fire-station-05", "codes": ["everyday", "persuade", "give+punish", "find.truth", "find.truth", "tell.confess", "bond", "mistake", "illness", "recover+tell.explain"], "ending": "win", "twist": "known"}
+{"id": "fire-station-10", "codes": ["everyday", "arrive+quarrel", "protect", "give", "obstacle", "travel", "find.person", "refuse", "protect", "death+gain", "love.declare"], "ending": "win", "twist": "none"}
+{"id": "fire-station-15", "codes": ["recruit", "punish", "teach", "disbelieve", "disaster", "obstacle", "sacrifice", "protect", "attempt.win+loss", "quarrel", "reconcile"], "ending": "win.cost", "twist": "none"}
+{"id": "fire-station-20", "codes": ["attempt.fail", "refuse", "deceive", "tell.confess", "everyday", "vanish", "protect", "hide+confront", "find.truth+grieve", "tell.confess", "recover+settle"], "ending": "win", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "mayors-story-05", "codes": ["gain", "bargain", "find.truth+refuse", "bargain", "ritual", "hide", "expose", "protect", "disaster", "tell.confess+leave"], "ending": "lose", "twist": "none"}
+{"id": "mayors-story-10", "codes": ["death", "deceive", "plan", "deceive", "find.truth", "bargain", "gain", "obstacle", "deceive", "gain", "gain+ritual"], "ending": "win", "twist": "none"}
+{"id": "mayors-story-15", "codes": ["tell.explain", "undertake", "recruit+betray", "accuse", "find.evidence", "find.truth", "find.truth", "deceive", "sacrifice", "gain+punish", "settle"], "ending": "better", "twist": "plan"}
+{"id": "mayors-story-20", "codes": ["persuade", "hide", "persuade", "persuade", "persuade", "find.truth", "bargain+quarrel", "uprising", "reconcile", "loss", "give"], "ending": "better", "twist": "none"}

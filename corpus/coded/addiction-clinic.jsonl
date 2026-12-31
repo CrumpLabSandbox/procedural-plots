@@ -1,0 +1,4 @@
+{"id": "addiction-clinic-05", "codes": ["arrive", "find.truth+punish", "bargain", "refuse+unrestrained", "disaster+illness", "undertake", "obstacle", "tell.confess", "undertake+destroy", "recover+tell.confess", "loss+settle"], "ending": "better", "twist": "identity"}
+{"id": "addiction-clinic-10", "codes": ["undertake", "everyday", "obstacle", "illness+find.truth", "destroy", "death+uprising", "find.person", "refuse", "bond", "destroy+make", "loss+give"], "ending": "win.cost", "twist": "fake"}
+{"id": "addiction-clinic-15", "codes": ["everyday", "unrestrained", "find.truth", "hide", "unrestrained+bond", "mistake", "accident", "protect+find.evidence", "persuade", "tell.confess", "leave+reconcile"], "ending": "better", "twist": "none"}
+{"id": "addiction-clinic-20", "codes": ["undertake+persuade", "everyday", "hide", "bond", "refuse+capture", "obstacle", "death", "find.truth", "refuse+find.truth", "institution", "grieve"], "ending": "win.cost", "twist": "none"}

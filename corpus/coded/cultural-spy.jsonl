@@ -1,0 +1,4 @@
+{"id": "cultural-spy-05", "codes": ["travel", "institution", "find.evidence", "mistake", "tell.explain+persuade", "find.truth", "protect", "accuse+punish", "give", "settle"], "ending": "better", "twist": "none"}
+{"id": "cultural-spy-10", "codes": ["arrive", "betray", "confront", "find.truth", "bond", "betray", "teach", "tell.confess", "tell.confess", "leave"], "ending": "reversal", "twist": "known"}
+{"id": "cultural-spy-15", "codes": ["deceive", "make", "find.evidence", "search", "bargain+betray", "undertake", "tell.confess", "find.truth", "resolve", "hide+bond"], "ending": "win", "twist": "fake"}
+{"id": "cultural-spy-20", "codes": ["arrive", "search", "find.evidence", "find.evidence", "give+death", "tell.warn", "make", "institution", "give+deceive", "expose"], "ending": "win", "twist": "none"}

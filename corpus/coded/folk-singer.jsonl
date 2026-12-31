@@ -1,0 +1,4 @@
+{"id": "folk-singer-05", "codes": ["everyday", "persuade", "give", "obstacle", "attempt.fail", "deceive", "expose", "tell.confess+attempt.win", "overhear", "gain"], "ending": "win", "twist": "none"}
+{"id": "folk-singer-10", "codes": ["institution", "refuse", "undertake", "loss", "accuse+capture", "bargain", "attempt.win", "tell.explain", "gain", "institution+settle"], "ending": "win", "twist": "none"}
+{"id": "folk-singer-15", "codes": ["teach+overhear", "deceive", "bargain", "refuse+loss", "illness", "attempt.fail", "attempt.win", "give", "persuade", "teach", "leave"], "ending": "win", "twist": "none"}
+{"id": "folk-singer-20", "codes": ["everyday", "bond", "persuade", "find.truth+quarrel", "confront", "attempt.win", "bargain", "quarrel", "bond+find.truth", "refuse+bargain", "settle"], "ending": "better", "twist": "none"}
