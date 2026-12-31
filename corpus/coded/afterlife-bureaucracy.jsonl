@@ -1,0 +1,4 @@
+{"id":"afterlife-bureaucracy-05","codes":["death","tell.confess","undertake+obstacle","persuade","expose","bargain","persuade","refuse+expose","institution+obstacle","sacrifice","settle"],"ending":"better","twist":"none"}
+{"id":"afterlife-bureaucracy-10","codes":["everyday","find.truth","obstacle","institution","hide","persuade","tell.explain","sacrifice","reconcile","reconcile"],"ending":"better","twist":"none"}
+{"id":"afterlife-bureaucracy-15","codes":["arrive+obstacle","refuse","bargain","refuse+make","arrive","steal+fight","find.thing","refuse+institution","refuse","leave"],"ending":"better","twist":"none"}
+{"id":"afterlife-bureaucracy-20","codes":["death+undertake","undertake","find.evidence","find.truth","institution","travel","find.person+return.dead","confront","death","contact","destroy+contact"],"ending":"win","twist":"alive"}

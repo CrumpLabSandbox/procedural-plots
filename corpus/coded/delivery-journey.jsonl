@@ -1,0 +1,4 @@
+{"id":"delivery-journey-05","codes":["undertake","find.evidence","death+illness","tell.explain","find.evidence","institution","find.truth","refuse","deceive","attempt.win+hide","death+undertake"],"ending":"win.cost","twist":"none"}
+{"id":"delivery-journey-10","codes":["everyday","undertake","obstacle","illness","protect","arrive","tell.confess","bond+sacrifice","punish","recruit","plan"],"ending":"better","twist":"fake"}
+{"id":"delivery-journey-15","codes":["undertake","tell.explain","bargain","deceive","find.truth","fight","protect","punish","arrive+tell.explain","undertake","institution"],"ending":"better","twist":"fake"}
+{"id":"delivery-journey-20","codes":["undertake","death.found","recruit","tell.explain","confront+tell.confess","tell.explain","make","threaten+persuade","bargain","deceive","disaster+settle"],"ending":"better","twist":"ally"}

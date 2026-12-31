@@ -1,0 +1,4 @@
+{"id":"winter-cabin-05","codes":["ritual","disaster","accuse","threaten","search+attempt.fail","obstacle+accuse","tell.confess","tell.confess","leave","tell.confess"],"ending":"win","twist":"motive"}
+{"id":"winter-cabin-10","codes":["travel","accident+loss","arrive+illness","tell.explain+ritual","protect","birth+death","find.truth","birth+recover","death.found","gain+illness"],"ending":"win.cost","twist":"none"}
+{"id":"winter-cabin-15","codes":["find.thing","protect","obstacle","steal","obstacle","obstacle","bond","arrive","find.truth","leave","settle"],"ending":"win","twist":"none"}
+{"id":"winter-cabin-20","codes":["capture","obstacle","illness","tell.explain","mistake+punish","protect","recover+illness","arrive","accuse","leave","refuse+death.found"],"ending":"lose","twist":"none"}
