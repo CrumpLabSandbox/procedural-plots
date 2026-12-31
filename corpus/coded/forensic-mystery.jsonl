@@ -1,0 +1,4 @@
+{"id":"forensic-mystery-05","codes":["death.found+undertake","mistake","find.evidence","tell.confess","find.truth","tell.explain","find.truth","find.evidence","find.truth+kill","threaten+bargain","expose"],"ending":"win","twist":"other: the suicide was murder"}
+{"id":"forensic-mystery-10","codes":["death.found","recruit","find.evidence","find.truth","find.evidence+gain","tell.confess","find.evidence","find.evidence","find.person","accuse","expose"],"ending":"win","twist":"alive"}
+{"id":"forensic-mystery-15","codes":["death.found+mistake","find.evidence","search","find.evidence","grieve","find.truth","tell.confess","deceive","institution","tell.confess","refuse"],"ending":"win","twist":"nothing"}
+{"id":"forensic-mystery-20","codes":["death.found","find.evidence","accuse","find.evidence","find.evidence","tell.explain","find.evidence","find.truth","find.truth","institution+gain","give+hide"],"ending":"win","twist":"nothing"}

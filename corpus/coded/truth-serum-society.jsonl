@@ -1,0 +1,4 @@
+{"id":"truth-serum-society-05","codes":["institution+disaster","deceive","find.truth","persuade+refuse","persuade","tell.explain","deceive","protect+make","persuade","tell.confess","reconcile+punish"],"ending":"win","twist":"none"}
+{"id":"truth-serum-society-10","codes":["bargain","tell.confess","tell.confess","confront","tell.confess","disaster+escape","deceive","tell.confess","tell.confess+reconcile","leave"],"ending":"win","twist":"none"}
+{"id":"truth-serum-society-15","codes":["everyday","death.found","search","refuse","find.evidence","find.truth","find.truth","confront+refuse","expose","escape","sacrifice"],"ending":"win.cost","twist":"other: two hundred people share the guilt"}
+{"id":"truth-serum-society-20","codes":["everyday","obstacle+uprising","tell.explain","plan+hide","deceive","tell.warn","illness","uprising","gain+leave","reconcile"],"ending":"win.cost","twist":"none"}
