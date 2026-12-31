@@ -1,0 +1,4 @@
+{"id": "gothic-theatre-05", "codes": ["make", "omen", "unrestrained", "tell.confess", "find.truth", "capture", "refuse", "omen+expose", "fight", "punish+loss", "settle"], "ending": "mixed", "twist": "culprit"}
+{"id": "gothic-theatre-10", "codes": ["undertake", "plan", "find.evidence", "illness", "find.evidence", "hide", "tell.confess+tell.warn", "ritual", "unrestrained", "death", "death+gain"], "ending": "lose", "twist": "other: the play is the landlady's real confession"}
+{"id": "gothic-theatre-15", "codes": ["love.declare", "everyday", "omen", "gain", "tell.warn", "find.evidence", "accuse+tell.confess", "deceive", "accident", "death", "gain"], "ending": "win", "twist": "enemy"}
+{"id": "gothic-theatre-20", "codes": ["everyday", "transform", "persuade", "tell.explain", "omen", "find.truth", "tell.confess", "transform", "capture", "tell.confess+destroy", "find.thing+recover"], "ending": "win", "twist": "identity"}

@@ -1,0 +1,4 @@
+{"id": "indigenous-land-story-05", "codes": ["arrive", "persuade", "destroy", "threaten", "bargain", "find.truth", "confront", "attempt.fail", "loss", "ritual"], "ending": "lose", "twist": "rule"}
+{"id": "indigenous-land-story-10", "codes": ["institution", "undertake", "find.truth", "accident", "persuade", "bargain", "uprising", "deceive", "other: an expected visit is called off", "love.declare+settle"], "ending": "win.cost", "twist": "none"}
+{"id": "indigenous-land-story-15", "codes": ["bargain", "refuse", "deceive", "obstacle", "mistake", "make", "refuse", "attempt.win", "refuse", "ritual"], "ending": "win", "twist": "none"}
+{"id": "indigenous-land-story-20", "codes": ["tell.explain", "undertake+destroy", "punish", "find.evidence+confront", "deceive", "give+refuse", "deceive", "mistake", "gain", "death"], "ending": "win", "twist": "none"}

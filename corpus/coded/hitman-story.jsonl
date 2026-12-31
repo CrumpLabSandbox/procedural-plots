@@ -1,0 +1,4 @@
+{"id": "hitman-story-05", "codes": ["arrive", "disaster", "tell.explain", "bargain", "protect", "find.truth+hide", "kill", "fight+death", "recover+love.declare", "find.thing"], "ending": "lose", "twist": "none"}
+{"id": "hitman-story-10", "codes": ["bargain", "kill", "bargain", "deceive", "threaten", "find.thing", "tell.confess", "persuade", "kill+death", "birth"], "ending": "better", "twist": "none"}
+{"id": "hitman-story-15", "codes": ["undertake", "plan", "obstacle", "resolve", "mistake", "find.truth", "tell.confess", "refuse", "kill", "protect", "settle"], "ending": "better", "twist": "identity"}
+{"id": "hitman-story-20", "codes": ["illness", "undertake", "accident", "mistake", "find.truth+hide", "tell.explain", "mistake", "find.person", "deceive", "hide+settle"], "ending": "better", "twist": "none"}

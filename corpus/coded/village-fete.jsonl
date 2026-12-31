@@ -1,0 +1,4 @@
+{"id": "village-fete-05", "codes": ["persuade", "attempt.fail", "leave", "tell.confess", "accuse", "refuse", "destroy", "fight", "leave", "settle"], "ending": "better", "twist": "none"}
+{"id": "village-fete-10", "codes": ["death", "undertake", "find.evidence", "tell.confess", "find.evidence", "find.truth", "tell.confess", "capture", "punish", "settle"], "ending": "win", "twist": "other: the poison was meant for someone else"}
+{"id": "village-fete-15", "codes": ["arrive", "search", "find.evidence", "search", "find.person", "recover", "tell.explain", "find.truth", "tell.explain", "give+settle"], "ending": "win", "twist": "identity"}
+{"id": "village-fete-20", "codes": ["arrive+punish", "attempt.win", "find.truth", "punish+tell.confess", "undertake", "attempt.fail", "hide", "deceive", "attempt.win", "gain"], "ending": "win", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "magical-bargain-05", "codes": ["bargain", "gain", "omen", "find.evidence", "find.person", "tell.explain", "hide", "disaster", "protect+sacrifice", "apologise", "settle"], "ending": "better", "twist": "identity"}
+{"id": "magical-bargain-10", "codes": ["bargain", "settle", "make", "arrive", "obstacle", "accuse", "tell.warn", "bargain", "transform", "disaster+death", "punish+teach"], "ending": "mixed", "twist": "none"}
+{"id": "magical-bargain-15", "codes": ["illness+bargain", "bargain", "attempt.fail", "refuse", "disguise", "mistake", "attempt.win", "gain", "tell.explain", "plan"], "ending": "win", "twist": "rule"}
+{"id": "magical-bargain-20", "codes": ["protect+bargain", "tell.explain", "love.declare+birth", "escape", "bargain", "kill+disaster", "find.truth", "tell.explain", "sacrifice+death", "birth", "settle"], "ending": "better", "twist": "motive"}

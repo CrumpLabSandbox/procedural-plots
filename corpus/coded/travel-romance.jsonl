@@ -1,0 +1,4 @@
+{"id": "travel-romance-05", "codes": ["travel", "give", "mistake", "disaster", "accuse", "expose", "punish", "refuse", "gain", "love.declare"], "ending": "win", "twist": "none"}
+{"id": "travel-romance-10", "codes": ["undertake", "give", "tell.explain", "bond", "recover", "hide", "illness+leave", "travel", "give", "arrive"], "ending": "win", "twist": "none"}
+{"id": "travel-romance-15", "codes": ["mistake", "leave", "bargain", "find.truth", "teach+tell.warn", "accident+bond", "disaster", "arrive", "sacrifice", "refuse+persuade", "gain"], "ending": "better", "twist": "none"}
+{"id": "travel-romance-20", "codes": ["recruit", "quarrel", "find.person+protect", "bond", "tell.explain", "bargain", "mistake", "tell.explain", "arrive", "reconcile"], "ending": "win", "twist": "motive"}

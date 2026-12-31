@@ -1,0 +1,4 @@
+{"id": "cryosleep-story-05", "codes": ["undertake", "loss", "persuade", "refuse", "death.found+loss", "give", "find.truth", "tell.confess", "find.evidence", "refuse+bond"], "ending": "better", "twist": "fake"}
+{"id": "cryosleep-story-10", "codes": ["find.person", "everyday", "mistake", "tell.explain", "recover", "attempt.fail", "illness+death", "accuse+tell.confess", "punish", "protect"], "ending": "mixed", "twist": "none"}
+{"id": "cryosleep-story-15", "codes": ["find.evidence", "find.thing", "tell.warn", "omen", "find.truth", "obstacle", "sacrifice", "betray+capture", "sacrifice+death", "omen"], "ending": "win.cost", "twist": "none"}
+{"id": "cryosleep-story-20", "codes": ["find.person", "plan", "find.truth", "protect", "mistake", "tell.explain", "grieve+find.truth", "attempt.fail", "protect+death", "expose", "make"], "ending": "reversal", "twist": "other: the wall money paid for the sleeper's own vault"}
