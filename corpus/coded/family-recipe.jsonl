@@ -1,0 +1,4 @@
+{"id":"family-recipe-05","codes":["gain","hide","arrive+recruit","find.truth","destroy","loss","other: reveals a hidden spare","bargain","destroy","gain+loss"],"ending":"better","twist":"none"}
+{"id":"family-recipe-10","codes":["leave+loss","deceive","tell.explain","love.declare+make","mistake","arrive","tell.confess","tell.explain","teach"],"ending":"win","twist":"known"}
+{"id":"family-recipe-15","codes":["gain","hide","death","attempt.fail+threaten","attempt.fail","attempt.win","hide","expose","gain+leave","settle"],"ending":"win","twist":"none"}
+{"id":"family-recipe-20","codes":["loss+deceive","deceive","find.truth+give","undertake","leave+teach","gain+loss","quarrel","apologise","illness+make","death","gain"],"ending":"mixed","twist":"none"}

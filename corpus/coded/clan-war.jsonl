@@ -1,0 +1,4 @@
+{"id":"clan-war-05","codes":["destroy+bargain","undertake","arrive","confront","other: eats the suspect dish in front of everyone","deceive","tell.confess","tell.confess","recover","leave+settle"],"ending":"win","twist":"fake"}
+{"id":"clan-war-10","codes":["fight","illness","protect","recover+tell.explain","institution","persuade","destroy","fight","leave","give+tell.confess"],"ending":"win","twist":"other: the destroyed bushes survive as secret cuttings"}
+{"id":"clan-war-15","codes":["fight","bargain+deceive","obstacle","fight+find.truth","disbelieve","recruit+undertake","find.truth","expose+punish","uprising","loss+gain"],"ending":"win.cost","twist":"ally"}
+{"id":"clan-war-20","codes":["fight+kill","recruit+teach","fight+kill","grieve","death.found","bond","interrupt+threaten","refuse","fight+death","ritual+settle"],"ending":"lose","twist":"none"}
