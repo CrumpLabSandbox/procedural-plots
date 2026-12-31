@@ -210,7 +210,7 @@ The engine has no browser code, so the same files run in Node for tests and for 
 | 4. Big banks (**built**) | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
 | 5. Full grammar (**built**) | 1,248 events, 331 conversation moves, 34 structures, 64 subplots | Quality checks below pass |
 | 6. Exploration tools (**built**) | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
-| 7. First movie | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |
+| 7. First movie (**animatic ready for approval**) | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |
 
 The engine comes before the big banks because it fixes the format that every event must follow. Writing 1,000 events first would risk redoing them.
 

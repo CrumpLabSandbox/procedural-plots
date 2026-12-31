@@ -14,3 +14,5 @@ Every bank in `data/` was written for this project, except the ones listed here.
 **Jobs.** This project includes information from the [O*NET 30.2 Database](https://www.onetcenter.org/database.html) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. O*NET® is a trademark of USDOL/ETA. The information has been modified: a selection of job titles was made, put in lower case and grouped by field. USDOL/ETA has not approved, endorsed or tested these modifications.
 
 **Historical worlds.** `worlds/historical.json` was written for this project from general knowledge and not checked against sources. It is meant for fiction. The jobs listed for societies that left no written records are inferred.
+
+**The film.** The narration in `movie/` is made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open speech model under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) licence, run locally. It is a synthetic voice. The drawings and music are made by the code in `movie/`.
