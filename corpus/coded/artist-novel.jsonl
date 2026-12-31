@@ -1,0 +1,4 @@
+{"id": "artist-novel-05", "codes": ["make", "tell.explain", "find.truth", "make", "quarrel+make", "gain", "hide+gain", "expose", "leave+undertake", "gain+loss"], "ending": "lose", "twist": "none"}
+{"id": "artist-novel-10", "codes": ["leave+undertake", "make", "gain", "make+bond", "illness+death", "loss", "leave", "arrive+give", "make", "settle"], "ending": "better", "twist": "none"}
+{"id": "artist-novel-15", "codes": ["everyday", "persuade", "mistake", "betray", "give", "attempt.fail", "gain+hide", "leave+punish", "tell.confess+loss", "settle"], "ending": "better", "twist": "none"}
+{"id": "artist-novel-20", "codes": ["gain", "tell.explain", "undertake", "bond", "illness+hide", "deceive", "gain", "persuade", "refuse+leave", "gain+reconcile"], "ending": "mixed", "twist": "none"}

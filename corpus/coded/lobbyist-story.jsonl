@@ -1,0 +1,4 @@
+{"id": "lobbyist-story-05", "codes": ["institution", "give", "tell.explain", "persuade", "attempt.win+gain", "bargain", "uprising+kill", "quarrel", "deceive", "punish+settle"], "ending": "mixed", "twist": "none"}
+{"id": "lobbyist-story-10", "codes": ["undertake", "deceive", "find.truth", "arrive", "recruit+hide", "everyday", "expose", "confront", "deceive", "gain+leave"], "ending": "reversal", "twist": "none"}
+{"id": "lobbyist-story-15", "codes": ["arrive", "bargain", "undertake", "gain", "accuse", "find.truth", "tell.confess+bargain", "arrive", "disguise", "threaten", "deceive+gain"], "ending": "win", "twist": "alive"}
+{"id": "lobbyist-story-20", "codes": ["institution", "recruit", "find.truth", "hide", "bond", "bargain", "bargain+find.truth", "institution", "expose", "punish+destroy", "punish+give"], "ending": "win.cost", "twist": "rule"}

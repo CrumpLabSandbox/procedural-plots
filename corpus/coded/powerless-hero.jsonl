@@ -1,0 +1,4 @@
+{"id": "powerless-hero-05", "codes": ["steal", "find.evidence", "undertake", "threaten", "illness+destroy", "tell.explain", "find.truth", "plan+deceive", "kill", "grieve"], "ending": "win.cost", "twist": "none"}
+{"id": "powerless-hero-10", "codes": ["tell.explain", "leave+undertake", "teach", "threaten", "find.person", "resolve", "interrupt+accident", "protect", "expose+punish", "quarrel+reconcile"], "ending": "better", "twist": "none"}
+{"id": "powerless-hero-15", "codes": ["everyday", "find.evidence+institution", "death", "confront", "attempt.win", "tell.explain", "resolve+death", "accuse+persuade", "plan", "settle"], "ending": "mixed", "twist": "none"}
+{"id": "powerless-hero-20", "codes": ["make+attempt.win", "gain", "find.truth", "hide", "capture+threaten", "mistake+transform", "tell.confess", "quarrel+fight", "find.truth+fight", "settle"], "ending": "win", "twist": "fake"}

@@ -1,0 +1,4 @@
+{"id": "occupation-story-05", "codes": ["loss+bargain", "undertake", "find.truth+quarrel", "steal", "threaten+sacrifice", "mistake+steal", "kill", "deceive", "attempt.win+kill", "grieve"], "ending": "better", "twist": "none"}
+{"id": "occupation-story-10", "codes": ["institution", "find.evidence", "find.evidence", "deceive", "deceive+grieve", "institution", "sacrifice", "destroy", "institution+disaster", "escape+grieve"], "ending": "mixed", "twist": "none"}
+{"id": "occupation-story-15", "codes": ["arrive+obstacle", "tell.explain", "bargain", "institution", "institution", "punish+death", "accuse", "destroy", "disaster", "escape"], "ending": "win.cost", "twist": "none"}
+{"id": "occupation-story-20", "codes": ["institution", "plan", "attempt.win", "obstacle", "tell.explain", "deceive", "persuade", "deceive+love.declare", "find.evidence+protect", "escape+give"], "ending": "win", "twist": "none"}

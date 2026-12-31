@@ -1,0 +1,4 @@
+{"id": "immigration-court-05", "codes": ["disguise", "search", "accuse", "deceive", "make", "arrive+grieve", "tell.confess", "search", "tell.explain", "protect", "settle"], "ending": "win", "twist": "none"}
+{"id": "immigration-court-10", "codes": ["leave", "institution", "deceive", "expose", "obstacle", "tell.explain", "ritual", "find.truth", "institution+punish", "loss", "gain"], "ending": "win", "twist": "none"}
+{"id": "immigration-court-15", "codes": ["obstacle", "institution", "institution", "attempt.fail", "bond", "refuse", "love.declare+obstacle", "find.truth", "institution", "gain", "settle"], "ending": "win", "twist": "rule"}
+{"id": "immigration-court-20", "codes": ["institution", "capture", "institution", "everyday", "refuse", "institution", "give+capture", "institution", "disaster", "protect", "gain"], "ending": "win", "twist": "none"}

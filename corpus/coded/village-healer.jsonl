@@ -1,0 +1,4 @@
+{"id": "village-healer-05", "codes": ["arrive", "disbelieve", "gain", "illness", "persuade", "attempt.win", "recover", "steal", "confront", "gain", "settle"], "ending": "win", "twist": "none"}
+{"id": "village-healer-10", "codes": ["illness", "threaten", "undertake", "death", "plan", "disguise", "mistake+institution", "deceive", "leave+gain", "arrive+search", "deceive+gain"], "ending": "win", "twist": "none"}
+{"id": "village-healer-15", "codes": ["deceive", "find.truth+bargain", "punish", "deceive+recover", "persuade", "attempt.fail+illness", "capture", "attempt.win+obstacle", "tell.explain", "give+recover", "gain"], "ending": "win", "twist": "none"}
+{"id": "village-healer-20", "codes": ["everyday", "arrive", "hide", "tell.explain", "obstacle", "expose+persuade", "refuse+punish", "tell.explain", "find.truth", "recover", "gain"], "ending": "win", "twist": "other: the illness comes from the filter, not the planet"}
