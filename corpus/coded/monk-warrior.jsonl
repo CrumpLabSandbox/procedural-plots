@@ -1,0 +1,4 @@
+{"id":"monk-warrior-05","codes":["disaster+leave","undertake","teach","tell.warn","refuse","fight","kill","attempt.win+kill","persuade","ritual+destroy"],"ending":"win.cost","twist":"none"}
+{"id":"monk-warrior-10","codes":["death.found","accuse","escape+accuse","persuade","find.truth","mistake+confront","fight+tell.explain","tell.explain","tell.confess","expose"],"ending":"win","twist":"nothing"}
+{"id":"monk-warrior-15","codes":["obstacle","refuse","persuade","bargain+tell.warn","persuade","resolve+punish","fight","sacrifice+death","destroy","settle+teach"],"ending":"lose","twist":"none"}
+{"id":"monk-warrior-20","codes":["everyday","threaten","quarrel","tell.explain","undertake","fight+give","tell.explain","uprising+fight","protect","death+protect"],"ending":"win.cost","twist":"fake"}

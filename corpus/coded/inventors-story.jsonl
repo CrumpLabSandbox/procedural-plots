@@ -1,0 +1,4 @@
+{"id":"inventors-story-05","codes":["make","bargain","resolve","gain","tell.explain","refuse","tell.explain","expose","loss","make"],"ending":"win.cost","twist":"none"}
+{"id":"inventors-story-10","codes":["make","hide","gain+ritual","arrive+bargain","tell.confess+tell.explain","tell.confess","protect","tell.confess+teach","give","find.truth"],"ending":"better","twist":"known"}
+{"id":"inventors-story-15","codes":["make","undertake","tell.warn","persuade+gain","accident+attempt.win","gain","bargain","persuade","bargain+grieve","give+make"],"ending":"better","twist":"none"}
+{"id":"inventors-story-20","codes":["make","attempt.win","find.truth","institution","institution","illness+quarrel","find.truth","attempt.win","bargain","gain"],"ending":"win","twist":"none"}

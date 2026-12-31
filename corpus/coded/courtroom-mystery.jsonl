@@ -1,0 +1,4 @@
+{"id":"courtroom-mystery-05","codes":["tell.confess","recruit+tell.explain","attempt.fail","find.evidence","tell.explain","deceive","tell.explain","find.truth","tell.confess","punish+quarrel"],"ending":"lose","twist":"culprit"}
+{"id":"courtroom-mystery-10","codes":["institution+undertake","everyday","find.evidence","find.evidence","accuse+capture","tell.explain","find.truth","expose+find.thing","gain+punish"],"ending":"win","twist":"culprit"}
+{"id":"courtroom-mystery-15","codes":["undertake","find.truth","tell.confess","obstacle","institution","hide","find.evidence","find.truth","gain+punish","accuse+punish"],"ending":"win.cost","twist":"culprit"}
+{"id":"courtroom-mystery-20","codes":["death.found","mistake","find.evidence","tell.explain+accuse","persuade","deceive","tell.explain","tell.confess","institution+loss","gain"],"ending":"win","twist":"culprit"}

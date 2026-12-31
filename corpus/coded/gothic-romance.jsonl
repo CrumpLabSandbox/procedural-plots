@@ -1,0 +1,4 @@
+{"id":"gothic-romance-05","codes":["arrive","everyday","tell.explain","love.declare","find.evidence","tell.confess","capture","escape","refuse","loss+settle"],"ending":"better","twist":"motive"}
+{"id":"gothic-romance-10","codes":["arrive","hide","bond","tell.warn","omen","tell.explain","find.evidence","confront","tell.confess","tell.explain","love.declare"],"ending":"win","twist":"ally"}
+{"id":"gothic-romance-15","codes":["everyday","persuade","bond","punish+contact","find.evidence","search+arrive","find.evidence","search","deceive","bargain","loss+leave"],"ending":"win.cost","twist":"alive"}
+{"id":"gothic-romance-20","codes":["return.dead","tell.explain","betray","protect+deceive","disguise+make","love.declare+quarrel","arrive+disguise","return.dead","death","institution+loss","settle"],"ending":"win","twist":"alive"}

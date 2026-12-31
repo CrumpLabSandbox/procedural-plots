@@ -1,0 +1,4 @@
+{"id":"rationed-births-05","codes":["everyday","loss","institution+loss","everyday","bond","sacrifice","confront","quarrel+leave","refuse","institution","give+reconcile"],"ending":"open","twist":"none"}
+{"id":"rationed-births-10","codes":["everyday","find.truth+hide","search","find.person","persuade","tell.confess","institution","deceive","attempt.win","deceive","tell.confess"],"ending":"win","twist":"rule"}
+{"id":"rationed-births-15","codes":["everyday","sacrifice","find.truth+bargain","death","tell.confess+punish","give","find.truth","bond","gain","institution"],"ending":"win.cost","twist":"none"}
+{"id":"rationed-births-20","codes":["institution","death","refuse","find.person","disguise+capture","find.truth","search","tell.confess","institution+punish","death+gain"],"ending":"better","twist":"none"}

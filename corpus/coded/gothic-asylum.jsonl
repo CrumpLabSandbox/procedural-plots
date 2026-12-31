@@ -1,0 +1,4 @@
+{"id":"gothic-asylum-05","codes":["illness+arrive","tell.warn","make+omen","find.evidence","tell.explain","persuade+punish","death.found+tell.explain","deceive+gain","destroy+leave","gain"],"ending":"mixed","twist":"none"}
+{"id":"gothic-asylum-10","codes":["arrive","tell.explain","omen","find.truth","tell.explain","teach+confront","kill","protect+destroy","escape+protect","settle+disguise"],"ending":"win","twist":"identity"}
+{"id":"gothic-asylum-15","codes":["arrive","find.evidence","accuse","unrestrained","loss","find.truth","tell.confess+bargain","deceive+disguise","capture+disbelieve","betray"],"ending":"lose","twist":"identity"}
+{"id":"gothic-asylum-20","codes":["everyday","find.truth","deceive+death.found","tell.warn","omen","omen","hide","tell.explain","expose+punish","omen+expose","expose"],"ending":"win","twist":"none"}
