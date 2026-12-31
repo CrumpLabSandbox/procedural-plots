@@ -4,16 +4,16 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 3;
+export const VERSION = 4;
 
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = ['events', 'grammar', 'worlds', 'characters', 'names', 'rarity', 'origins', ...WORLD_FILES];
+export const BANK_FILES = ['events', 'grammar', 'worlds', 'characters', 'names', 'jobs', 'rarity', 'origins', ...WORLD_FILES];
 
 export function prepare(raw) {
   const worlds = { ...raw.worlds.worlds };
   for (const file of WORLD_FILES) for (const { id, ...world } of raw[file]) worlds[id] = world;
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
-  return { ...raw.worlds, worlds, ...raw.grammar, characters: { ...raw.characters, names: raw.names }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
+  return { ...raw.worlds, worlds, ...raw.grammar, characters: { ...raw.characters, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
 }
 
 // options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, castSize, chaos, rare,
@@ -314,13 +314,16 @@ function makeCast(bank, world, conflict, size, stream) {
       role: i === 0 ? 'protagonist' : i === 1 ? 'antagonist' : i === 2 && role3 ? role3 : support[i],
       pronouns: { subject, object, possessive, reflexive },
       age: ages[i],
-      job: rng.pick(world.jobs),
+      job: pickJob(bank.jobs, world, rng),
       traits: rng.sample(bank.traitPairs, rng.int(2, 4)).map(pair => rng.pick(pair)),
       want: rng.pick(bank.wants), fear: rng.pick(bank.fears), habit: rng.pick(bank.habits),
       look: rng.pick(bank.looks), skill: rng.pick(bank.skills), speech: rng.pick(bank.speech),
     };
   });
 }
+
+// The present day has far more jobs than one place can list. A field is chosen first, because some are much longer.
+const pickJob = (fields, world, rng) => rng.pick(world.kind === 'present' && rng.chance(0.4) ? rng.pick(fields) : world.jobs);
 
 const initial = name => name.normalize('NFD')[0];
 const firstNames = ({ first }, subject) => (subject === 'they' ? [...first.any, ...first.she, ...first.he] : [...first[subject], ...first.any]);
