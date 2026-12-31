@@ -1,0 +1,4 @@
+{"id":"colony-story-05","codes":["institution","death+hide","refuse","recruit","attempt.fail","uprising","disaster","refuse","attempt.win","death","gain"],"ending":"win.cost","twist":"none"}
+{"id":"colony-story-10","codes":["arrive","tell.explain","bargain","deceive","death","steal","find.truth","expose","institution+loss","refuse+leave"],"ending":"win","twist":"rule"}
+{"id":"colony-story-15","codes":["plan","find.evidence","find.evidence","find.thing","find.evidence","tell.explain","persuade","refuse","expose","settle+grieve"],"ending":"win","twist":"other: the founders shut out thirty comrades"}
+{"id":"colony-story-20","codes":["undertake","tell.explain","plan","find.truth","tell.confess","tell.explain","persuade","tell.explain","expose","death","settle"],"ending":"win","twist":"fake"}

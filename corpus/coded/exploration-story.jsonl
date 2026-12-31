@@ -1,0 +1,4 @@
+{"id":"exploration-story-05","codes":["undertake","tell.explain","make","tell.warn","refuse","arrive","leave","protect","travel","make","betray"],"ending":"lose","twist":"none"}
+{"id":"exploration-story-10","codes":["undertake","obstacle+plan","obstacle","find.thing+refuse","find.person","protect","arrive","tell.explain","give","sacrifice"],"ending":"better","twist":"fake"}
+{"id":"exploration-story-15","codes":["disaster","punish+death","persuade","refuse","bargain+leave","quarrel","resolve+leave","travel+death","protect+refuse","arrive","tell.explain"],"ending":"win.cost","twist":"none"}
+{"id":"exploration-story-20","codes":["plan","find.truth","hide","obstacle","find.truth+hide","make","deceive","undertake","persuade","find.person","loss+make"],"ending":"mixed","twist":"none"}

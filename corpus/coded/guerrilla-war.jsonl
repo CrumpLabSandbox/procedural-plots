@@ -1,0 +1,4 @@
+{"id":"guerrilla-war-05","codes":["institution","hide+destroy","arrive+bargain","tell.explain","threaten","bargain+death","attempt.win+death.found","arrive","destroy+escape","make"],"ending":"mixed","twist":"ally"}
+{"id":"guerrilla-war-10","codes":["leave+plan","destroy+capture","give+punish","escape+tell.explain","threaten","death+deceive","steal","attempt.win+death","death.found","confront","give+institution"],"ending":"lose","twist":"none"}
+{"id":"guerrilla-war-15","codes":["institution+uprising","tell.warn+make","bargain+capture","deceive","attempt.win","threaten","persuade","protect","punish","give"],"ending":"mixed","twist":"none"}
+{"id":"guerrilla-war-20","codes":["disaster","plan","plan","attempt.win","arrive+institution","confront","bargain","resolve","betray+capture","settle","mistake"],"ending":"win","twist":"none"}

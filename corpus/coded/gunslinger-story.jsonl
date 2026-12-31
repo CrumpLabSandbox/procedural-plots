@@ -1,0 +1,4 @@
+{"id":"gunslinger-story-05","codes":["deceive","obstacle","bargain","plan","overhear","illness","betray","uprising","persuade","fight","give+settle"],"ending":"win.cost","twist":"ally"}
+{"id":"gunslinger-story-10","codes":["arrive+bargain","threaten","refuse","give","plan","fight","illness","fight","deceive+kill","kill","illness+settle"],"ending":"win.cost","twist":"none"}
+{"id":"gunslinger-story-15","codes":["illness","protect","refuse","travel","accident","tell.confess","tell.explain","find.thing","protect","reconcile","loss+settle"],"ending":"win.cost","twist":"none"}
+{"id":"gunslinger-story-20","codes":["bargain","bargain","tell.explain","bargain","deceive","grieve","return.dead","reconcile+quarrel","persuade","refuse+give","leave+loss"],"ending":"reversal","twist":"nothing"}

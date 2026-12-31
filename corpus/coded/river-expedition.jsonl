@@ -1,0 +1,4 @@
+{"id":"river-expedition-05","codes":["undertake","find.truth","deceive","capture","find.truth","destroy","find.truth","punish","destroy+protect","arrive","escape"],"ending":"win","twist":"none"}
+{"id":"river-expedition-10","codes":["loss","undertake","illness","hide","refuse","find.truth","steal+give","escape+death","undertake","gain+give"],"ending":"win.cost","twist":"none"}
+{"id":"river-expedition-15","codes":["undertake","persuade","protect","refuse","illness+protect","threaten","find.truth","grieve+bond","deceive","settle+hide"],"ending":"win","twist":"fake"}
+{"id":"river-expedition-20","codes":["bargain","recruit","obstacle","recruit","tell.explain","recruit","give","accident+destroy","arrive","loss+gain"],"ending":"lose","twist":"fake"}
