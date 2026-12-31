@@ -1,0 +1,4 @@
+{"id":"animal-migration-05","codes":["undertake","fight","obstacle+mistake","leave","death","persuade","arrive+vanish","loss","gain"],"ending":"win.cost","twist":"none"}
+{"id":"animal-migration-10","codes":["undertake","teach","recruit","death","institution","sacrifice","travel","arrive","leave+reconcile"],"ending":"win","twist":"none"}
+{"id":"animal-migration-15","codes":["travel+birth","leave","accident","birth","obstacle","resolve","leave+protect","find.person","fight+vanish","bond"],"ending":"win.cost","twist":"none"}
+{"id":"animal-migration-20","codes":["leave","travel","kill","plan","other: two foes face each other and one yields","kill","find.truth","attempt.fail","contact","birth+hide"],"ending":"win","twist":"none"}

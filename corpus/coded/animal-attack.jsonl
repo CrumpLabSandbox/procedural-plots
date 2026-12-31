@@ -1,0 +1,4 @@
+{"id":"animal-attack-05","codes":["fight","obstacle","tell.explain","unrestrained","fight+escape","other: attackers gently push the survivors' raft","fight+protect","leave","protect","tell.confess"],"ending":"win.cost","twist":"self"}
+{"id":"animal-attack-10","codes":["deceive","find.truth+confront","fight","capture","obstacle","destroy","illness+undertake","attempt.win","protect+loss","deceive+loss"],"ending":"win.cost","twist":"none"}
+{"id":"animal-attack-15","codes":["disbelieve","fight","protect+punish","bargain","death","threaten","deceive","fight","resolve+protect","expose","punish"],"ending":"mixed","twist":"none"}
+{"id":"animal-attack-20","codes":["obstacle","find.truth+punish","obstacle","fight","attempt.fail","fight+protect","protect","escape","attempt.win","recover+resolve","resolve"],"ending":"open","twist":"none"}

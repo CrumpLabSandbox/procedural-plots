@@ -1,0 +1,4 @@
+{"id":"motorcycle-journey-05","codes":["steal","travel","obstacle","give","illness","leave","find.person","bond+death","give","travel+tell.confess"],"ending":"win.cost","twist":"none"}
+{"id":"motorcycle-journey-10","codes":["loss","make+leave","undertake","attempt.fail","give+tell.explain","recruit","apologise","death","ritual","reconcile"],"ending":"better","twist":"none"}
+{"id":"motorcycle-journey-15","codes":["undertake","recruit","accident","find.thing","tell.confess","quarrel","tell.confess","persuade","arrive+give","love.declare+bond","leave"],"ending":"better","twist":"motive"}
+{"id":"motorcycle-journey-20","codes":["undertake","find.evidence","hide","other: someone has kept copies of suppressed evidence","refuse","accident","undertake","accident+illness","loss","settle+punish"],"ending":"win.cost","twist":"none"}
