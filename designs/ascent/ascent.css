@@ -1,0 +1,13 @@
+:root {
+  --ground: #0b1220; --ink: #fffaf0; --soft: #d9dfe8; --line: #ffffff40; --accent: #ffc46b; --on-accent: #2a1804; --panel: #101a2b; --twist: #9fe3ff;
+  --display: Marcellus, Georgia, serif; --text: "Hanken Grotesk", system-ui, sans-serif; --round: 99rem; --fade: #060d1ce6;
+}
+.scroll section { padding-left: max(5vw, 1.5rem); }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, #060d1cd0 0, #060d1ca8 30%, #060d1c00 64%), linear-gradient(0deg, #060d1c80, #060d1c00 18%), linear-gradient(180deg, #060d1c70, #060d1c00 14%); }
+.opening h1 { letter-spacing: -0.01em; }
+.text { text-shadow: 0 1px 18px #060d1c90; }
+.options button { border-radius: 0.8rem; text-shadow: none; }
+@media (max-width: 760px), (max-width: 60rem) and (orientation: portrait) {
+  body::before { background: linear-gradient(0deg, #060d1ce0, #060d1cb8 66%, #060d1c40 88%, #060d1c70); }
+  .scroll section { padding-inline: 1rem; align-items: flex-end; min-height: 135svh; }
+}

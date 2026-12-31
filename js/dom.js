@@ -15,7 +15,7 @@ export const capital = s => s[0].toUpperCase() + s.slice(1);
 
 export async function loadBanks(names) {
   const files = await Promise.all(names.map(async n => {
-    const response = await fetch(`data/${n}.json`);
+    const response = await fetch(new URL(`../data/${n}.json`, import.meta.url));
     if (!response.ok) throw new Error(`${n}: ${response.status}`);
     return response.json();
   }));

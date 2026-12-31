@@ -384,7 +384,7 @@ export function generate(bank, options = {}) {
     options: { ...options, seed },
     title: makeTitle(stream('title'), { cast, objects, story, places, world }),
     genre: { id: genre.id, label: genre.label, subgenre },
-    world: { id: worldId, label: world.label, setting },
+    world: { id: worldId, kind: world.kind, label: world.label, setting },
     structure: { id: structure.id, label: structure.label },
     conflict: { id: conflict.id, label: conflict.label },
     theme, tone, premise,

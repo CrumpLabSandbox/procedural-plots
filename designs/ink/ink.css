@@ -1,0 +1,20 @@
+:root {
+  --ground: #f6f3ec; --ink: #17161a; --soft: #5b5862; --line: #17161a30; --accent: #17161a; --on-accent: #f6f3ec; --panel: #fffdf8; --twist: #a3182b; --fade: #f6f3ec00;
+  --trusts: #1f6fb0; --loves: #b8327c; --resents: #b8452a; --owes: #8a6a10; --suspects: #6a52b8;
+  --display: "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif; --text: Literata, Georgia, serif;
+  color-scheme: light;
+}
+/* A twist turns the page to its negative. */
+.night { --ground: #0d0c10; --ink: #f7f3ea; --soft: #bcb7c2; --line: #f7f3ea38; --accent: #f7f3ea; --on-accent: #0d0c10; --panel: #1a181f; --twist: #ff9b8c; --fade: #0d0c1000; color-scheme: dark; }
+body, button, .part, .who, .air { transition: color 0.9s, background-color 0.9s, border-color 0.9s; }
+.bar { background: linear-gradient(var(--ground) 20%, var(--fade)); padding-bottom: 1.6rem; }
+.scroll section { padding-left: max(5vw, 1.5rem); }
+h1, h2 { letter-spacing: -0.025em; }
+.opening h1 { font-size: clamp(3.4rem, 10.5vw, 11rem); line-height: 0.9; font-weight: 500; }
+.opening .text { width: min(74rem, 100%); }
+.scene h2, .ending h2 { font-size: clamp(2.2rem, 4.4vw, 4.4rem); }
+.events { font-size: 1.15rem; }
+@media (max-width: 760px), (max-width: 60rem) and (orientation: portrait) {
+  .bar { background: linear-gradient(var(--ground) 20%, var(--fade)); padding-bottom: 1.6rem; }
+.scroll section { padding-inline: 1rem; align-items: flex-end; min-height: 135svh; }
+}

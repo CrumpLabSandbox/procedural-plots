@@ -14,7 +14,7 @@ const [W, H] = [640, 420];
 const parts = fact => /^(\w+)\((\w+)(?:,(\w+))?\)$/.exec(fact).slice(1);
 const between = relations => relations.map(parts).filter(([kind, a, b]) => KINDS[kind] && a[0] === 'c' && b?.[0] === 'c');
 
-export function relationshipMap(plot) {
+export function relationshipMap(plot, at = plot.scenes.length) {
   const name = Object.fromEntries(plot.cast.map(c => [c.id, c.first]));
   const spot = Object.fromEntries(plot.cast.map((c, i) => {
     const angle = 2 * Math.PI * i / plot.cast.length - Math.PI / 2;
@@ -24,7 +24,7 @@ export function relationshipMap(plot) {
   const drawing = el('div', { class: 'drawing' });
   const changes = el('p', { class: 'changes', role: 'status' });
   const heading = el('span');
-  const slider = el('input', { type: 'range', min: 1, max: last, value: last, oninput: () => draw(Number(slider.value)) });
+  const slider = el('input', { type: 'range', min: 1, max: last, value: at, oninput: () => draw(Number(slider.value)) });
 
   const draw = n => {
     const scene = plot.scenes[n - 1];
@@ -58,7 +58,7 @@ export function relationshipMap(plot) {
     const news = [...say(now.filter(x => !has(before, x)), 0), ...say(before.filter(x => spot[x[1]] && spot[x[2]] && !has(now, x)), 1)];
     changes.textContent = news.length ? `${n > 1 ? 'Changed in this scene' : 'At the start'}: ${news.join(' ')}` : 'Nothing changed between them in this scene.';
   };
-  draw(last);
+  draw(at);
 
   return el('div', { class: 'card map' },
     el('label', {}, heading, slider),

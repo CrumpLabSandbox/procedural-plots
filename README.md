@@ -23,3 +23,5 @@ node tests/print.js myseed 3 long  # print three long plots
 - `data/`: the banks. Add an entry to a list and the generator uses it.
 - `js/engine/`: the generator. It has no browser code, so it also runs in Node.
 - `js/app.js`, `js/map.js`, `js/banks.js`, `index.html`, `banks.html`, `css/`: the site.
+- `js/studio.js`, `js/parts.js`: the settings and plot text that the site and the designs share.
+- `designs/`: five cinematic designs for the site, with a page to choose between them.

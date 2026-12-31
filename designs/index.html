@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Five designs | Procedural Plots</title>
+<meta name="description" content="Five cinematic designs for the plot generator, all telling the same story.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Italiana&family=Bodoni+Moda:opsz,wght@6..96,600&family=Abril+Fatface&family=Londrina+Solid:wght@900&family=Hanken+Grotesk:wght@400;600&display=swap">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; background: #0b0a0d; color: #f4eee4; font: 1rem/1.5 "Hanken Grotesk", system-ui, sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 1.5rem; padding: 1rem max(1rem, env(safe-area-inset-right)) 1rem max(1rem, env(safe-area-inset-left)); }
+h1 { font-size: 1rem; font-weight: 600; }
+header p { color: #b9b0a6; }
+header a { margin-left: auto; color: inherit; text-underline-offset: 0.2em; }
+main { flex: 1; display: flex; gap: 3px; min-height: 34rem; }
+.design { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 1.4rem; color: #fff; text-decoration: none; transition: flex-grow 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.design img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); transition: transform 1.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.design::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, #0b0a0dd9 55%, #0b0a0df2); }
+.design > :not(img) { position: relative; z-index: 1; }
+.design:is(:hover, :focus-visible) { flex-grow: 2.6; }
+.design:is(:hover, :focus-visible) img { transform: none; }
+.design:focus-visible { outline: 3px solid #fff; outline-offset: -6px; }
+h2 { font-size: clamp(1.9rem, 2.7vw, 3.2rem); font-weight: 400; line-height: 1.05; }
+.design p { width: 15rem; max-width: 100%; min-height: 6em; margin-top: 0.5rem; }
+@media (max-width: 760px), (max-width: 60rem) and (orientation: portrait) {
+  main { flex-direction: column; }
+  .design, .design:is(:hover, :focus-visible) { flex: none; height: 17rem; padding: 1rem; }
+  .design::after { inset: 15% 0 0; }
+  .design p { width: auto; min-height: 0; }
+  h2 { font-size: 2.4rem; }
+  header a { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .design, .design img { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Five designs</h1>
+  <p>All five open the same plot, so you can compare them.</p>
+  <a href="../">The current site</a>
+</header>
+<main>
+  <a class="design" href="ascent/"><img src="shots/ascent.jpg" alt="" style="object-position: 71% 50%">
+    <h2 style="font-family: Marcellus, serif">1. Ascent</h2><p>The story is a mountain. You climb it as you scroll, and the climax is the summit.</p></a>
+  <a class="design" href="threads/"><img src="shots/threads.jpg" alt="" style="object-position: 62% 50%">
+    <h2 style="font-family: Italiana, serif">2. Threads</h2><p>Each person is a thread. Threads meet in the scenes they share, and tangle.</p></a>
+  <a class="design" href="ink/"><img src="shots/ink.jpg" alt="" style="object-position: 82% 50%">
+    <h2 style="font-family: 'Bodoni Moda', serif; font-weight: 600">3. Ink</h2><p>Each person is a colour of ink. What happens between them stirs the water.</p></a>
+  <a class="design" href="theatre/"><img src="shots/theatre.jpg" alt="" style="object-position: 72% 50%">
+    <h2 style="font-family: 'Abril Fatface', serif">4. Paper Theatre</h2><p>A toy stage with paper puppets, painted sets and footlights.</p></a>
+  <a class="design" href="titles/"><img src="shots/titles.jpg" alt="" style="object-position: 73% 50%">
+    <h2 style="font-family: 'Londrina Solid', sans-serif; font-weight: 900">5. Title Sequence</h2><p>Cut paper rearranges itself for every scene, like the opening of a 1960s film.</p></a>
+</main>
+<script>
+// Every design gets the same plot: the one in the address, or a new one.
+const plot = location.hash || '#seed=' + Math.random().toString(36).slice(2, 8);
+document.querySelectorAll('.design').forEach(a => { a.href += plot; });
+</script>
+</body>
+</html>
