@@ -4,10 +4,10 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 1;
+export const VERSION = 2;
 
 export function prepare(raw) {
-  return { ...raw.worlds, ...raw.grammar, characters: raw.characters, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
+  return { ...raw.worlds, ...raw.grammar, characters: { ...raw.characters, names: raw.names }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
 }
 
 // options: seed, genre, subgenre, conflict, structure, length, ending, twists, castSize, chaos, rare,
@@ -272,14 +272,15 @@ function makeCast(bank, world, conflict, size, stream) {
   return Array.from({ length: size }, (_, i) => {
     const rng = stream(`c${i}`);
     const people = i < 2 ? rng.pick(bank.names) : rng.chance(0.4) ? origins.pick(bank.names) : rng.pick(bank.names);
-    // First names in one plot start with different letters, so readers can tell people apart.
-    const free = people.first.filter(f => !taken.has(f[0]));
-    let first = rng.pick(free.length ? free : people.first);
-    if (!free.length) first = rng.pick(bank.names.flatMap(p => p.first).filter(f => !taken.has(f[0])));
-    taken.add(first[0]);
     const [subject, object, possessive, reflexive] = rng.weighted(bank.pronouns, p => bank.pronounWeights[bank.pronouns.indexOf(p)]);
+    // First names in one plot start with different letters, so readers can tell people apart.
+    const free = p => firstNames(p, subject).filter(f => !taken.has(initial(f)));
+    let own = free(people);
+    while (!own.length) own = free(rng.pick(bank.names));
+    const first = common(own, rng);
+    taken.add(initial(first));
     return {
-      id: `c${i}`, first, last: rng.pick(people.last), origin: people.origin,
+      id: `c${i}`, first, last: lastName(common(people.last, rng), people.origin, subject), origin: people.origin,
       role: i === 0 ? 'protagonist' : i === 1 ? 'antagonist' : i === 2 && role3 ? role3 : support[i],
       pronouns: { subject, object, possessive, reflexive },
       age: ages[i],
@@ -289,6 +290,24 @@ function makeCast(bank, world, conflict, size, stream) {
       look: rng.pick(bank.looks), skill: rng.pick(bank.skills), speech: rng.pick(bank.speech),
     };
   });
+}
+
+const initial = name => name.normalize('NFD')[0];
+const firstNames = ({ first }, subject) => (subject === 'they' ? [...first.any, ...first.she, ...first.he] : [...first[subject], ...first.any]);
+
+// Name lists run from common to rare. This leans towards the common end and still reaches the rest.
+const common = (list, rng) => list[Math.floor(list.length * rng.next() ** 2)];
+
+// In some languages a woman's last name has its own ending.
+const FEMININE = [
+  [/^(Poland)$/, [[/([sc]k|dzk)i$/, '$1a']]],
+  [/^(Russia|Ukraine|Belarus|Bulgaria|Kazakhstan|Kyrgyzstan|Uzbekistan|North Macedonia)$/, [[/([oe]v|ёv|in)$/, '$1a'], [/sk(iy?|yi?)$/, 'ska']]],
+  [/^(Czech Republic|Slovakia)$/, [[/ý$/, 'á'], [/([^aeiouyáéíóúůýěo])$/, '$1ová'], [/a$/, 'ová']]],
+];
+function lastName(last, origin, subject) {
+  const [, rules] = (subject === 'she' && FEMININE.find(([where]) => where.test(origin))) || [];
+  const [from, to] = rules?.find(([from]) => from.test(last)) ?? [];
+  return from ? last.replace(from, to) : last;
 }
 
 function makeSecrets(texts, conflict, cast, names, roles, state, rng) {

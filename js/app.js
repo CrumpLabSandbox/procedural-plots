@@ -207,7 +207,7 @@ form.addEventListener('change', e => {
 window.addEventListener('hashchange', () => { if (readHash()) update(); });
 
 try {
-  const names = ['events', 'grammar', 'worlds', 'characters', 'rarity'];
+  const names = ['events', 'grammar', 'worlds', 'characters', 'names', 'rarity'];
   const files = await Promise.all(names.map(async n => {
     const response = await fetch(`data/${n}.json`);
     if (!response.ok) throw new Error(`${n}: ${response.status}`);
