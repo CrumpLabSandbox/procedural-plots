@@ -1,0 +1,4 @@
+{"id": "street-level-hero-05", "codes": ["disguise+protect", "give", "hide", "tell.confess", "deceive", "find.truth", "expose", "protect+disguise", "expose", "loss+teach"], "ending": "win", "twist": "none"}
+{"id": "street-level-hero-10", "codes": ["omen+protect", "give+find.truth", "bond", "bargain", "capture", "protect", "protect", "protect", "escape+kill", "ritual+settle"], "ending": "win.cost", "twist": "none"}
+{"id": "street-level-hero-15", "codes": ["fight", "teach", "quarrel", "persuade", "find.truth", "illness+mistake", "bargain", "persuade", "punish+destroy", "settle"], "ending": "better", "twist": "enemy"}
+{"id": "street-level-hero-20", "codes": ["make", "destroy", "give+hide", "find.evidence+persuade", "death", "find.truth", "find.truth", "destroy+fight", "persuade", "death+punish"], "ending": "win.cost", "twist": "ally"}

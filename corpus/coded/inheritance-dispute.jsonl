@@ -1,0 +1,4 @@
+{"id": "inheritance-dispute-05", "codes": ["death", "undertake", "recruit", "undertake+hide", "find.truth", "persuade", "attempt.win+institution", "institution", "refuse", "bond+resolve"], "ending": "better", "twist": "none"}
+{"id": "inheritance-dispute-10", "codes": ["give", "recruit", "obstacle", "find.truth", "search", "destroy", "disaster", "accuse", "persuade", "institution+punish", "make+give"], "ending": "win", "twist": "rule"}
+{"id": "inheritance-dispute-15", "codes": ["give+obstacle", "recruit", "persuade", "bond", "find.truth", "attempt.fail", "tell.explain", "resolve", "institution", "make"], "ending": "win", "twist": "none"}
+{"id": "inheritance-dispute-20", "codes": ["death", "everyday", "arrive", "find.truth", "find.evidence", "institution", "attempt.fail", "expose", "institution", "teach", "death+give"], "ending": "better", "twist": "fake"}

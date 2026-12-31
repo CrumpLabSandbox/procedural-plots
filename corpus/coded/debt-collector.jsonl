@@ -1,0 +1,4 @@
+{"id":"debt-collector-05","codes":["arrive","institution","teach","gain","institution","deceive","tell.explain","punish","give+attempt.win","punish+loss","arrive+gain"],"ending":"better","twist":"none"}
+{"id":"debt-collector-10","codes":["travel","loss","bargain","bargain","find.thing+find.evidence","tell.confess","deceive","arrive","expose","escape+punish","teach+loss"],"ending":"better","twist":"self"}
+{"id":"debt-collector-15","codes":["everyday","obstacle","quarrel+loss","find.truth","institution","disaster","illness","give+deceive","deceive+find.truth","capture","tell.confess+sacrifice"],"ending":"win.cost","twist":"none"}
+{"id":"debt-collector-20","codes":["undertake","ritual","deceive","search","deceive+grieve","find.truth","loss","punish","gain","attempt.fail+leave","give"],"ending":"better","twist":"none"}

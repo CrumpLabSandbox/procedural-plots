@@ -1,0 +1,4 @@
+{"id": "twins-story-05", "codes": ["find.evidence", "find.person", "find.person", "tell.explain", "tell.explain", "find.truth", "apologise+mistake", "reconcile", "steal", "give"], "ending": "win", "twist": "none"}
+{"id": "twins-story-10", "codes": ["make+hide", "capture+mistake", "disguise", "disguise", "find.truth", "teach", "deceive", "expose", "refuse", "punish+gain", "settle"], "ending": "better", "twist": "none"}
+{"id": "twins-story-15", "codes": ["institution", "everyday", "birth", "accident", "mistake", "deceive", "bond", "tell.explain", "reconcile", "resolve", "death+gain"], "ending": "better", "twist": "none"}
+{"id": "twins-story-20", "codes": ["steal", "deceive", "obstacle", "quarrel", "deceive", "punish", "tell.confess", "recruit", "capture", "tell.confess+sacrifice", "recover+settle"], "ending": "win.cost", "twist": "motive"}

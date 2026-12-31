@@ -1,0 +1,4 @@
+{"id":"underground-city-05","codes":["everyday","disaster","undertake","tell.warn","find.evidence","mistake","find.truth","quarrel","capture","death","make"],"ending":"win.cost","twist":"enemy"}
+{"id":"underground-city-10","codes":["everyday","bargain","disguise+find.truth","bargain","institution+threaten","threaten","quarrel","find.truth","ritual","reconcile","leave"],"ending":"win","twist":"none"}
+{"id":"underground-city-15","codes":["everyday","ritual+hide","arrive","institution","loss+grieve","find.evidence","find.truth","interrupt+disaster","ritual","attempt.win","settle+find.person"],"ending":"win","twist":"rule"}
+{"id":"underground-city-20","codes":["everyday","hide","find.evidence","accident","institution+disaster","mistake+attempt.fail","find.truth","accident","persuade","death","hide"],"ending":"mixed","twist":"none"}

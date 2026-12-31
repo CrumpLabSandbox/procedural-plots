@@ -1,0 +1,4 @@
+{"id":"corrupt-magistrate-05","codes":["punish+steal","undertake","threaten","threaten+bargain","threaten+refuse","tell.confess","deceive","expose+tell.confess","tell.confess","betray+give","refuse+expose"],"ending":"win","twist":"fake"}
+{"id":"corrupt-magistrate-10","codes":["arrive","find.evidence","uprising+institution","betray+punish","tell.confess","tell.explain","undertake","fight+attempt.fail","deceive","kill","tell.confess"],"ending":"win.cost","twist":"motive"}
+{"id":"corrupt-magistrate-15","codes":["deceive+death","leave+death","accuse","protect","fight+find.evidence","undertake","sacrifice+fight","refuse","hide","expose","uprising+punish"],"ending":"win.cost","twist":"none"}
+{"id":"corrupt-magistrate-20","codes":["institution","threaten","recruit","threaten","betray","fight+death.found","escape","hide+betray","kill","deceive","ritual"],"ending":"win","twist":"none"}

@@ -1,0 +1,4 @@
+{"id": "prom-story-05", "codes": ["arrive", "tell.explain", "omen", "find.evidence", "find.truth", "threaten", "capture", "kill", "escape", "arrive", "death.found"], "ending": "win", "twist": "identity"}
+{"id": "prom-story-10", "codes": ["everyday", "arrive", "hide", "teach", "arrive+give", "threaten", "expose", "protect", "protect", "bond", "leave"], "ending": "win", "twist": "none"}
+{"id": "prom-story-15", "codes": ["bargain", "undertake", "tell.warn", "undertake", "illness+hide", "interrupt+protect", "search", "tell.explain", "resolve", "bond", "settle"], "ending": "better", "twist": "none"}
+{"id": "prom-story-20", "codes": ["punish", "unrestrained", "tell.confess", "accuse", "tell.confess", "find.truth", "tell.confess", "fight+quarrel", "love.declare", "deceive", "love.declare"], "ending": "win", "twist": "culprit"}

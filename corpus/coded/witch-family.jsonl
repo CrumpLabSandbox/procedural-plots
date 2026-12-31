@@ -1,0 +1,4 @@
+{"id":"witch-family-05","codes":["transform+persuade","tell.warn","plan","plan","resolve","tell.confess","find.truth","institution","teach","attempt.win"],"ending":"better","twist":"none"}
+{"id":"witch-family-10","codes":["steal+threaten","obstacle","betray","find.truth","tell.warn","tell.confess","attempt.win","steal+death","death.found","give+hide"],"ending":"win.cost","twist":"rule"}
+{"id":"witch-family-15","codes":["everyday","everyday","bond+tell.explain","capture","omen+arrive","threaten+protect","give","persuade","recover","settle"],"ending":"win","twist":"none"}
+{"id":"witch-family-20","codes":["make+deceive","bond","omen","arrive","threaten","give","find.truth","disaster","protect","leave+settle"],"ending":"win.cost","twist":"none"}

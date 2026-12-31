@@ -1,0 +1,4 @@
+{"id":"divine-punishment-05","codes":["bargain+persuade","institution+gain","other: treats a sacred statue as furniture","omen","omen+gain","capture","protect","tell.explain","refuse","death.found+find.thing"],"ending":"lose","twist":"none"}
+{"id":"divine-punishment-10","codes":["persuade","punish","disaster","institution+deceive","institution","disaster","tell.explain","give","refuse+punish","punish"],"ending":"lose","twist":"none"}
+{"id":"divine-punishment-15","codes":["undertake","betray+death","punish+transform","mistake","punish","find.evidence","protect","bargain","transform","love.declare+death"],"ending":"win.cost","twist":"none"}
+{"id":"divine-punishment-20","codes":["steal+bargain","disaster","tell.confess","punish","attempt.win","give","give","attempt.fail","institution","settle"],"ending":"lose","twist":"none"}

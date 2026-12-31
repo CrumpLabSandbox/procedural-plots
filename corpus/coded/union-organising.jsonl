@@ -1,0 +1,4 @@
+{"id": "union-organising-05", "codes": ["punish", "find.truth", "plan", "uprising", "refuse", "bargain+betray", "accident", "expose", "expose", "institution+leave", "undertake"], "ending": "better", "twist": "none"}
+{"id": "union-organising-10", "codes": ["interrupt", "recruit", "refuse", "persuade", "other: a worker marks the boss's letter as a failed essay", "uprising", "persuade", "attempt.fail+recruit", "refuse", "gain", "settle"], "ending": "win", "twist": "none"}
+{"id": "union-organising-15", "codes": ["deceive", "undertake", "find.truth", "refuse", "betray", "kill", "bargain", "deceive", "expose", "gain", "tell.confess+punish"], "ending": "win.cost", "twist": "none"}
+{"id": "union-organising-20", "codes": ["illness", "tell.explain", "deceive", "make", "mistake", "capture", "uprising", "find.truth", "protect", "gain+punish"], "ending": "mixed", "twist": "none"}

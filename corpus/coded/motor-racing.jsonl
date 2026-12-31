@@ -1,0 +1,4 @@
+{"id": "motor-racing-05", "codes": ["everyday", "tell.warn", "institution", "refuse", "obstacle", "accident", "institution", "punish", "loss", "threaten", "gain"], "ending": "win", "twist": "none"}
+{"id": "motor-racing-10", "codes": ["undertake", "leave+recruit", "travel", "give", "obstacle", "make", "bargain", "accident", "punish", "gain+give"], "ending": "win", "twist": "none"}
+{"id": "motor-racing-15", "codes": ["refuse", "bargain", "attempt.win+deceive", "leave", "bargain", "fight", "protect", "punish", "confront", "leave", "attempt.win+reconcile"], "ending": "better", "twist": "none"}
+{"id": "motor-racing-20", "codes": ["death.found", "find.evidence", "find.truth", "confront+hide", "disbelieve", "make", "find.truth+refuse", "institution", "accident+death", "institution+refuse", "ritual"], "ending": "win.cost", "twist": "fake"}
