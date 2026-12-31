@@ -2,13 +2,13 @@
 import { makeRng } from './rng.js';
 import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
-import { compileEvents, compileMoves, bindings, allowed, candidates, candidateKey } from './grammar.js';
+import { compileEvents, compileMoves, compileArcs, possible, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 6;
+export const VERSION = 7;
 
-const EVENT_FILES = ['events/core'];
+const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life'].map(f => `events/${f}`);
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = [...EVENT_FILES, 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'origins', ...WORLD_FILES];
+export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'origins', ...WORLD_FILES];
 
 export function prepare(raw) {
   const worlds = { ...raw.worlds.worlds };
@@ -16,10 +16,10 @@ export function prepare(raw) {
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
   for (const [id, year] of Object.entries(raw.eras.worlds)) worlds[id].year = year;
   const events = EVENT_FILES.flatMap(f => raw[f]).map(e => ({ ...e, rarity: e.odd ? 1 : raw.rarity[e.code] }));
-  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), from: raw.eras.from, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
+  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
 }
 
-// options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, castSize, chaos, rare,
+// options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, subplots, castSize, chaos, rare,
 //   rerolls: { c2: 1, s5: 3 }, picks: { 5: candidateKey }. Anything left out is random.
 export function generate(bank, options = {}) {
   const seed = String(options.seed ?? 'plot');
@@ -60,14 +60,14 @@ export function generate(bank, options = {}) {
   const endings = options.ending ? { win: 0, lose: 0, mixed: 0, [options.ending]: 1 }
     : Object.fromEntries(Object.entries(usual).map(([k, w]) => [k, w * (structure.endings?.[k] ?? 1)]));
 
-  const castSize = options.castSize ?? { short: 5, standard: 6, long: 8 }[lengthId];
+  const castSize = options.castSize ?? length.cast;
   const people = Object.fromEntries(Object.entries(bank.characters).map(([k, v]) => [k, fitting(v, k)]));
   const cast = makeCast(people, world, conflict, castSize, stream);
   const [protagonist, antagonist] = [cast[0].id, cast[1].id];
   const third = conflict.needs.some(n => ['victim', 'beloved', 'missing'].includes(n)) ? cast[2].id : null;
 
   const objects = stream('objects').sample(things('objects'), 3).map((text, i) => ({ id: `o${i}`, text }));
-  const places = stream('places').sample(world.places, { short: 4, standard: 6, long: 9 }[lengthId]);
+  const places = stream('places').sample(world.places, length.places);
 
   // Starting state
   const state = new State();
@@ -99,13 +99,17 @@ export function generate(bank, options = {}) {
     guard: (conflict.guard ?? []).map(p => ground(parse(p), roles)),
     mainObject: conflict.needs.includes('object') ? 'o0' : null,
     settled: false,
-    maxThreads: { short: 4, standard: 5, long: 7 }[lengthId],
+    arcs: [],
+    maxThreads: length.threads,
   };
 
   const slots = binding => {
-    const out = {};
+    const out = { pronouns: {} };
     for (const [v, id] of Object.entries(binding)) {
-      if (id[0] === 'c') out[v] = names[id];
+      if (id[0] === 'c') {
+        out[v] = names[id];
+        out.pronouns[v] = cast.find(c => c.id === id).pronouns;
+      }
       if (id[0] === 's') out[v] = secrets.find(s => s.id === id).text;
       if (id[0] === 'o') {
         const text = objects.find(o => o.id === id).text;
@@ -125,15 +129,47 @@ export function generate(bank, options = {}) {
   const skies = bank.noWeather.includes(worldId) ? [] : stream('weather').sample(things('weathers'), labels.length);
   const sounds = stream('sounds').sample(things('sounds'), 40);
 
+  // Subplots run beside the main story, each at its own pace. Some end after the climax.
+  const pickArcs = (count, rng) => {
+    const free = cast.filter(c => c.id !== antagonist && state.available(c.id)).map(c => c.id);
+    const lovers = conflict.id === 'forbidden' ? story.key : [];
+    const pool = bank.arcs.filter(belongs);
+    const busy = {};
+    while (story.arcs.length < count) {
+      const list = pool.filter(arc => !story.arcs.some(a => a.id === arc.id)).flatMap(arc => {
+        const options = bindings(arc, state, story).filter(b => Object.values(b).every(id =>
+          free.includes(id) && !(busy[id] >= 2) && !(arc.family === 'love' && (lovers.includes(id) || story.arcs.some(a => a.family === 'love' && Object.values(a.binding).includes(id))))));
+        return options.map(binding => ({ arc, binding, weight: (families[arc.family] ?? 1) / options.length }));
+      }).filter(x => x.weight > 0);
+      if (!list.length) return;
+      const { arc, binding } = rng.weighted(list, x => x.weight);
+      for (const id of Object.values(binding)) busy[id] = (busy[id] ?? 0) + 1;
+      const steps = arc.beats.length + 1;
+      const from = 1 + story.arcs.length;
+      const to = plan.length - (rng.chance(0.4) ? 0 : 2);
+      story.arcs.push({
+        id: arc.id, label: arc.label, family: arc.family, arc, binding, next: 0, done: false,
+        guard: arc.guard.map(p => (p.neg ? '-' : '') + ground(p, binding)),
+        due: Array.from({ length: steps }, (_, i) => Math.round(from + (to - from) * i / (steps - 1))),
+      });
+    }
+  };
+  pickArcs(options.subplots ?? length.subplots, stream('arcs'));
+
   const scenes = [];
   const used = {};
+  const told = new Set();
   const plants = [];
   let last = 'start';
+  let lastCode = null;
   let tension;
   let place = null;
 
+  // How often the corpus has each kind of event next, in this genre, and at this point of a plot.
+  const corpusRows = phase => [bank.weights.follows[lastCode], bank.weights.genres[genre.id], bank.weights.when[phase]].filter(Boolean);
+
   const context = (phase, extra = {}) => ({
-    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, target: tension ?? bank.tensionTargets[phase], ...extra,
+    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, corpus: corpusRows(phase), target: tension ?? bank.tensionTargets[phase], ...extra,
   });
 
   const runScene = (phase, label, { mode = 'open', count = 1, twist = false, target } = {}) => {
@@ -159,9 +195,7 @@ export function generate(bank, options = {}) {
 
     const talkers = scene.present.filter(id => state.available(id));
     if (talkers.length >= 2 && mode !== 'epilogue' && !scene.events.some(e => e.tension >= 2.5) && rng.chance(0.6)) converse(scene, talkers, rng);
-    scene.tension = Math.max(...scene.events.map(e => e.tension));
-    scene.relations = [...state.facts].filter(f => /^(trusts|loves|resents|owes|suspects)\(/.test(f));
-    scene.status = [...state.facts].filter(f => /^(dead|captive|away|offstage|missing|gone|hurt)\(/.test(f));
+    record(scene);
     scenes.push(scene);
     return scene;
   };
@@ -191,6 +225,45 @@ export function generate(bank, options = {}) {
     return candidates(events, state, story, context(phase, { filter: e => e.family !== 'twist', bindingFilter: shared }));
   };
 
+  // Moves one subplot on, in the current scene if any of its people are there, or else in a scene of its own.
+  const advance = (i, phase, label) => {
+    const running = story.arcs.filter(a => !a.done && a.due[a.next] <= i && Object.values(a.binding).every(id => state.available(id)));
+    if (!running.length) return false;
+    const a = running.reduce((x, y) => (y.due[y.next] < x.due[x.next] ? y : x));
+    const n = scenes.length;
+    const rng = stream(`arc.${a.id}.${a.next}`);
+    const steps = a.arc.beats[a.next] ? [a.arc.beats[a.next]] : a.arc.endings.filter(e => e.requires.every(p => state.has(ground(p, a.binding)) !== p.neg));
+    const event = rng.pick(steps);
+    let scene = scenes.at(-1);
+    if (!scene || scene.label !== label || scene.events.length > 1 || !scene.present.some(id => Object.values(a.binding).includes(id))) {
+      place = rng.pick(places.filter(p => p !== place));
+      scene = { n, phase, label, place, events: [], talk: [], present: [], opened: [], closed: [], alternatives: [], clues: [] };
+      scenes.push(scene);
+    }
+    const before = [last, lastCode];
+    perform({ event, binding: a.binding }, scene, rng);
+    [last, lastCode] = before;
+    scene.events.at(-1).arc = a.id;
+    a.next++;
+    a.done = a.next > a.arc.beats.length;
+    record(scene);
+    return true;
+  };
+
+  const record = scene => {
+    scene.tension = Math.max(...scene.events.map(e => e.tension));
+    scene.relations = [...state.facts].filter(f => /^(trusts|loves|resents|owes|suspects)\(/.test(f));
+    scene.status = [...state.facts].filter(f => /^(dead|captive|away|offstage|missing|gone|hurt)\(/.test(f));
+  };
+
+  // An event that happens twice in a plot is told differently the second time.
+  const fresh = (event, rng) => {
+    const left = event.text.filter(t => !told.has(t));
+    const text = rng.pick(left.length ? left : event.text);
+    told.add(text);
+    return text;
+  };
+
   const perform = ({ event, binding }, scene, rng) => {
     const values = { ...slots(binding), P: scene.place };
     const closes = event.closes.map(p => ground(p, binding));
@@ -207,11 +280,12 @@ export function generate(bank, options = {}) {
     scene.closed.push(...closes, ...lapsed);
     scene.events.push({
       id: event.id, key: candidateKey(event, binding), family: event.family, tension: event.tension,
-      text: fill(rng.pick(event.text), values), binding, ...(event.outcome && { outcome: event.outcome }),
+      text: fill(fresh(event, rng), values), binding, ...(event.outcome && { outcome: event.outcome }),
     });
     if (event.plant) plants.push({ scene: scene.n, text: rng.pick(event.plant), values, characters: present });
     used[event.id] = (used[event.id] ?? 0) + 1;
     last = event.family;
+    lastCode = event.kind;
   };
 
   // A conversation is a chain of acts, such as ask, deflect, press. Each act is
@@ -239,13 +313,16 @@ export function generate(bank, options = {}) {
 
   // The weight of an act is shared among its moves. Moves with conditions are more
   // particular to this story, so they are favoured when they fit.
-  const moveOptions = (acts, said, a, b) => Object.entries(acts).filter(([act]) => !said.has(act)).flatMap(([act, weight]) => {
-    const list = moves.filter(m => m.act === act).flatMap(move =>
-      bindings(move, state, story, { A: a, B: b }).filter(x => allowed(move, x, state, story, 'talk'))
-        .map((binding, _, all) => ({ move, binding, weight: (move.specific ? 4 : 1) * 0.1 ** (used[move.id] ?? 0) / all.length })));
-    const total = list.reduce((sum, x) => sum + x.weight, 0);
-    return list.map(x => ({ ...x, weight: x.weight / total * weight * mood(act, a, b) }));
-  });
+  const moveOptions = (acts, said, a, b) => {
+    const usable = possible(moves, state);
+    return Object.entries(acts).filter(([act]) => !said.has(act)).flatMap(([act, weight]) => {
+      const list = usable.filter(m => m.act === act).flatMap(move =>
+        bindings(move, state, story, { A: a, B: b }).filter(x => allowed(move, x, state, story, 'talk'))
+          .map((binding, _, all) => ({ move, binding, weight: (move.specific ? 4 : 1) * 0.1 ** (used[move.id] ?? 0) / all.length })));
+      const total = list.reduce((sum, x) => sum + x.weight, 0);
+      return list.map(x => ({ ...x, weight: x.weight / total * weight * mood(act, a, b) }));
+    });
+  };
 
   const mood = (act, a, b) => {
     const { mood: feeling } = bank.acts[act];
@@ -263,6 +340,7 @@ export function generate(bank, options = {}) {
 
   // Tell the story
   plan.forEach(({ phase, label, tension: planned }, i) => {
+    if (phase !== 'climax' && i > 0) advance(i - 1, phase, label);
     if (phase === 'climax') {
       const isLast = i === plan.length - 1;
       if (!isLast) { runScene('crisis', label, { twist: twistScenes.has(i) }); return; }
@@ -270,11 +348,13 @@ export function generate(bank, options = {}) {
       runScene('climax', label, { mode: 'climax' });
       return;
     }
-    const doubled = stream(`double${i}`).chance(lengthId === 'short' ? 0.55 : 0.4);
+    const doubled = stream(`double${i}`).chance(length.double);
     runScene(phase, label, { count: doubled ? 2 : 1, twist: twistScenes.has(i), target: planned });
   });
-  for (let guard = 0; guard < 12 && state.threads.size; guard++) {
-    if (!runScene('resolution', 'Aftermath', { mode: 'close', count: 2 })) break;
+  // A subplot can keep a thread open until it ends, so the two take turns.
+  for (let guard = 0; guard < 16; guard++) {
+    const closed = state.threads.size > 0 && runScene('resolution', 'Aftermath', { mode: 'close', count: 2 });
+    if (!advance(plan.length, 'resolution', 'Aftermath') && !closed) break;
   }
   runScene('epilogue', 'Ending', { mode: 'epilogue' });
 
@@ -300,6 +380,7 @@ export function generate(bank, options = {}) {
     ending: climax?.outcome ?? null,
     cast: cast.filter(c => seen.has(c.id)),
     secrets, objects, places,
+    subplots: story.arcs.map(({ id, label, family, binding, done }) => ({ id, label, family, characters: Object.values(binding), done })),
     scenes,
     openThreads: [...state.threads],
   };

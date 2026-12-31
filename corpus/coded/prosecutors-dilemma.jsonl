@@ -1,0 +1,4 @@
+{"id":"prosecutors-dilemma-05","codes":["tell.confess","obstacle","tell.explain","persuade","hide","find.truth","tell.confess","institution+quarrel","punish","protect","refuse+death"],"ending":"mixed","twist":"motive"}
+{"id":"prosecutors-dilemma-10","codes":["undertake","protect+plan","persuade","deceive","tell.warn","leave+death.found","deceive+punish","gain+find.evidence","threaten","settle"],"ending":"win.cost","twist":"ally"}
+{"id":"prosecutors-dilemma-15","codes":["everyday","accuse","tell.explain","refuse","find.truth","hide","refuse","undertake","gain","institution","confront"],"ending":"win.cost","twist":"nothing"}
+{"id":"prosecutors-dilemma-20","codes":["undertake","everyday","threaten","find.truth","tell.explain","disaster+protect","protect+tell.confess","punish","punish","gain"],"ending":"win","twist":"none"}

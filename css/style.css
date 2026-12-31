@@ -56,6 +56,8 @@ button:hover { border-color: var(--accent); }
 .scene .events { font-size: 1.05rem; }
 .twist { background: var(--twist-bg); border-radius: 6px; padding: 0.5rem 0.75rem; }
 .twist strong { color: var(--twist); }
+.subplot { border-left: 3px solid var(--accent); padding-left: 0.75rem; }
+.subplot strong { color: var(--accent); }
 .air { color: var(--muted); font-style: italic; }
 .clue { font-size: 0.95rem; }
 .clue strong { color: var(--clue); }

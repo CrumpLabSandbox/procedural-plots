@@ -8,7 +8,7 @@ One event per line in a JSON array:
 
 `{"id":"sports.thrown_match","family":"betrayal","code":"betray","tension":2,"genres":["sports"],"phases":["rising","crisis"],"requires":["trusts(B,A)"],"effects":["-trusts(B,A)"],"opens":["rift(B,A)"],"text":["...","...","..."]}`
 
-- `id`: `<prefix>.<short_name>`, unique. The prefix is the genre id for a genre event, and the family for a general one.
+- `id`: `<prefix>.<short_name>`, unique. The prefix is the genre id for a genre event (the first one, if it has several), and the family for a general one.
 - `family`: arrival, discovery, secret, reflection, deception, rupture, repair, betrayal, conflict, capture, alliance, crime, loss, inquiry, accident, love, bargain, sacrifice, gift, message, journey, work, uncanny. (`twist`, `climax` and `epilogue` have their own rules, below.) An impossible event is always `uncanny`.
 - `code`: the closest key of `data/rarity.json`.
 - `tension`: 0 (calm) to 3 (life or death), in halves. Spread them: a third at 1 or less, a third around 1.5, a third at 2 or more.
@@ -26,6 +26,7 @@ One event per line in a JSON array:
 - Every character in `text` is used in every variant, and any character in the conditions is in the text. Use at most three. One-character events are welcome.
 - Pronouns are unknown. Never write he, she, him, her or his. Repeat the slot, or word it so that no pronoun is needed. "They" only for two or more people.
 - Ages, jobs and relationships are unknown too. Nobody is a mother, a child, a boss or a captain unless the condition says so. Unnamed extras are fine: "a clerk", "the crowd".
+- A secret may be anything, such as "that Ana cannot read", so don't show its subject writing a confession, and don't say what kind of secret it is.
 - The place is any place in any world, from a temple to a space station. Write "at {P}", and nothing that needs walls, weather, a road or a town. A genre event may assume what its genre always has: a match in sports, a court in legal drama.
 - General events must work in any world and century. No money in a named currency, no police, no telephones; "the authorities" is fine.
 - An object is unknown: small enough to hold, and nothing else is certain.
@@ -47,6 +48,7 @@ One event per line in a JSON array:
 | `dead(A)` `gone(A)` | Never comes back |
 | `about(S,A)` `knows(A,S)` `public(S)` | Secrets. An event with {S} must require `about(S,X)` for someone in it, or `knows` |
 | `has(A,O)` `unowned(O)` | An event with {O} must require one of these, unless it only moves the object |
+| `mainObject(O)` | Condition only. An event that breaks, loses or gives away an object requires `!mainObject(O)`, because the main conflict may turn on it |
 
 - Trust and resentment are what make a plot hang together. If the text implies a change of feeling, put it in `effects`; if it relies on a feeling, put it in `requires`. An event that needs a friend must require `trusts`; a cruelty between friends must require `resents` or remove `trusts`.
 - About half of the events should require something. Too many conditions make an event impossible: two is usual, three the limit.
@@ -72,6 +74,32 @@ New closers for the existing threads are welcome too.
 ## Climaxes and epilogues
 
 Copy the form of the existing ones. A climax has `phases` `["climax"]`, `conflict`-thread in `closes`, and `outcome`: `win`, `lose` or `mixed` for the protagonist. An epilogue has `phases` `["epilogue"]`, reads well as the last lines of a story, and is about {A}.
+
+## Subplots: `data/arcs.json`
+
+A subplot is a small story of its own that runs beside the main one, with the same two or three people throughout.
+
+`{"id":"borrowed_boat","label":"The borrowed boat","family":"repair","requires":["trusts(X,Y)"],"guard":["resents(X,Y)"],"beats":[{"tension":0.5,"text":["...","..."]}],"endings":[{"tension":1,"requires":["..."],"effects":["..."],"text":["...","..."]}]}`
+
+- `label`: names the subplot for a reader, 3 to 6 words, starting with "The". `family` as above: it decides which genres use the subplot. `genres`, `kinds` and `from` as above, seldom needed.
+- `{X}`, `{Y}` and at most `{Z}` are the characters; {X} carries the subplot. No {S}, {O} or {P}: a subplot brings its own things, and names them ("a blue kite", "the wager about the bridge").
+- `requires`: how they must stand at the start of the plot. Almost everyone starts as strangers with no feelings, so use `!resents(X,Y)`, `!kin(X,Y)`, `!elder(X,Y)`, or `elder(X,Y)` for an older person and a younger one, and hardly anything else. `effects` on a beat can add facts as it goes.
+- `beats`: 3 to 5, in order. Each moves the subplot on: a small want, a complication, a turn. A reader who sees them four scenes apart must follow, so each one names the thing at stake again.
+- `endings`: 2 or 3 that differ in outcome, such as one warm, one sad, one odd. At least one has no `requires`. Each makes sense after the last beat, whatever has happened in the main story.
+- Each beat and ending has 2 texts that tell the same facts in a different way. Any text must fit with any text of the other beats.
+- `guard`: facts the main story may not add while the subplot runs, because they would spoil it: `resents(X,Y)`, or `-trusts(X,Y)` for one it may not remove, or a thread such as `romance(X,Y)`.
+- Stakes are smaller and more particular than the main plot, and often funny or tender. Nobody dies, is captured or goes away. The rules on pronouns, unknown jobs and any world and century hold here too.
+
+## Conversation moves: `data/moves.json`
+
+A move is one turn in a conversation, from speaker {A} to listener {B}. `acts` lists the kinds of turn and what may follow each. A move carries out one act:
+
+`{"id":"press.debt","act":"press","thread":"debt(B,A)","effects":["resents(B,A)"],"text":"{A} names the sum, to the last coin."}`
+
+- `text`: one sentence, 4 to 20 words, present tense. It says what the speaker does or says in reported speech, and suits any world. It uses {A}, and {B} if needed; {C} is someone who is not there, {S} a secret, {O} an object, {P} the place.
+- `requires` and `effects` as for events, `thread` an open thread the move is about. It stays open. A move with `requires` or `thread` is favoured when it fits, because it belongs to this story.
+- The move must make sense after any act that leads to it, and before any that follows. "{A} denies it" follows an accusation of any kind.
+- An effect is something that talk can do: `knows(B,S)`, `trusts(B,A)`, `suspects(B,A)`, `resents(B,A)`, `-suspects(B,A)`, `owes(A,B)`, or handing over an object.
 
 ## Check
 

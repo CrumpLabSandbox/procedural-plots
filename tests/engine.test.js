@@ -4,9 +4,10 @@ import { loadBank } from '../js/engine/load-node.js';
 import { generate } from '../js/engine/generate.js';
 
 const bank = loadBank();
-const SEEDS = Number(process.env.SEEDS ?? 1000);
-const lengths = ['short', 'standard', 'long'];
-const plots = Array.from({ length: SEEDS }, (_, i) => generate(bank, { seed: `t${i}`, length: lengths[i % 3], chaos: (i % 5) / 4 }));
+// SEEDS=1000 node --test tests/ also checks that every event can happen, which takes a few minutes.
+const SEEDS = Number(process.env.SEEDS ?? 300);
+const lengths = ['short', 'standard', 'long', 'feature'];
+const plots = Array.from({ length: SEEDS }, (_, i) => generate(bank, { seed: `t${i}`, length: lengths[i % 4], chaos: (i % 5) / 4 }));
 
 const each = check => plots.forEach(p => {
   try { check(p); } catch (e) { e.message = `seed ${p.options.seed} (${p.conflict.id}, ${p.options.length}): ${e.message}`; throw e; }
@@ -46,7 +47,7 @@ test('twists appear when asked for, and not otherwise', () => {
 test('the rare events control brings in rarer events', () => {
   const mean = rare => {
     const seen = Array.from({ length: 200 }, (_, i) => generate(bank, { seed: `x${i}`, rare }))
-      .flatMap(p => p.scenes.flatMap(s => s.events)).map(e => bank.events.find(x => x.id === e.id).rarity).filter(r => r !== undefined);
+      .flatMap(p => p.scenes.flatMap(s => s.events)).filter(e => !e.arc).map(e => bank.events.find(x => x.id === e.id).rarity).filter(r => r !== undefined);
     return seen.reduce((a, b) => a + b, 0) / seen.length;
   };
   const [low, middle, high] = [0, 0.5, 1].map(mean);
@@ -135,9 +136,24 @@ test('every structure works at every length', () => {
 });
 
 test('every event is reachable and none dominates', { skip: SEEDS < 1000 }, () => {
-  const count = {};
-  for (const p of plots) for (const id of new Set(p.scenes.flatMap(s => s.events.map(e => e.id)))) count[id] = (count[id] ?? 0) + 1;
-  assert.deepEqual(bank.events.filter(e => !count[e.id]).map(e => e.id), []);
-  const common = Object.entries(count).filter(([, n]) => n > SEEDS * 0.6);
-  assert.deepEqual(common, []);
+  const count = list => {
+    const n = {};
+    for (const p of list) for (const id of new Set(p.scenes.flatMap(s => s.events.filter(e => !e.arc).map(e => e.id)))) n[id] = (n[id] ?? 0) + 1;
+    return n;
+  };
+  assert.deepEqual(Object.entries(count(plots)).filter(([, n]) => n > SEEDS * 0.6), []);
+  // Genre events and odd events need plots of their genre, some of them with rare events turned up.
+  const wide = bank.genres.flatMap(g => Array.from({ length: 40 }, (_, i) => generate(bank, { seed: `r${i}`, genre: g.id, length: 'long', rare: i % 4 / 3, chaos: 1 })));
+  const seen = count([...plots, ...wide]);
+  assert.deepEqual(bank.events.filter(e => !seen[e.id]).map(e => e.id), []);
 });
+
+test('subplots run to their end with the same people', () => each(p => {
+  for (const a of p.subplots) assert.ok(a.done, `${a.id} is unfinished`);
+  const beats = p.scenes.flatMap(s => s.events).filter(e => e.arc);
+  for (const a of p.subplots) {
+    const own = beats.filter(e => e.arc === a.id);
+    assert.ok(own.length >= 4 && own.at(-1).id.includes('.ending'), a.id);
+    for (const e of own) assert.deepEqual(Object.values(e.binding), a.characters);
+  }
+}));

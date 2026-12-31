@@ -1,0 +1,4 @@
+{"id":"cattle-drive-05","codes":["undertake","threaten","recruit","loss","arrive+gain","accident+death","arrive+obstacle","obstacle","attempt.win","gain+give"],"ending":"win","twist":"none"}
+{"id":"cattle-drive-10","codes":["undertake","recruit","birth","mistake+fight","bargain+betray","leave","mistake+death","give+persuade","arrive","institution+refuse"],"ending":"win.cost","twist":"none"}
+{"id":"cattle-drive-15","codes":["institution","undertake","obstacle","bond","accident","quarrel","ritual","arrive","gain","reconcile"],"ending":"win","twist":"none"}
+{"id":"cattle-drive-20","codes":["institution","undertake","contact","deceive","mistake","hide+protect","arrive+find.truth","fight","escape+kill","loss+settle"],"ending":"win.cost","twist":"none"}

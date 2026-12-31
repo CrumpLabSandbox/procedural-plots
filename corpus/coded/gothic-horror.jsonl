@@ -1,0 +1,4 @@
+{"id":"gothic-horror-05","codes":["arrive+refuse","omen","omen","tell.explain","attempt.fail","find.truth","return.dead+persuade","confront","find.truth+death","ritual+leave"],"ending":"win","twist":"identity"}
+{"id":"gothic-horror-10","codes":["omen","tell.warn","death.found","tell.explain","plan","punish+kill","protect+refuse","transform","kill","destroy+punish"],"ending":"win.cost","twist":"none"}
+{"id":"gothic-horror-15","codes":["gain","tell.warn","tell.explain","find.evidence","tell.explain","omen","tell.confess","refuse","attempt.win+leave","leave"],"ending":"win","twist":"none"}
+{"id":"gothic-horror-20","codes":["arrive","find.evidence","tell.warn","tell.explain","contact","find.truth","attempt.fail+kill","kill","death","vanish+transform"],"ending":"win.cost","twist":"enemy"}

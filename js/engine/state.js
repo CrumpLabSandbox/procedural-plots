@@ -8,7 +8,11 @@ export function parse(pattern) {
   return { neg: Boolean(m[1]), name: m[2], args: m[3].split(',') };
 }
 
-export const ground = (p, binding) => `${p.name}(${p.args.map(a => binding[a] ?? a).join(',')})`;
+export function ground({ name, args }, binding) {
+  let text = binding[args[0]] ?? args[0];
+  for (let i = 1; i < args.length; i++) text += `,${binding[args[i]] ?? args[i]}`;
+  return `${name}(${text})`;
+}
 
 export class State {
   constructor() {

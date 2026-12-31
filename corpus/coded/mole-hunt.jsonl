@@ -1,0 +1,4 @@
+{"id":"mole-hunt-05","codes":["tell.explain","punish","search","mistake","find.truth+leave","attempt.fail+punish","find.truth","refuse+accuse","leave+tell.explain","death"],"ending":"lose","twist":"fake"}
+{"id":"mole-hunt-10","codes":["tell.warn","tell.explain","accuse+expose","destroy","find.evidence+capture","find.evidence","find.truth","tell.confess","leave+protect","protect+settle"],"ending":"win","twist":"culprit"}
+{"id":"mole-hunt-15","codes":["vanish+undertake","find.evidence","tell.confess","bargain","institution","death","find.evidence","find.truth","expose","gain","hide"],"ending":"lose","twist":"enemy"}
+{"id":"mole-hunt-20","codes":["find.evidence","accuse+punish","find.evidence","tell.explain","plan","find.evidence","tell.confess","find.truth","capture","attempt.win+apologise","leave+gain"],"ending":"win","twist":"culprit"}

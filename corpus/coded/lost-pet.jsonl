@@ -1,0 +1,4 @@
+{"id":"lost-pet-05","codes":["vanish","search","tell.explain","search","search","contact","death.found","grieve+destroy","ritual","grieve+make"],"ending":"better","twist":"none"}
+{"id":"lost-pet-10","codes":["disaster+leave","destroy+vanish","quarrel","search","find.evidence","find.truth","protect","find.truth","loss+arrive","settle"],"ending":"win","twist":"none"}
+{"id":"lost-pet-15","codes":["gain","mistake+vanish","deceive","find.truth+hide","search+find.evidence","tell.confess","teach","find.evidence","death.found","ritual","refuse+gain"],"ending":"better","twist":"none"}
+{"id":"lost-pet-20","codes":["travel+vanish","search+leave","quarrel","contact","find.evidence","find.evidence","find.truth","travel","find.thing","reconcile"],"ending":"win","twist":"none"}

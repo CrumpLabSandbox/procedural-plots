@@ -98,6 +98,11 @@ Give every point one main code: **what changes, or what the sentence exists to t
 - Testing whether someone is sincere is `deceive` if they don't know they are being tested, and otherwise `bargain`.
 - A natural warning sign, such as birds falling silent before a quake, is `find.evidence`. An offer that gets no answer is still `bargain`. Controlling someone's mind is `deceive`.
 - Being shunned by a community is `punish`. Turning oneself in is `tell.confess`.
+- A debate or plea in court is `persuade`. A protest, sit-in or strike is `uprising`. A wager is `bargain`. Taking command is `gain`, or `undertake` if the task is the point.
+- An obsession or habit that gets worse is `unrestrained`; use `illness` only if the body or mind fails. Exploitation that simply goes on is `everyday`, and `threaten` if force keeps it going.
+- Launching or sponsoring something is `undertake` for the one who does it and `plan` if it is still being prepared.
+- Backstory is coded by the event it reports, and is `everyday` only if it reports none.
+- Code a lie where it is told. When it comes out, code how: `find.truth`, `expose` or `tell.confess`.
 
 ## Whole plot
 
@@ -113,9 +118,9 @@ In an ensemble, judge by the group. Use `culprit` only if someone else was suspe
 - `open`: the outcome is left unsettled
 - `reversal`: a final irony turns the result round
 
-A lead who dies is `win.cost` if the death achieves what they wanted, `better` if they made peace or put something right, and `lose` otherwise. In a story of several generations, judge the last one, against what the family wanted.
+A lead who dies is `win.cost` if the death achieves what they wanted, `better` if they made peace or put something right, and `lose` otherwise. If the lead's death doesn't bring about the outcome, judge the outcome by what they wanted and count the death as a heavy price. In a story of several generations, judge the last one, against what the family wanted. The lead is the person whose choices drive the plot, even if someone else is named first, and even if they are the villain: judge by what they wanted. A survivor who reaches safety but loses a friend is `win.cost`.
 
-**twist**, the most important reveal that changes the meaning of earlier points. Judge by what the reader knows: a reveal that only surprises a character is `none`. If a thing, not a person, proves to be something else, use `fake` if it is false or worthless, and otherwise `other`. A loss, death or danger that was falsely reported is also `fake`, unless a person thought dead proves alive (`alive`).
+**twist**, the most important reveal that changes the meaning of earlier points. Judge by what the reader knows: a reveal that only surprises a character is `none`. If a thing, not a person, proves to be something else, use `fake` if it is false or worthless, and otherwise `other`. If the hero turns out to have been framed, use `plan`, or `culprit` if the point is who did it. A loss, death or danger that was falsely reported is also `fake`, unless a person thought dead proves alive (`alive`).
 
 - `none`
 - `culprit`: the person responsible is not who it seemed

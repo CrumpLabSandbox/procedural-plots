@@ -1,0 +1,4 @@
+{"id":"demigod-story-05","codes":["tell.explain+arrive","find.truth","quarrel+find.truth","deceive","protect","bond","bargain","refuse","punish+settle"],"ending":"better","twist":"identity"}
+{"id":"demigod-story-10","codes":["gain","loss","refuse","disaster","refuse","bargain","deceive+tell.warn","sacrifice+attempt.fail","death+gain","travel","give"],"ending":"win.cost","twist":"none"}
+{"id":"demigod-story-15","codes":["make+tell.confess","plan","undertake+mistake","betray","escape+tell.explain","attempt.fail","find.truth","sacrifice","uprising","resolve+give"],"ending":"win.cost","twist":"none"}
+{"id":"demigod-story-20","codes":["omen+bond","destroy+fight","illness","punish","gain","give","bond+tell.confess","bargain","refuse+recover","reconcile+make"],"ending":"better","twist":"none"}

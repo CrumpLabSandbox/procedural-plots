@@ -63,7 +63,12 @@
   {"id": "campaign", "label": "The campaign", "phases": [["setup", "Called up", 18], ["rising", "The long march", 28], ["crisis", "The battle lost", 22], ["rising", "Regrouping", 14, 1], ["climax", "The last push", 18]], "twists": ["crisis", "rising"]}
 ],
 "tensionTargets": {"setup":0.7,"rising":1.4,"crisis":2.2,"climax":2.4,"resolution":1,"epilogue":0.5},
-"lengths": {"short":{"label":"Short","scenes":6,"twists":1},"standard":{"label":"Standard","scenes":12,"twists":2},"long":{"label":"Long","scenes":22,"twists":3}},
+"lengths": {
+  "short": {"label":"Short","typical":9,"scenes":6,"twists":1,"subplots":0,"cast":5,"places":4,"threads":4,"double":0.55},
+  "standard": {"label":"Standard","typical":18,"scenes":12,"twists":2,"subplots":1,"cast":6,"places":6,"threads":5,"double":0.4},
+  "long": {"label":"Long","typical":32,"scenes":22,"twists":3,"subplots":2,"cast":8,"places":9,"threads":7,"double":0.4},
+  "feature": {"label":"Feature","typical":50,"scenes":36,"twists":4,"subplots":3,"cast":9,"places":12,"threads":8,"double":0.4}
+},
 "endings": {"win":"The protagonist succeeds","lose":"The protagonist fails","mixed":"Bittersweet"},
 "conflicts": [
   {"id":"theft","label":"Recover something stolen","thread":"theft","needs":["object"],"setup":["has(B,O)","resents(A,B)"],"premise":"{B} has taken {O}, and {A} has to get it back."},

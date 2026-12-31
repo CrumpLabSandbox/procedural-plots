@@ -5,7 +5,7 @@ import { toMarkdown } from './engine/export.js';
 const form = document.querySelector('#controls');
 const main = document.querySelector('#plot');
 const toast = document.querySelector('#toast');
-const FIELDS = ['genre', 'subgenre', 'world', 'conflict', 'structure', 'length', 'ending', 'twists', 'castSize'];
+const FIELDS = ['genre', 'subgenre', 'world', 'conflict', 'structure', 'length', 'ending', 'twists', 'subplots', 'castSize'];
 
 // namedItem, because form.elements.length is the number of fields.
 const field = name => form.elements.namedItem(name);
@@ -59,10 +59,11 @@ function setupControls() {
   fillWorlds();
   fillSelect('conflict', byLabel(bank.conflicts));
   fillSelect('structure', byLabel(bank.structures));
-  fillSelect('length', Object.entries(bank.lengths).map(([id, l]) => [id, `${l.label} (about ${l.scenes + 2} scenes)`]), null);
+  fillSelect('length', Object.entries(bank.lengths).map(([id, l]) => [id, `${l.label} (about ${l.typical} scenes)`]), null);
   field('length').value = 'standard';
   fillSelect('ending', Object.entries(bank.endings));
   fillSelect('twists', [0, 1, 2, 3, 4].map(n => [n, n === 0 ? 'None' : `Up to ${n}`]), ['', 'Set by length']);
+  fillSelect('subplots', [0, 1, 2, 3].map(n => [n, n === 0 ? 'None' : `Up to ${n}`]), ['', 'Set by length']);
   fillSelect('castSize', [4, 5, 6, 7, 8, 9].map(n => [n, String(n)]), ['', 'Set by length']);
 }
 
@@ -70,7 +71,7 @@ function options() {
   const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks };
   for (const f of FIELDS) {
     const v = field(f).value;
-    if (v !== '') o[f] = ['twists', 'castSize'].includes(f) ? Number(v) : v;
+    if (v !== '') o[f] = ['twists', 'subplots', 'castSize'].includes(f) ? Number(v) : v;
   }
   return o;
 }
@@ -120,6 +121,7 @@ function reroll(name) {
 
 function render() {
   const name = Object.fromEntries(plot.cast.map(c => [c.id, c.first]));
+  const subplot = Object.fromEntries(plot.subplots.map(a => [a.id, a.label]));
   const parts = [
     el('h2', {}, plot.title),
     el('p', { class: 'logline' }, plot.logline),
@@ -140,7 +142,7 @@ function render() {
       group = el('div', { class: 'scenes' });
       parts.push(el('h3', {}, label), group);
     }
-    group.append(sceneCard(s, name));
+    group.append(sceneCard(s, name, subplot));
   }
   main.replaceChildren(...parts);
 }
@@ -158,16 +160,18 @@ function castCard(c) {
     el('button', { type: 'button', class: 'small', 'aria-label': `Reroll ${c.first}`, onclick: () => reroll(c.id) }, 'Reroll character'));
 }
 
-function sceneCard(s, name) {
+function sceneCard(s, name, subplot) {
   const n = s.n + 1;
   return el('article', { class: 'card scene' },
     el('header', {},
       el('h4', {}, `${n}. ${s.place[0].toUpperCase()}${s.place.slice(1)}`),
       el('span', { class: 'role' }, s.present.map(id => name[id]).join(', '))),
     (s.weather || s.sound) && el('p', { class: 'air' }, s.weather ? `${s.weather}.` : `Somewhere, ${s.sound}.`),
-    s.events.map(e => (e.family === 'twist'
-      ? el('p', { class: 'events twist' }, el('strong', {}, 'Twist: '), e.text)
-      : el('p', { class: 'events' }, e.text))),
+    s.events.map(e => {
+      if (e.arc) return el('p', { class: 'events subplot' }, el('strong', {}, `${capital(subplot[e.arc])}: `), e.text);
+      if (e.family === 'twist') return el('p', { class: 'events twist' }, el('strong', {}, 'Twist: '), e.text);
+      return el('p', { class: 'events' }, e.text);
+    }),
     s.clues.map(c => el('p', { class: 'clue' }, el('strong', {}, `Clue for scene ${c.paysOff + 1}: `), c.text)),
     s.talk.length > 0 && el('ul', { class: 'talk' }, s.talk.map(t => el('li', {}, t.text))),
     el('div', { class: 'tools' },

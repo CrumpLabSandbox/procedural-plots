@@ -1,0 +1,4 @@
+{"id":"time-travel-05","codes":["find.evidence","attempt.win+gain","steal","threaten","find.truth","tell.explain","sacrifice+fight","bargain","sacrifice","settle"],"ending":"better","twist":"rule"}
+{"id":"time-travel-10","codes":["undertake","tell.explain","travel+loss","steal+accident","bond","refuse+disaster","loss","tell.explain","attempt.win","leave+give","settle"],"ending":"win","twist":"other: the mountain is a stranded ship"}
+{"id":"time-travel-15","codes":["find.truth","protect","undertake","loss","vanish","find.truth","tell.explain","sacrifice","attempt.win+destroy","recover"],"ending":"win.cost","twist":"rule"}
+{"id":"time-travel-20","codes":["gain+omen","find.truth","persuade","find.truth","find.person","tell.explain","capture","give+persuade","find.truth","give+quarrel"],"ending":"better","twist":"plan"}

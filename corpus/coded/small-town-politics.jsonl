@@ -1,0 +1,4 @@
+{"id":"small-town-politics-05","codes":["find.evidence","persuade","refuse","deceive","illness","find.truth","give","bargain","refuse+expose","loss","punish+settle"],"ending":"mixed","twist":"self"}
+{"id":"small-town-politics-10","codes":["institution+death","refuse","persuade","bargain","tell.explain","teach","find.truth","confront","gain","death","gain"],"ending":"win","twist":"none"}
+{"id":"small-town-politics-15","codes":["deceive","undertake","obstacle","uprising","attempt.win","destroy","fight+illness","protect","deceive","gain","persuade"],"ending":"better","twist":"none"}
+{"id":"small-town-politics-20","codes":["bargain","betray","tell.warn","undertake","institution","refuse","uprising+fight","protect+kill","institution","grieve","settle"],"ending":"win.cost","twist":"none"}

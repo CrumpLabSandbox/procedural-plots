@@ -1,10 +1,28 @@
 // Fills templates such as "{A} gives {O} to {B}".
 export function fill(template, names) {
-  const out = template.replace(/\{([\w.]+)\}/g, (_, slot) => {
+  const out = pronounce(template, names.pronouns ?? {}).replace(/\{([\w.]+)\}/g, (_, slot) => {
     if (names[slot] === undefined) throw new Error(`No value for {${slot}} in: ${template}`);
     return names[slot];
   });
   return out.replace(/(^|[.!?] )(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase());
+}
+
+// Turns the second mention of a person in a sentence into a pronoun: "Ana says that she has eaten".
+// It does so only where the sentence has nobody else with that pronoun. "They" keeps the name, because the verb would have to change.
+const SUBJECT = /(\b(?:that|what|when|before|until|where|while|if|whether|because|since|how|why) )\{([A-Z])\}(?= (?!and\b|or\b|to\b|in\b|at\b|on\b|for\b|with\b)[a-z])/g;
+const POSSESSIVE = /()\{([A-Z])\}'s(?= (?!is\b|was\b|and\b)[a-z])/g;
+function pronounce(template, pronouns) {
+  if (template.includes('"')) return template;
+  return template.split(/(?<=[.!?]) /).map(sentence => {
+    const people = [...new Set([...sentence.matchAll(/\{([A-Z])\}/g)].map(m => m[1]))].filter(v => pronouns[v]);
+    const swap = kind => (match, before, v, at, whole) => {
+      const own = pronouns[v];
+      const again = whole.slice(0, at).includes(`{${v}}`);
+      const clear = own && own.subject !== 'they' && people.every(x => x === v || pronouns[x].subject !== own.subject);
+      return again && clear ? before + own[kind] : match;
+    };
+    return sentence.replace(SUBJECT, swap('subject')).replace(POSSESSIVE, swap('possessive'));
+  }).join(' ');
 }
 
 export const article = noun => (/^[aeiou]/i.test(noun) && !/^(uni|eu)/i.test(noun) ? 'an ' : 'a ') + noun;
