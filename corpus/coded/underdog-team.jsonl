@@ -1,4 +1,4 @@
 {"id":"underdog-team-05","codes":["illness","persuade","attempt.fail","teach","teach","travel","bargain+hide","find.truth+give","attempt.win","leave","persuade"],"ending":"win","twist":"none"}
 {"id":"underdog-team-10","codes":["everyday","undertake","recruit","recruit+quarrel","refuse","reconcile+protect","attempt.win","obstacle","give","attempt.win","gain+settle"],"ending":"win","twist":"none"}
 {"id":"underdog-team-15","codes":["protect+teach","attempt.fail","undertake","recruit","attempt.win+accuse","expose","tell.confess","threaten","tell.explain+protect","attempt.win+attempt.fail","persuade"],"ending":"better","twist":"motive"}
-{"id":"underdog-team-20","codes":["recruit","teach","confront","attempt.win","hide+illness","uprising","tell.confess+apologise","bargain","attempt.fail","punish","settle"],"ending":"better","twist":"none"}
+{"id":"underdog-team-20","codes":["obstacle","persuade+undertake","plan","recruit","obstacle+make","attempt.fail","illness+disguise","obstacle","attempt.win","attempt.win+institution","settle"],"ending":"win","twist":"none"}

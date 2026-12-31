@@ -271,6 +271,8 @@ export function generate(bank, options = {}) {
     const values = { ...slots(binding), P: scene.place };
     const closes = event.closes.map(p => ground(p, binding));
     const opens = event.opens.map(p => ground(p, binding));
+    const text = fresh(event, rng);
+    if (binding.S && ownsSecret(text, binding)) values.S = ownSecret(values.S, secrets.find(s => s.id === binding.S).about);
     closes.forEach(t => state.threads.delete(t));
     if (closes.includes(mainThread)) story.settled = true;
     opens.forEach(t => state.threads.add(t));
@@ -283,7 +285,7 @@ export function generate(bank, options = {}) {
     scene.closed.push(...closes, ...lapsed);
     scene.events.push({
       id: event.id, key: candidateKey(event, binding), family: event.family, tension: event.tension,
-      text: fill(fresh(event, rng), values), binding, ...(event.outcome && { outcome: event.outcome }),
+      text: fill(text, values), binding, ...(event.outcome && { outcome: event.outcome }),
     });
     if (event.plant) plants.push({ scene: scene.n, text: rng.pick(event.plant), values, characters: present });
     used[event.id] = (used[event.id] ?? 0) + 1;
@@ -303,7 +305,7 @@ export function generate(bank, options = {}) {
       if (!list.length) break;
       const { move, binding } = rng.weighted(list, m => m.weight);
       const values = { ...slots(binding), P: scene.place };
-      if (binding.S && secrets.find(s => s.id === binding.S).about === a) values.S = ownSecret(values.S, a, b);
+      if (binding.S && secrets.find(s => s.id === binding.S).about === a) values.S = ownSecret(values.S, a);
       scene.talk.push({ move: move.id, act: move.act, speaker: a, listener: b, text: fill(move.text[0], values) });
       state.apply(move.effects, binding);
       used[move.id] = (used[move.id] ?? 0) + 1;
@@ -334,11 +336,19 @@ export function generate(bank, options = {}) {
     return 1;
   };
 
-  // "Kofi tells Ana that he ..." when the pronoun is clear and agrees with the verb.
-  const ownSecret = (text, a, b) => {
-    const pronoun = id => cast.find(c => c.id === id).pronouns.subject;
-    if (pronoun(a) === 'they' || pronoun(a) === pronoun(b)) return text;
-    return text.replace(`that ${names[a]} `, `that ${pronoun(a)} `);
+  // "Kofi tells Ana that he ..." when Kofi tells his own secret and the pronoun agrees with the verb.
+  // In an event, that is when the sentence starts with the owner of the secret.
+  const ownsSecret = (text, binding) => {
+    const sentence = text.split(/(?<=[.!?]) /).find(x => x.includes('{S}')) ?? '{S}';
+    return binding[sentence.match(/\{([A-Z])\}/)[1]] === secrets.find(s => s.id === binding.S).about;
+  };
+  const ownSecret = (text, a) => {
+    const { subject } = cast.find(c => c.id === a).pronouns;
+    return text.replace(new RegExp(`that ${names[a]} (\\S+)`), (match, verb) => {
+      if (subject !== 'they') return `that ${subject} ${verb}`;
+      const plural = { is: 'are', was: 'were', has: 'have' }[verb] ?? (/s$|^(still|never|once)$/.test(verb) ? null : verb);
+      return plural ? `that they ${plural}` : match;
+    });
   };
 
   // Tell the story

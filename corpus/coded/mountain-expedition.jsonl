@@ -1,0 +1,4 @@
+{"id":"mountain-expedition-05","codes":["undertake","recruit","tell.explain","steal+escape","omen","obstacle+loss","find.truth","kill","other: gives up the stolen relic","omen"],"ending":"lose","twist":"fake"}
+{"id":"mountain-expedition-10","codes":["institution","undertake","undertake","recruit","refuse+accident","obstacle","disaster","tell.confess","travel","attempt.win+institution"],"ending":"better","twist":"none"}
+{"id":"mountain-expedition-15","codes":["loss","make+obstacle","tell.explain","travel","obstacle+make","attempt.win","accident+sacrifice","death+persuade","arrive","tell.warn+escape"],"ending":"win.cost","twist":"none"}
+{"id":"mountain-expedition-20","codes":["undertake","everyday","tell.confess","overhear+kill","find.evidence+protect","disaster+death","obstacle","protect","bargain","expose"],"ending":"win.cost","twist":"none"}

@@ -1,4 +1,4 @@
 {"id":"defence-attorney-story-05","codes":["punish","accuse","mistake","ritual","find.truth","find.evidence","persuade","expose","attempt.win+punish","bond","settle"],"ending":"better","twist":"none"}
 {"id":"defence-attorney-story-10","codes":["undertake","institution","quarrel","deceive","find.person","vanish","find.truth","find.person","refuse","attempt.win+reconcile"],"ending":"better","twist":"self"}
-{"id":"defence-attorney-story-15","codes":["tell.confess","kill","undertake","find.truth","resolve","tell.explain+quarrel","accuse","gain","settle","leave","settle"],"ending":"mixed","twist":"none"}
+{"id":"defence-attorney-story-15","codes":["kill+deceive","find.evidence","undertake+find.evidence","deceive","find.evidence","tell.confess","tell.warn","persuade","persuade","institution","tell.confess+hide"],"ending":"win","twist":"culprit"}
 {"id":"defence-attorney-story-20","codes":["accuse","undertake","find.evidence","quarrel","find.truth","tell.confess","tell.confess","tell.confess+confront","deceive+protect","gain+settle"],"ending":"win","twist":"known"}

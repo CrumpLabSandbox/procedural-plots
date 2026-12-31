@@ -1,4 +1,4 @@
-{"id":"earthquake-05","codes":["disaster","find.person","obstacle","arrive+protect","persuade","protect+contact","find.person","attempt.win","disaster+death","grieve"],"ending":"win.cost","twist":"none"}
+{"id":"earthquake-05","codes":["disaster","protect","refuse","refuse","steal","protect","disaster+illness","recover","accuse","deceive+protect","leave+give"],"ending":"win","twist":"none"}
 {"id":"earthquake-10","codes":["disaster","tell.warn+obstacle","everyday","attempt.fail","protect+travel","obstacle+escape","protect","disaster","escape","grieve","arrive+protect"],"ending":"win","twist":"none"}
 {"id":"earthquake-15","codes":["capture+disaster","contact","obstacle","bargain","tell.confess","give+bond","illness","escape+protect","find.person+protect","deceive"],"ending":"win","twist":"none"}
-{"id":"earthquake-20","codes":["quarrel+disaster","obstacle","arrive+protect","sacrifice","find.evidence","find.truth","arrive+recruit","protect+loss","recover","gain"],"ending":"win.cost","twist":"none"}
+{"id":"earthquake-20","codes":["disaster+quarrel","obstacle","obstacle","attempt.fail+illness","tell.explain","undertake","mistake","escape+disaster","find.person","gain","reconcile"],"ending":"win","twist":"none"}

@@ -1,4 +1,4 @@
 {"id":"whale-story-05","codes":["undertake","undertake","refuse","kill+death","death+accuse","make+punish","omen","find.evidence","expose","uprising","leave"],"ending":"mixed","twist":"culprit"}
-{"id":"whale-story-10","codes":["birth+death","undertake","persuade","persuade","tell.explain","find.truth","refuse","grieve","reconcile","tell.explain","settle"],"ending":"better","twist":"none"}
+{"id":"whale-story-10","codes":["grieve","arrive+obstacle","attempt.fail","protect","deceive","protect","persuade","bargain","protect","punish+tell.confess"],"ending":"win.cost","twist":"known"}
 {"id":"whale-story-15","codes":["find.thing","tell.explain","mistake","find.truth+tell.explain","hide","punish+hide","expose","confront","accuse+expose","institution","love.declare+undertake"],"ending":"mixed","twist":"none"}
 {"id":"whale-story-20","codes":["obstacle","quarrel","arrive+refuse","give+quarrel","bond","travel+obstacle","contact","find.thing","find.person","reconcile","death+settle"],"ending":"win.cost","twist":"none"}

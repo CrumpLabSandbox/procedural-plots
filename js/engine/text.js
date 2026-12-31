@@ -8,7 +8,9 @@ export function fill(template, names) {
 }
 
 // Turns the second mention of a person in a sentence into a pronoun: "Ana says that she has eaten".
-// It does so only where the sentence has nobody else with that pronoun. "They" keeps the name, because the verb would have to change.
+// It does so only where nobody else with that pronoun has been named yet, or, for possessives, anywhere in the sentence.
+// "They" keeps the name unless the verb stays the same: "Ana says that they would have come".
+const SAME_VERB = /^ (?:would|should|could|will|can|must|might|had|did|never had)\b/;
 const SUBJECT = /(\b(?:that|what|when|before|until|where|while|if|whether|because|since|how|why) )\{([A-Z])\}(?= (?!and\b|or\b|to\b|in\b|at\b|on\b|for\b|with\b)[a-z])/g;
 const POSSESSIVE = /()\{([A-Z])\}'s(?= (?!is\b|was\b|and\b)[a-z])/g;
 function pronounce(template, pronouns) {
@@ -17,9 +19,11 @@ function pronounce(template, pronouns) {
     const people = [...new Set([...sentence.matchAll(/\{([A-Z])\}/g)].map(m => m[1]))].filter(v => pronouns[v]);
     const swap = kind => (match, before, v, at, whole) => {
       const own = pronouns[v];
-      const again = whole.slice(0, at).includes(`{${v}}`);
-      const clear = own && own.subject !== 'they' && people.every(x => x === v || pronouns[x].subject !== own.subject);
-      return again && clear ? before + own[kind] : match;
+      const earlier = whole.slice(0, at);
+      const verb = own && (own.subject !== 'they' || (kind === 'subject' && SAME_VERB.test(whole.slice(at + match.length))));
+      const rivals = people.filter(x => x !== v && own && pronouns[x].subject === own.subject);
+      const clear = rivals.every(x => kind === 'subject' && !earlier.includes(`{${x}}`));
+      return earlier.includes(`{${v}}`) && verb && clear ? before + own[kind] : match;
     };
     return sentence.replace(SUBJECT, swap('subject')).replace(POSSESSIVE, swap('possessive'));
   }).join(' ');

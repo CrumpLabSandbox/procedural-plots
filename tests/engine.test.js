@@ -145,7 +145,10 @@ test('every event is reachable and none dominates', { skip: SEEDS < 1000 }, () =
   // Genre events and odd events need plots of their genre, some of them with rare events turned up.
   const wide = bank.genres.flatMap(g => Array.from({ length: 40 }, (_, i) => generate(bank, { seed: `r${i}`, genre: g.id, length: 'long', rare: i % 4 / 3, chaos: 1 })));
   const seen = count([...plots, ...wide]);
-  assert.deepEqual(bank.events.filter(e => !seen[e.id]).map(e => e.id), []);
+  // Some events are rare enough to miss all of those, so look further for them.
+  const happens = ({ id, genres }) => Array.from({ length: 1500 }, (_, i) => i).some(i =>
+    generate(bank, { seed: `s${i}`, genre: genres?.[i % genres.length], length: 'long', rare: i % 4 / 3, chaos: i % 3 / 2 }).scenes.some(s => s.events.some(e => e.id === id)));
+  assert.deepEqual(bank.events.filter(e => !seen[e.id] && !happens(e)).map(e => e.id), []);
 });
 
 test('subplots run to their end with the same people', () => each(p => {

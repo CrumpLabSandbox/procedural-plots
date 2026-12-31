@@ -1,0 +1,4 @@
+{"id":"thought-experiment-05","codes":["find.truth","persuade","persuade","persuade","institution+persuade","find.truth","tell.confess","resolve","birth+tell.confess","institution"],"ending":"win","twist":"none"}
+{"id":"thought-experiment-10","codes":["make","persuade","tell.explain","find.truth+grieve","bargain","refuse","find.truth","find.truth","expose+leave","resolve","persuade"],"ending":"better","twist":"none"}
+{"id":"thought-experiment-15","codes":["institution","institution","find.evidence","persuade","tell.explain","find.truth","tell.confess","tell.explain","punish","tell.confess","punish"],"ending":"lose","twist":"culprit"}
+{"id":"thought-experiment-20","codes":["find.truth","contact","contact","institution","tell.explain+persuade","find.truth","attempt.fail","persuade","sacrifice","other: someone keeps watch as the end nears","contact"],"ending":"better","twist":"rule"}

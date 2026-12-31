@@ -1,0 +1,4 @@
+{"id":"gold-rush-05","codes":["deceive","disguise","arrive+deceive","bargain","arrive","persuade","refuse","tell.confess+interrupt","find.thing","gain","punish"],"ending":"reversal","twist":"other: the faked mine holds real gold"}
+{"id":"gold-rush-10","codes":["undertake","punish","deceive+bargain","tell.explain","capture","institution","threaten","fight","sacrifice+escape","punish+destroy"],"ending":"lose","twist":"none"}
+{"id":"gold-rush-15","codes":["make","arrive","everyday","betray","obstacle","tell.confess","expose","give","bargain+betray","capture","gain+apologise"],"ending":"win","twist":"none"}
+{"id":"gold-rush-20","codes":["overhear","tell.explain","undertake","deceive","love.declare","deceive+loss","refuse+quarrel","steal+expose","gain","give"],"ending":"win","twist":"none"}

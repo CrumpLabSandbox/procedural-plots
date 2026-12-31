@@ -1,4 +1,4 @@
-{"id":"lost-in-the-desert-05","codes":["mistake","escape+mistake","undertake","find.truth+hide","hide","travel","illness","travel","tell.explain","death","find.thing"],"ending":"lose","twist":"none"}
+{"id":"lost-in-the-desert-05","codes":["undertake+obstacle","sacrifice","accident","persuade","quarrel+leave","bond","bargain","death.found+find.truth","protect","deceive+give"],"ending":"win.cost","twist":"ally"}
 {"id":"lost-in-the-desert-10","codes":["bargain+plan","deceive","obstacle","search","illness+find.truth","attempt.fail","disbelieve","make","protect","recover+expose","loss+undertake"],"ending":"mixed","twist":"none"}
 {"id":"lost-in-the-desert-15","codes":["undertake","obstacle+deceive","travel","find.thing+quarrel","resolve","steal+leave","tell.warn+resolve","arrive","death.found","bargain","bargain+refuse"],"ending":"mixed","twist":"none"}
 {"id":"lost-in-the-desert-20","codes":["fight+escape","obstacle","accuse","find.evidence+capture","tell.explain","death","resolve","protect","leave+refuse","undertake","arrive+reconcile"],"ending":"win.cost","twist":"enemy"}

@@ -1,4 +1,4 @@
 {"id":"volcano-05","codes":["find.evidence","protect","institution","disaster","death","disaster+obstacle","steal","punish","illness+death","give","make"],"ending":"mixed","twist":"none"}
 {"id":"volcano-10","codes":["institution","deceive","find.truth+accuse","tell.explain","capture","find.evidence","protect+travel","disbelieve","expose+escape","disaster+death","arrive+birth"],"ending":"win.cost","twist":"fake"}
 {"id":"volcano-15","codes":["find.evidence","omen+tell.warn","disbelieve","disaster","protect","arrive+tell.explain","undertake","protect+death","loss","gain","settle"],"ending":"win.cost","twist":"none"}
-{"id":"volcano-20","codes":["disaster","attempt.fail","bargain","institution","gain","disaster","accuse+fight","give+quarrel","disaster+leave","bargain","leave"],"ending":"mixed","twist":"none"}
+{"id":"volcano-20","codes":["deceive","institution+arrive","travel+hide","arrive+disaster","omen","gain","capture","escape+disaster","death","disaster+confront","deceive"],"ending":"win","twist":"none"}

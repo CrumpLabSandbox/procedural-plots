@@ -1,4 +1,4 @@
 {"id":"wrongful-conviction-05","codes":["gain","protect","institution","illness","persuade","refuse","kill","give","gain"],"ending":"win","twist":"none"}
 {"id":"wrongful-conviction-10","codes":["recruit","find.truth","hide","find.truth","tell.confess","sacrifice","expose","gain+loss","confront"],"ending":"lose","twist":"culprit"}
-{"id":"wrongful-conviction-15","codes":["death+accuse","find.evidence","punish+betray","illness+make","undertake","find.truth","refuse","persuade+tell.confess","find.truth+gain","give"],"ending":"win.cost","twist":"nothing"}
+{"id":"wrongful-conviction-15","codes":["death+accuse","accuse","punish","find.evidence","tell.explain","find.evidence","find.truth","find.evidence","tell.confess","gain+settle"],"ending":"win","twist":"culprit"}
 {"id":"wrongful-conviction-20","codes":["punish","teach+give","attempt.win","attempt.win","find.evidence","undertake","confront","expose+punish","undertake"],"ending":"win","twist":"culprit"}

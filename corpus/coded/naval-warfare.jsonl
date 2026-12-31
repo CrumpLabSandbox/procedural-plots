@@ -1,4 +1,4 @@
 {"id":"naval-warfare-05","codes":["disaster","undertake","attempt.win","plan","capture","deceive","obstacle+attempt.win","kill","attempt.fail","loss","settle"],"ending":"lose","twist":"none"}
-{"id":"naval-warfare-10","codes":["undertake","obstacle+resolve","attempt.win","accident+interrupt","protect","attempt.win+capture","capture","hide","attempt.win","death+capture","death.found"],"ending":"win.cost","twist":"none"}
+{"id":"naval-warfare-10","codes":["capture","hide","unrestrained","death+hide","search+find.evidence","find.truth","sacrifice","escape+persuade","refuse+punish","tell.confess"],"ending":"win.cost","twist":"none"}
 {"id":"naval-warfare-15","codes":["undertake","obstacle","find.truth","hide+bargain","betray+destroy","tell.confess","tell.explain+persuade","deceive","attempt.win","steal+deceive","bargain"],"ending":"win","twist":"known"}
 {"id":"naval-warfare-20","codes":["undertake","plan","attempt.win","find.truth","protect+tell.explain","persuade","refuse+fight","fight+tell.explain","kill","arrive+find.truth","expose+leave"],"ending":"win.cost","twist":"none"}

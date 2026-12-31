@@ -141,7 +141,7 @@ export function candidates(events, state, story, ctx) {
     if (ctx.filter && !ctx.filter(event)) continue;
     const used = ctx.used[event.id] ?? 0;
     if ((event.conflict || event.family === 'twist') && used) continue;
-    if (used >= 2 && !event.closes.length) continue;
+    if (used && !event.closes.length) continue;
     if (event.opens.length && !event.closes.length && state.threads.size >= story.maxThreads) continue;
 
     // A genre can ban a family of events, but not the ending of something already begun.

@@ -1,0 +1,4 @@
+{"id":"resistance-story-05","codes":["gain","overhear","recruit","overhear","disbelieve","plan","overhear","tell.confess","expose+kill","resolve"],"ending":"lose","twist":"enemy"}
+{"id":"resistance-story-10","codes":["everyday+punish","deceive","leave","hide","find.evidence","deceive+kill","kill","attempt.win+capture","tell.explain","gain+disbelieve"],"ending":"win.cost","twist":"none"}
+{"id":"resistance-story-15","codes":["institution","tell.confess","expose","undertake","deceive","attempt.fail","find.truth+punish","undertake","sacrifice+deceive","death","bargain+ritual"],"ending":"win.cost","twist":"none"}
+{"id":"resistance-story-20","codes":["threaten","refuse+capture","uprising","gain+refuse","fight","threaten","expose","punish+institution","institution","leave+arrive"],"ending":"win","twist":"none"}
