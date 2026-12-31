@@ -1,0 +1,4 @@
+{"id":"war-crimes-trial-05","codes":["accuse","tell.explain","institution","persuade","omen+arrive","tell.explain","hide","threaten","escape","punish","punish"],"ending":"win.cost","twist":"culprit"}
+{"id":"war-crimes-trial-10","codes":["accuse","tell.explain","attempt.win","expose","arrive","illness","uprising","expose+institution","punish","institution","expose"],"ending":"mixed","twist":"none"}
+{"id":"war-crimes-trial-15","codes":["capture","disguise","find.truth","mistake+fight","find.evidence","tell.explain","tell.explain","deceive","capture","institution","punish"],"ending":"mixed","twist":"identity"}
+{"id":"war-crimes-trial-20","codes":["accuse","death","persuade","search","find.evidence","confront","tell.confess","obstacle","expose+capture","punish+loss","settle"],"ending":"win.cost","twist":"culprit"}

@@ -1,0 +1,4 @@
+{"id":"libel-trial-05","codes":["expose","accuse","recruit","hide","expose","accuse","expose","institution","punish","recruit","gain"],"ending":"better","twist":"none"}
+{"id":"libel-trial-10","codes":["expose","accuse","recruit","hide+persuade","tell.confess","institution","tell.explain","tell.confess+sacrifice","resolve","loss","reconcile+teach"],"ending":"better","twist":"none"}
+{"id":"libel-trial-15","codes":["expose","accuse+institution","accuse","institution","tell.confess","expose","loss","expose","institution","settle"],"ending":"mixed","twist":"other: the report was a guess that proved true"}
+{"id":"libel-trial-20","codes":["accuse","institution","persuade","bargain","find.truth","betray","find.truth","reconcile+accuse","institution+loss","make+settle"],"ending":"better","twist":"culprit"}

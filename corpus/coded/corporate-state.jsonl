@@ -1,0 +1,4 @@
+{"id":"corporate-state-05","codes":["everyday","birth+bargain","refuse","institution","tell.explain","attempt.win","gain+loss","institution","attempt.fail+punish","settle"],"ending":"win.cost","twist":"none"}
+{"id":"corporate-state-10","codes":["everyday","death.found","find.truth","bargain","gain","institution","tell.confess","attempt.win","everyday","deceive"],"ending":"win","twist":"rule"}
+{"id":"corporate-state-15","codes":["bargain","bond","tell.confess","plan","obstacle","bond","institution","overhear+expose","institution","loss+ritual"],"ending":"win","twist":"none"}
+{"id":"corporate-state-20","codes":["arrive","bargain","deceive","find.evidence","find.truth","fight+protect","attempt.fail","grieve","persuade","uprising+death","gain+tell.warn"],"ending":"win","twist":"none"}

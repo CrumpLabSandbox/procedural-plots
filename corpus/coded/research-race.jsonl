@@ -1,0 +1,4 @@
+{"id":"research-race-05","codes":["obstacle","arrive+bargain","betray","obstacle","punish","confront","find.evidence","institution","give+leave","gain","refuse+give"],"ending":"win","twist":"enemy"}
+{"id":"research-race-10","codes":["deceive","undertake","deceive","mistake","steal","illness+find.person","persuade","expose","punish+loss","recover+loss","find.truth"],"ending":"reversal","twist":"fake"}
+{"id":"research-race-15","codes":["undertake+obstacle","illness","attempt.fail","contact","accuse","illness+institution","give","recover","hide+protect","punish","persuade"],"ending":"win.cost","twist":"none"}
+{"id":"research-race-20","codes":["undertake","everyday","institution","everyday","find.evidence","deceive+death.found","deceive","persuade+recover","refuse+gain","settle","reconcile"],"ending":"better","twist":"none"}

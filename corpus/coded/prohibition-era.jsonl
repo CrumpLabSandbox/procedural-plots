@@ -1,0 +1,4 @@
+{"id":"prohibition-era-05","codes":["institution","death.found","institution","teach","gain","steal+death","accuse","tell.confess+expose","punish","settle"],"ending":"lose","twist":"none"}
+{"id":"prohibition-era-10","codes":["find.evidence","plan+find.evidence","tell.warn","find.truth","expose","hide+find.truth","death.found","expose","punish","punish+settle"],"ending":"mixed","twist":"ally"}
+{"id":"prohibition-era-15","codes":["institution","persuade","make+deceive","find.truth+quarrel","death","ritual+tell.confess","leave","destroy+tell.confess","loss","reconcile"],"ending":"better","twist":"none"}
+{"id":"prohibition-era-20","codes":["kill","deceive","accuse+attempt.win","institution","tell.confess","tell.explain","threaten+mistake","deceive+find.thing","punish+love.declare","refuse+settle"],"ending":"win","twist":"identity"}

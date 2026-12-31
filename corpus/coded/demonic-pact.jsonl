@@ -1,0 +1,4 @@
+{"id":"demonic-pact-05","codes":["find.evidence","tell.warn","find.truth","birth+threaten","steal+escape","omen","sacrifice","destroy+death","settle"],"ending":"win.cost","twist":"none"}
+{"id":"demonic-pact-10","codes":["bargain","hide","omen","find.evidence","tell.confess","omen","make","return.dead","attempt.win","settle"],"ending":"win","twist":"ally"}
+{"id":"demonic-pact-15","codes":["gain+tell.explain","tell.explain","resolve","disaster+arrive","threaten","sacrifice+refuse","tell.explain","ritual","leave","loss+make"],"ending":"win.cost","twist":"none"}
+{"id":"demonic-pact-20","codes":["arrive","overhear","tell.explain","everyday","illness","undertake","deceive","attempt.win","bargain","death+gain"],"ending":"win","twist":"none"}

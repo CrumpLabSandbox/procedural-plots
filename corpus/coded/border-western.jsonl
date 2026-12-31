@@ -1,0 +1,4 @@
+{"id":"border-western-05","codes":["travel+destroy","protect","persuade","tell.explain","obstacle","undertake","attempt.win","deceive+expose","punish+death","loss"],"ending":"mixed","twist":"none"}
+{"id":"border-western-10","codes":["everyday","everyday","arrive","deceive","leave+capture","find.truth","leave","protect","deceive","leave"],"ending":"open","twist":"fake"}
+{"id":"border-western-15","codes":["ritual","tell.explain","undertake","persuade","refuse","protect","undertake","kill","find.truth","ritual+destroy"],"ending":"lose","twist":"alive"}
+{"id":"border-western-20","codes":["everyday","quarrel","hide","give","bond","find.truth","tell.confess+undertake","punish+travel","death.found+find.person","birth+teach"],"ending":"better","twist":"none"}

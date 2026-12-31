@@ -1,0 +1,4 @@
+{"id":"scientific-detective-05","codes":["death.found+capture","persuade","find.truth","disbelieve","search","find.evidence","find.evidence","find.truth","hide+find.thing","expose+death"],"ending":"win","twist":"culprit"}
+{"id":"scientific-detective-10","codes":["loss","persuade","find.truth","deceive","attempt.fail","undertake","attempt.win","tell.confess+accuse","find.truth","institution"],"ending":"win","twist":"turned"}
+{"id":"scientific-detective-15","codes":["destroy","accuse","find.evidence","find.truth","obstacle","threaten+apologise","find.evidence","tell.confess","find.truth","expose","punish+give"],"ending":"mixed","twist":"culprit"}
+{"id":"scientific-detective-20","codes":["illness+undertake","find.evidence","institution+destroy","find.evidence","find.evidence","find.evidence","find.truth","bargain","expose","punish","settle"],"ending":"win.cost","twist":"culprit"}

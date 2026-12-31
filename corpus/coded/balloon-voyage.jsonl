@@ -1,0 +1,4 @@
+{"id":"balloon-voyage-05","codes":["give","arrive+hide","obstacle","travel","confront","tell.confess","attempt.win","love.declare","arrive","settle"],"ending":"better","twist":"none"}
+{"id":"balloon-voyage-10","codes":["find.evidence","refuse","deceive","tell.warn","punish","disaster","arrive+fight","death+give","gain","contact"],"ending":"win.cost","twist":"none"}
+{"id":"balloon-voyage-15","codes":["disbelieve","attempt.fail+accuse","tell.explain","overhear","fight","capture","bargain","resolve","kill","attempt.win+reconcile"],"ending":"win.cost","twist":"none"}
+{"id":"balloon-voyage-20","codes":["deceive","find.truth","attempt.fail","find.truth","steal","travel","uprising+attempt.win","fight","death+punish","other: rain comes by itself and the fraud claims payment"],"ending":"win.cost","twist":"none"}

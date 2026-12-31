@@ -1,0 +1,4 @@
+{"id":"student-protest-05","codes":["refuse","uprising","everyday","illness","tell.warn","hide","punish","tell.confess+punish","confront","gain+loss"],"ending":"mixed","twist":"none"}
+{"id":"student-protest-10","codes":["institution+uprising","undertake","undertake","find.truth","persuade","hide","illness","refuse","gain","expose","settle+gain"],"ending":"win.cost","twist":"fake"}
+{"id":"student-protest-15","codes":["punish+death","persuade","uprising+leave","other: a mocking prank against an authority","persuade+loss","escape","obstacle+quarrel","bargain+hide","apologise+bargain","arrive+settle","settle"],"ending":"win","twist":"none"}
+{"id":"student-protest-20","codes":["institution+punish","uprising","uprising+teach","punish","loss","quarrel+fight","find.truth","confront+grieve","punish","undertake"],"ending":"mixed","twist":"identity"}
