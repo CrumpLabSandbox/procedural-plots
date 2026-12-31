@@ -1,0 +1,4 @@
+{"id":"deserter-story-05","codes":["escape+undertake","find.truth+gain","recruit","arrive","find.evidence+search","plan","bargain","escape+deceive","obstacle","capture+protect"],"ending":"win","twist":"none"}
+{"id":"deserter-story-10","codes":["leave","recruit","protect","threaten","bargain","punish+protect","teach","fight","tell.explain+death","betray","attempt.fail"],"ending":"lose","twist":"none"}
+{"id":"deserter-story-15","codes":["steal+refuse","capture","persuade","confront","arrive+find.truth","kill","refuse","arrive+institution","expose","tell.confess"],"ending":"better","twist":"self"}
+{"id":"deserter-story-20","codes":["escape+steal","mistake+recruit","attempt.fail+mistake","make","arrive","mistake","mistake+hide","tell.confess+persuade","persuade","destroy","escape"],"ending":"win","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"enchanted-sleep-05","codes":["refuse+punish","bargain","settle","everyday","refuse","travel+find.person","make+give","tell.explain","recover","punish+settle"],"ending":"win","twist":"none"}
+{"id":"enchanted-sleep-10","codes":["make+tell.warn","omen","settle","accuse+threaten","protect","omen","grieve","grieve+bond","grieve","death+destroy","settle"],"ending":"better","twist":"rule"}
+{"id":"enchanted-sleep-15","codes":["arrive","give","omen","omen","find.evidence","tell.confess","persuade","travel","tell.explain+arrive","ritual"],"ending":"lose","twist":"rule"}
+{"id":"enchanted-sleep-20","codes":["punish","omen","illness+death","bargain","refuse+betray","illness","find.truth+protect","uprising+recover","recover+travel","settle"],"ending":"lose","twist":"none"}
