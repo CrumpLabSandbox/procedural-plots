@@ -1,0 +1,4 @@
+{"id":"aviation-thriller-05","codes":["find.evidence","find.evidence","tell.warn","death.found","tell.explain","find.truth","deceive","refuse","fight","capture","expose+punish"],"ending":"win","twist":"identity"}
+{"id":"aviation-thriller-10","codes":["everyday","contact","tell.explain","obstacle","refuse","obstacle","recruit","make","obstacle","attempt.win","deceive+expose"],"ending":"win","twist":"none"}
+{"id":"aviation-thriller-15","codes":["undertake","threaten","deceive","find.evidence+tell.confess","find.truth+plan","deceive","find.evidence+undertake","obstacle+attempt.win","refuse","find.person","escape+settle"],"ending":"win.cost","twist":"none"}
+{"id":"aviation-thriller-20","codes":["undertake","disguise","tell.explain","find.truth","threaten","deceive","obstacle","threaten","bargain","attempt.win","punish"],"ending":"win","twist":"none"}

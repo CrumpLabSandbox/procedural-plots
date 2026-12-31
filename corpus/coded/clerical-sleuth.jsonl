@@ -1,0 +1,4 @@
+{"id":"clerical-sleuth-05","codes":["undertake","find.evidence","find.evidence","search","tell.confess","tell.explain","kill","protect","deceive","capture","tell.confess+ritual"],"ending":"win","twist":"known"}
+{"id":"clerical-sleuth-10","codes":["arrive+death.found","accuse","obstacle+undertake","find.evidence","find.person+tell.explain","find.evidence","find.evidence","find.truth","threaten","plan","capture+ritual"],"ending":"win","twist":"culprit"}
+{"id":"clerical-sleuth-15","codes":["death","persuade","search","tell.explain","tell.explain","find.truth","tell.confess+find.truth","fight","tell.confess","ritual","give"],"ending":"win","twist":"other: an apparent accident was sabotage"}
+{"id":"clerical-sleuth-20","codes":["kill+mistake","accuse","hide","find.person","tell.confess","find.evidence","find.evidence","find.truth","deceive","tell.confess","punish+escape"],"ending":"win","twist":"culprit"}

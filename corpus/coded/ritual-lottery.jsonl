@@ -1,0 +1,4 @@
+{"id":"ritual-lottery-05","codes":["everyday","birth+institution","institution","persuade","find.truth","tell.confess","tell.explain","hide","overhear+expose","uprising+tell.explain","punish+ritual"],"ending":"win","twist":"rule"}
+{"id":"ritual-lottery-10","codes":["everyday","institution","gain","punish","persuade","undertake","find.truth","leave+threaten","protect","bargain","expose"],"ending":"win","twist":"none"}
+{"id":"ritual-lottery-15","codes":["everyday","everyday","institution","tell.explain","tell.explain","hide","institution","refuse+protect","disaster","protect","settle+give"],"ending":"win.cost","twist":"rule"}
+{"id":"ritual-lottery-20","codes":["everyday","deceive","deceive","capture","give","tell.explain","protect+omen","tell.explain","arrive+mistake","tell.confess","punish"],"ending":"win.cost","twist":"motive"}

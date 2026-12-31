@@ -1,0 +1,4 @@
+{"id":"space-survival-05","codes":["obstacle","tell.explain","find.thing","attempt.win","obstacle","illness","persuade","capture+bargain","attempt.win","protect","give"],"ending":"win","twist":"none"}
+{"id":"space-survival-10","codes":["accident","tell.explain","plan","loss","protect","illness","unrestrained","protect+illness","tell.warn","protect","protect"],"ending":"win.cost","twist":"none"}
+{"id":"space-survival-15","codes":["disaster","sacrifice","refuse","persuade+loss","find.thing","obstacle","make","obstacle","give","disaster","escape"],"ending":"win","twist":"none"}
+{"id":"space-survival-20","codes":["accident+illness","deceive","recover","hide","find.truth","tell.confess","quarrel+plan","other: cuts off own limb to survive","contact+mistake","find.truth","protect"],"ending":"win.cost","twist":"fake"}

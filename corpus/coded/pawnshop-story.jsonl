@@ -1,0 +1,4 @@
+{"id":"pawnshop-story-05","codes":["bargain","bargain","gain","give+accident","mistake","tell.explain+hide","find.person+steal","punish","give","bargain+leave"],"ending":"better","twist":"none"}
+{"id":"pawnshop-story-10","codes":["deceive","mistake","find.truth","tell.confess","steal","overhear+hide","attempt.win","find.truth","expose","punish+deceive"],"ending":"mixed","twist":"identity"}
+{"id":"pawnshop-story-15","codes":["find.evidence","search","deceive","tell.explain","find.evidence","threaten","tell.confess","tell.explain","find.truth","bargain","destroy+settle"],"ending":"better","twist":"identity"}
+{"id":"pawnshop-story-20","codes":["loss+bargain","bargain","persuade","obstacle","steal","fight+accident","protect","loss","give","refuse","make"],"ending":"win","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"bicycle-journey-05","codes":["obstacle","obstacle","undertake","bargain","obstacle","find.person","protect","leave","travel","attempt.fail","give+gain"],"ending":"better","twist":"none"}
+{"id":"bicycle-journey-10","codes":["undertake","attempt.fail","persuade","recruit","bargain+betray","escape","accident+loss","leave","sacrifice","arrive","search"],"ending":"win.cost","twist":"none"}
+{"id":"bicycle-journey-15","codes":["everyday","undertake","persuade","obstacle","find.truth","tell.confess","leave","deceive","obstacle+attempt.win","attempt.win","death.found"],"ending":"win.cost","twist":"identity"}
+{"id":"bicycle-journey-20","codes":["other: takes down a memorial","undertake","plan","arrive","mistake+hide","travel","find.evidence+destroy","fight+leave","find.person","confront","reconcile+ritual"],"ending":"better","twist":"none"}

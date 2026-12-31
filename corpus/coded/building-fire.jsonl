@@ -1,0 +1,4 @@
+{"id":"building-fire-05","codes":["deceive","disaster","hide","protect","attempt.win","obstacle","death","protect","protect","protect+death","loss+make"],"ending":"win.cost","twist":"none"}
+{"id":"building-fire-10","codes":["punish","disaster+accuse","obstacle","protect","protect+vanish","find.person+tell.confess","obstacle+make","sacrifice","punish+hide","hide","recover+expose"],"ending":"win","twist":"culprit"}
+{"id":"building-fire-15","codes":["persuade","plan","attempt.win","find.evidence","disaster","obstacle","find.truth","protect","escape","deceive","make+refuse"],"ending":"win","twist":"none"}
+{"id":"building-fire-20","codes":["disaster","undertake","obstacle","attempt.win","recruit","give","loss","illness","make","deceive","death"],"ending":"win.cost","twist":"none"}
