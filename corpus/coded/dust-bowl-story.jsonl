@@ -1,0 +1,4 @@
+{"id": "dust-bowl-story-05", "codes": ["bargain", "refuse+threaten", "bargain", "quarrel", "disaster", "attempt.win", "find.truth", "interrupt+expose", "persuade", "settle"], "ending": "better", "twist": "none"}
+{"id": "dust-bowl-story-10", "codes": ["disaster", "persuade", "bargain", "refuse", "illness+confront", "protect", "obstacle", "bargain", "threaten+refuse", "recover"], "ending": "mixed", "twist": "none"}
+{"id": "dust-bowl-story-15", "codes": ["undertake", "destroy", "make+destroy", "find.truth", "persuade", "tell.explain", "loss", "love.declare", "leave+love.declare", "death"], "ending": "mixed", "twist": "motive"}
+{"id": "dust-bowl-story-20", "codes": ["plan", "gain+obstacle", "make", "other: a rival mocks her", "tell.explain", "disaster", "accident", "protect", "gain", "leave"], "ending": "mixed", "twist": "none"}

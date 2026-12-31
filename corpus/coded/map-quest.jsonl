@@ -1,0 +1,4 @@
+{"id": "map-quest-05", "codes": ["tell.explain", "obstacle", "recruit", "obstacle", "find.thing", "accident", "protect+bargain", "find.thing", "give", "settle"], "ending": "win", "twist": "none"}
+{"id": "map-quest-10", "codes": ["find.thing+find.truth", "recruit", "steal", "threaten", "find.truth", "find.truth", "find.thing", "find.truth", "bargain", "expose+contact"], "ending": "win", "twist": "culprit"}
+{"id": "map-quest-15", "codes": ["undertake", "find.truth", "recruit", "travel", "tell.explain", "arrive", "find.person", "tell.confess", "refuse", "punish", "settle"], "ending": "win", "twist": "alive"}
+{"id": "map-quest-20", "codes": ["find.thing", "find.evidence", "deceive", "travel", "find.evidence", "find.thing", "find.truth", "reconcile", "arrive", "bargain+give"], "ending": "better", "twist": "none"}

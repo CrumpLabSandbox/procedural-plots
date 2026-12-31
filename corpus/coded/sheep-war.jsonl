@@ -1,0 +1,4 @@
+{"id": "sheep-war-05", "codes": ["everyday", "undertake", "steal+deceive", "punish", "find.thing", "bargain", "attempt.win", "tell.confess", "gain", "travel"], "ending": "win", "twist": "none"}
+{"id": "sheep-war-10", "codes": ["kill+undertake", "threaten", "punish", "tell.confess", "protect", "bargain", "death.found", "tell.confess", "attempt.win", "quarrel"], "ending": "win.cost", "twist": "ally"}
+{"id": "sheep-war-15", "codes": ["kill+destroy", "disaster", "obstacle", "travel", "birth+protect", "arrive", "protect", "bond", "loss", "bargain"], "ending": "win", "twist": "none"}
+{"id": "sheep-war-20", "codes": ["kill", "omen", "omen", "omen+leave", "find.truth", "tell.confess", "hide+confront", "death", "refuse", "tell.confess+punish", "settle"], "ending": "win", "twist": "identity"}

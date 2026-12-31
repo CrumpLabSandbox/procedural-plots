@@ -1,0 +1,4 @@
+{"id": "isolation-horror-05", "codes": ["disaster", "arrive", "find.evidence", "persuade", "find.evidence", "death.found", "kill", "refuse", "protect", "hide"], "ending": "win.cost", "twist": "identity"}
+{"id": "isolation-horror-10", "codes": ["leave", "omen", "persuade", "tell.confess", "plan", "arrive", "tell.explain", "death.found", "omen+leave", "destroy+death"], "ending": "lose", "twist": "identity"}
+{"id": "isolation-horror-15", "codes": ["undertake", "obstacle+quarrel", "refuse", "obstacle", "find.truth", "kill", "hide", "attempt.win", "find.truth", "protect+refuse"], "ending": "win.cost", "twist": "other: the silence was a bankruptcy, not a test"}
+{"id": "isolation-horror-20", "codes": ["everyday", "omen", "find.evidence", "find.truth", "tell.confess", "omen", "mistake+kill", "sacrifice", "death", "expose"], "ending": "better", "twist": "self"}
