@@ -1,0 +1,4 @@
+{"id":"urban-survival-05","codes":["escape+steal","tell.warn","bargain","bargain","find.truth+teach","fight+threaten","attempt.win","betray","protect","gain+give"],"ending":"win","twist":"none"}
+{"id":"urban-survival-10","codes":["disaster","tell.explain","institution+hide","expose","protect","tell.explain","undertake","refuse+bond","leave+protect","settle"],"ending":"mixed","twist":"none"}
+{"id":"urban-survival-15","codes":["everyday","institution","loss","disaster","plan","disaster+protect","protect","bond","gain","settle"],"ending":"win.cost","twist":"none"}
+{"id":"urban-survival-20","codes":["obstacle","everyday","bond","interrupt","bargain","find.truth","tell.explain","punish+death","protect","escape","apologise+give"],"ending":"win","twist":"motive"}

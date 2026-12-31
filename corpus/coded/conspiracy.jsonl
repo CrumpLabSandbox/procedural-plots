@@ -1,0 +1,4 @@
+{"id":"conspiracy-05","codes":["arrive+find.evidence","find.evidence","tell.explain","vanish","find.truth","tell.confess","deceive","deceive","attempt.win+settle"],"ending":"win.cost","twist":"ally"}
+{"id":"conspiracy-10","codes":["find.evidence","find.truth","tell.confess","everyday","find.truth","find.truth","persuade+attempt.win","unrestrained+expose","escape+kill","leave"],"ending":"reversal","twist":"identity"}
+{"id":"conspiracy-15","codes":["find.evidence","find.truth","accuse+capture","deceive","tell.confess","tell.explain","deceive","interrupt+tell.confess","kill+escape","attempt.win+gain"],"ending":"win","twist":"identity"}
+{"id":"conspiracy-20","codes":["institution","tell.explain","find.truth","expose","quarrel+loss","death+find.truth","steal+recruit","bargain","quarrel+expose","hide+settle"],"ending":"mixed","twist":"none"}

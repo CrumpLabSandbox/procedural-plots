@@ -1,0 +1,4 @@
+{"id":"cold-case-05","codes":["death.found","find.evidence","find.truth","find.evidence","find.truth","find.person","tell.confess","persuade","hide","leave"],"ending":"mixed","twist":"culprit"}
+{"id":"cold-case-10","codes":["find.evidence","find.evidence","deceive","tell.explain","threaten+destroy","find.evidence","tell.confess","death","refuse"],"ending":"win","twist":"other: the sinking was deliberate"}
+{"id":"cold-case-15","codes":["find.evidence","find.evidence","find.evidence","find.truth","deceive","find.truth","find.truth","persuade","tell.confess+give","make"],"ending":"win","twist":"fake"}
+{"id":"cold-case-20","codes":["ritual","tell.confess","disbelieve","find.truth","tell.confess","confront","tell.confess","find.truth","settle"],"ending":"win","twist":"nothing"}

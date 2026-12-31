@@ -1,0 +1,4 @@
+{"id":"bus-journey-05","codes":["obstacle","everyday","obstacle","fight","bond","find.truth","find.truth","undertake","arrive+escape","gain+ritual","gain"],"ending":"better","twist":"identity"}
+{"id":"bus-journey-10","codes":["plan","make","arrive","find.truth","plan","deceive","tell.explain","persuade","attempt.fail+leave","gain+give"],"ending":"win","twist":"identity"}
+{"id":"bus-journey-15","codes":["travel","illness+bond","quarrel","tell.explain","recover+quarrel","quarrel+bond","leave","refuse","travel","settle"],"ending":"better","twist":"none"}
+{"id":"bus-journey-20","codes":["plan","obstacle","deceive+bond","bargain","everyday","find.truth","deceive","find.truth","escape","find.truth"],"ending":"win.cost","twist":"known"}
