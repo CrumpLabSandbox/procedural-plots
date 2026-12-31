@@ -14,7 +14,7 @@ Random sampling alone gives lists of unrelated events. To get plots, the generat
 
 So a betrayal needs existing trust, a revelation needs an existing secret, and an ending must close the threads that were opened.
 
-Example event, as stored in `data/events.json`:
+Example event, as stored in `data/events/core.json`:
 
 ```json
 {
@@ -158,7 +158,7 @@ All three rounds will run. The full round is there for the **rare events**, whic
 
 | Finding | Goes to |
 |---|---|
-| Plot-point categories | New events in `events.json` |
+| Plot-point categories | New events in `data/events/` |
 | What follows what, counted | Transition weights in `grammar.json`, replacing hand-set ones |
 | What must already be true | Event preconditions |
 | How often each category occurs in each genre | Genre weights |

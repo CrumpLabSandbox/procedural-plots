@@ -2,19 +2,21 @@
 import { makeRng } from './rng.js';
 import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
-import { compileEvents, candidates, candidateKey } from './grammar.js';
+import { compileEvents, compileMoves, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 5;
+export const VERSION = 6;
 
+const EVENT_FILES = ['events/core'];
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = ['events', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'origins', ...WORLD_FILES];
+export const BANK_FILES = [...EVENT_FILES, 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'origins', ...WORLD_FILES];
 
 export function prepare(raw) {
   const worlds = { ...raw.worlds.worlds };
   for (const file of WORLD_FILES) for (const { id, ...world } of raw[file]) worlds[id] = world;
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
   for (const [id, year] of Object.entries(raw.eras.worlds)) worlds[id].year = year;
-  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, from: raw.eras.from, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
+  const events = EVENT_FILES.flatMap(f => raw[f]).map(e => ({ ...e, rarity: e.odd ? 1 : raw.rarity[e.code] }));
+  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), from: raw.eras.from, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
 }
 
 // options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, castSize, chaos, rare,
@@ -36,6 +38,10 @@ export function generate(bank, options = {}) {
   const world = bank.worlds[worldId];
   // Leaves out what the world would not have, such as cameras in ancient China.
   const fitting = (list, name) => list.filter(x => !(bank.from[name]?.[x] > world.year));
+  // Some events belong to certain genres or kinds of world, or need something invented by a certain year.
+  const belongs = e => (!e.genres || e.genres.includes(genre.id)) && (!e.kinds || e.kinds.includes(world.kind)) && !(e.from > world.year);
+  const events = bank.events.filter(belongs);
+  const moves = bank.moves.filter(belongs);
   // Impossible things need a world or a genre that allows them.
   const uncanny = ['fantasy', 'mythic'].includes(world.kind) || families.uncanny > 0.5;
   const things = name => fitting(bank.things[name], name).filter(x => uncanny || !bank.things.uncanny.includes(x));
@@ -138,7 +144,7 @@ export function generate(bank, options = {}) {
     const scene = { n, phase, label, place, events: [], talk: [], present: [], opened: [], closed: [], alternatives: [], clues: [] };
 
     for (let k = 0; k < count; k++) {
-      let list = twist && k === 0 ? candidates(bank.events, state, story, context('crisis', { anyPhase: true, filter: e => e.family === 'twist' })) : [];
+      let list = twist && k === 0 ? candidates(events, state, story, context('crisis', { anyPhase: true, filter: e => e.family === 'twist' })) : [];
       if (!list.length) list = optionsFor(mode, phase, scene, k);
       if (!list.length) break;
       let choice = k === 0 && picks[n] ? list.find(c => c.key === picks[n]) : null;
@@ -164,25 +170,25 @@ export function generate(bank, options = {}) {
     const blocked = id => story.key.includes(id) && ['captive', 'away'].some(u => state.has(`${u}(${id})`));
     // Open on the main conflict, whenever it has someone free to act.
     if (scene.n === 0 && k === 0) {
-      const opening = candidates(bank.events, state, story, context('setup', { filter: e => e.conflict }));
+      const opening = candidates(events, state, story, context('setup', { filter: e => e.conflict }));
       if (opening.length) return opening;
     }
-    if (mode === 'climax') return candidates(bank.events, state, story, context('climax', { filter: e => e.closes.some(c => c.name === conflict.thread) }));
-    if (mode === 'free') return candidates(bank.events, state, story, context('crisis', {
+    if (mode === 'climax') return candidates(events, state, story, context('climax', { filter: e => e.closes.some(c => c.name === conflict.thread) }));
+    if (mode === 'free') return candidates(events, state, story, context('crisis', {
       anyPhase: true,
       filter: e => e.family !== 'twist' && e.effects.some(p => p.neg && ['captive', 'away'].includes(p.name)),
       bindingFilter: (e, b) => e.effects.some(p => p.neg && blocked(b[p.args[0]])),
     }));
-    if (mode === 'close') return candidates(bank.events, state, story, context('resolution', { filter: e => e.closes.length && !e.opens.length }));
+    if (mode === 'close') return candidates(events, state, story, context('resolution', { filter: e => e.closes.length && !e.opens.length }));
     if (mode === 'epilogue') {
       const lead = state.available(protagonist) ? (e, b) => b.A === protagonist : null;
-      return candidates(bank.events, state, story, context('epilogue', { bindingFilter: lead }));
+      return candidates(events, state, story, context('epilogue', { bindingFilter: lead }));
     }
     // A second event in a scene must involve someone already there.
     // It must not undo or settle what the first event just started.
     const shared = k > 0 ? (e, b) => scene.present.some(id => Object.values(b).includes(id)) &&
       !e.closes.some(c => scene.opened.includes(ground(c, b))) : null;
-    return candidates(bank.events, state, story, context(phase, { filter: e => e.family !== 'twist', bindingFilter: shared }));
+    return candidates(events, state, story, context(phase, { filter: e => e.family !== 'twist', bindingFilter: shared }));
   };
 
   const perform = ({ event, binding }, scene, rng) => {
@@ -208,32 +214,43 @@ export function generate(bank, options = {}) {
     last = event.family;
   };
 
+  // A conversation is a chain of acts, such as ask, deflect, press. Each act is
+  // carried out by a move that suits the two people, and a move can change the story.
   const converse = (scene, talkers, rng) => {
     let [a, b] = rng.sample(talkers, 2);
-    let options = bank.moveStarts;
+    let acts = bank.moveStarts;
     const turns = rng.int(3, 6);
     const said = new Set();
     for (let i = 0; i < turns; i++) {
-      const secret = secrets.find(s => s.about && state.has(`knows(${a},${s.id})`) && !state.has(`knows(${b},${s.id})`) &&
-        !state.has(`public(${s.id})`) && (story.settled || !story.guard.includes(`knows(${b},${s.id})`)));
-      const moves = bank.moves.filter(m => options[m.id] && !said.has(m.id) && (!m.reveals || secret));
-      if (!moves.length) break;
-      const move = rng.weighted(moves, m => options[m.id] * mood(m.id, a, b));
-      const binding = { A: a, B: b, ...(move.reveals && { S: secret.id }) };
-      const values = slots(binding);
-      if (move.reveals && secret.about === a) values.S = ownSecret(secret.text, a, b);
-      scene.talk.push({ move: move.id, speaker: a, listener: b, text: fill(rng.pick(move.text), values) });
-      if (move.reveals) state.apply([parse('knows(B,S)')], binding);
-      said.add(move.id);
-      options = move.next;
-      if (move.id === 'leave') break;
+      const list = moveOptions(acts, said, a, b);
+      if (!list.length) break;
+      const { move, binding } = rng.weighted(list, m => m.weight);
+      const values = { ...slots(binding), P: scene.place };
+      if (binding.S && secrets.find(s => s.id === binding.S).about === a) values.S = ownSecret(values.S, a, b);
+      scene.talk.push({ move: move.id, act: move.act, speaker: a, listener: b, text: fill(move.text[0], values) });
+      state.apply(move.effects, binding);
+      used[move.id] = (used[move.id] ?? 0) + 1;
+      said.add(move.act);
+      acts = bank.acts[move.act].next;
+      if (move.act === 'leave') break;
       [a, b] = [b, a];
     }
   };
 
-  const mood = (move, a, b) => {
-    if (state.has(`resents(${a},${b})`) && bank.warmMoves.includes(move)) return 0.15;
-    if (state.has(`trusts(${a},${b})`) && bank.hostileMoves.includes(move)) return 0.3;
+  // The weight of an act is shared among its moves. Moves with conditions are more
+  // particular to this story, so they are favoured when they fit.
+  const moveOptions = (acts, said, a, b) => Object.entries(acts).filter(([act]) => !said.has(act)).flatMap(([act, weight]) => {
+    const list = moves.filter(m => m.act === act).flatMap(move =>
+      bindings(move, state, story, { A: a, B: b }).filter(x => allowed(move, x, state, story, 'talk'))
+        .map((binding, _, all) => ({ move, binding, weight: (move.specific ? 4 : 1) * 0.1 ** (used[move.id] ?? 0) / all.length })));
+    const total = list.reduce((sum, x) => sum + x.weight, 0);
+    return list.map(x => ({ ...x, weight: x.weight / total * weight * mood(act, a, b) }));
+  });
+
+  const mood = (act, a, b) => {
+    const { mood: feeling } = bank.acts[act];
+    if (state.has(`resents(${a},${b})`) && feeling === 'warm') return 0.15;
+    if (state.has(`trusts(${a},${b})`) && feeling === 'hostile') return 0.3;
     return 1;
   };
 

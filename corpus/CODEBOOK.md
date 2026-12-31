@@ -96,6 +96,7 @@ Give every point one main code: **what changes, or what the sentence exists to t
 - A siege or war beginning is `disaster`; one battle in it is `fight`.
 - A public challenge is `bargain` if there are stakes, `threaten` if it is meant to frighten, and otherwise `undertake`.
 - Testing whether someone is sincere is `deceive` if they don't know they are being tested, and otherwise `bargain`.
+- A natural warning sign, such as birds falling silent before a quake, is `find.evidence`. An offer that gets no answer is still `bargain`. Controlling someone's mind is `deceive`.
 - Being shunned by a community is `punish`. Turning oneself in is `tell.confess`.
 
 ## Whole plot

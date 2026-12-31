@@ -80,36 +80,5 @@
 "secretTexts": {
   "murder": ["that {B} killed {V}"],
   "imposter": ["that {A} took the name of someone who died"]
-},
-"moves": [
-  {"id":"open_small","text":["{A} starts with the weather.","{A} asks {B} how the day has been, and does not listen to the answer."],"next":{"ask":2,"deflect":1,"accuse":1,"joke":1.5,"flatter":1}},
-  {"id":"ask","text":["{A} asks {B} a direct question.","{A} asks where {B} was last night."],"next":{"answer":2,"deflect":2,"lie":1.5,"silence":1.2,"counter":1.5}},
-  {"id":"answer","text":["{A} answers honestly.","{A} answers, and leaves one thing out."],"next":{"press":1.5,"thank":1,"ask":1.5,"accuse":1}},
-  {"id":"deflect","text":["{A} changes the subject.","{A} answers a different question."],"next":{"press":2.5,"joke":1,"silence":1,"accuse":1.5}},
-  {"id":"counter","text":["{A} asks why {B} wants to know.","{A} answers with a question."],"next":{"press":1.5,"answer":1.5,"threaten":0.8,"laugh":1}},
-  {"id":"press","text":["{A} will not let it go.","{A} asks again, more quietly."],"next":{"reveal":3,"lie":1.5,"anger":1.8,"silence":1.5,"leave":0.8}},
-  {"id":"lie","text":["{A} lies smoothly.","{A} tells a lie with one true detail in it."],"next":{"believe":1.5,"doubt":2,"thank":0.8}},
-  {"id":"believe","text":["{A} believes it.","{A} nods, relieved."],"next":{"thank":1.5,"flatter":1,"plan":1.5}},
-  {"id":"doubt","text":["{A} says nothing, but does not believe it.","{A} repeats the last few words back to {B}."],"next":{"press":2,"accuse":1.5,"leave":1}},
-  {"id":"accuse","text":["{A} accuses {B} outright.","{A} says what everyone else has been thinking about {B}."],"next":{"deny":2.5,"reveal":1.5,"anger":1.5,"laugh":1}},
-  {"id":"deny","text":["{A} denies it.","{A} denies it too quickly."],"next":{"doubt":2,"believe":1,"press":1.5}},
-  {"id":"anger","text":["{A} raises a hand, and lowers it again.","{A} tells {B} never to mention it again."],"next":{"apologise":1.5,"threaten":1.5,"leave":1.5,"silence":1}},
-  {"id":"threaten","text":["{A} describes what will happen if {B} goes on.","{A} mentions {B}'s family, in passing."],"next":{"laugh":1,"bargain":2,"silence":1.5,"leave":1.2}},
-  {"id":"bargain","text":["{A} offers a trade.","{A} asks what it would take."],"next":{"agree":2,"refuse":2,"laugh":0.8}},
-  {"id":"agree","text":["{A} agrees, with one condition.","{A} agrees."],"next":{"plan":2,"thank":1.5}},
-  {"id":"refuse","text":["{A} refuses.","{A} says no, and seems surprised to have said it."],"next":{"threaten":1.5,"leave":1.5,"press":1}},
-  {"id":"plan","text":["{A} suggests what they should do next.","{A} lowers a voice that was already low, and explains."],"next":{"agree":1.8,"doubt":1.5,"joke":1}},
-  {"id":"joke","text":["{A} makes a joke.","{A} says something funny at the wrong moment."],"next":{"laugh":2.5,"silence":1.5,"anger":0.8}},
-  {"id":"laugh","text":["{A} laughs.","{A} laughs, not kindly."],"next":{"ask":1,"joke":1,"reveal":1.2,"anger":0.8,"leave":0.8}},
-  {"id":"flatter","text":["{A} praises {B}, a little too much.","{A} admires something of {B}'s."],"next":{"thank":1.5,"doubt":1.5,"ask":1.2}},
-  {"id":"thank","text":["{A} thanks {B}.","{A} thanks {B}, and means it."],"next":{"leave":1.5,"reveal":1.2,"joke":1}},
-  {"id":"silence","text":["{A} says nothing.","{A} looks out at the dark for a while."],"next":{"reveal":2,"press":1.5,"leave":1.5,"apologise":1}},
-  {"id":"apologise","text":["{A} apologises.","{A} begins to apologise and stops halfway."],"next":{"forgive":2,"refuse":1,"silence":1}},
-  {"id":"forgive","text":["{A} forgives {B}.","{A} says that it does not matter now."],"next":{"thank":1.5,"reveal":1,"plan":1}},
-  {"id":"reveal","reveals":true,"text":["{A} tells {B} {S}."],"next":{"silence":2,"anger":1,"ask":1.5,"forgive":1}},
-  {"id":"leave","text":["{A} leaves before it can go any further.","{A} stands up. The conversation is over."],"next":{}}
-],
-"warmMoves": ["joke","flatter","thank","forgive","believe","agree"],
-"hostileMoves": ["accuse","threaten","anger","doubt"],
-"moveStarts": {"open_small":2,"ask":2,"accuse":1,"flatter":0.8,"joke":0.8,"silence":0.6,"bargain":0.6}
+}
 }
