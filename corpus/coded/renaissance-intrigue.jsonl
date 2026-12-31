@@ -1,0 +1,4 @@
+{"id":"renaissance-intrigue-05","codes":["death+arrive","accuse","tell.explain","kill","kill+sacrifice","bond","find.truth+tell.explain","hide+love.declare","love.declare","gain+tell.confess"],"ending":"win","twist":"enemy"}
+{"id":"renaissance-intrigue-10","codes":["find.truth","bargain+betray","obstacle","deceive","find.truth+threaten","bargain","fight+death","refuse+ritual","threaten","gain"],"ending":"win.cost","twist":"none"}
+{"id":"renaissance-intrigue-15","codes":["undertake","deceive","steal","mistake","plan","persuade","persuade","bargain","punish","punish"],"ending":"win.cost","twist":"none"}
+{"id":"renaissance-intrigue-20","codes":["disguise","find.truth+teach","persuade","tell.confess","disbelieve+fight","find.truth","tell.explain","fight+betray","kill","gain"],"ending":"better","twist":"ally"}

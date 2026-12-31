@@ -1,0 +1,4 @@
+{"id":"drug-trade-story-05","codes":["persuade","undertake+gain","threaten+refuse","threaten","find.evidence","deceive+persuade","refuse+expose","undertake","punish","punish+settle"],"ending":"mixed","twist":"none"}
+{"id":"drug-trade-story-10","codes":["find.thing","overhear","threaten+undertake","find.evidence+mistake","tell.explain","attempt.fail+hide","find.truth","expose+deceive","fight","leave+quarrel"],"ending":"lose","twist":"none"}
+{"id":"drug-trade-story-15","codes":["undertake","obstacle","find.evidence","tell.explain","threaten","find.truth","death.found","resolve","expose","tell.confess"],"ending":"lose","twist":"none"}
+{"id":"drug-trade-story-20","codes":["find.truth+steal","disbelieve","uprising","threaten+destroy","uprising","uprising","fight+mistake","protect","quarrel","recover+arrive"],"ending":"win","twist":"none"}

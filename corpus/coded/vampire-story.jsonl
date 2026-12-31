@@ -1,0 +1,4 @@
+{"id":"vampire-story-05","codes":["arrive","teach","illness","tell.explain","refuse","plan","attempt.win+illness","attempt.win","transform","settle"],"ending":"reversal","twist":"none"}
+{"id":"vampire-story-10","codes":["obstacle","protect+tell.warn","vanish","tell.confess","undertake","find.person","capture","plan","kill","escape"],"ending":"win","twist":"none"}
+{"id":"vampire-story-15","codes":["bargain","find.evidence","tell.explain","tell.explain+bond","bond","deceive","kill+persuade","give","leave+punish","settle"],"ending":"win","twist":"none"}
+{"id":"vampire-story-20","codes":["bargain","omen","tell.explain","illness","interrupt","transform","find.truth","destroy","death","recover+loss"],"ending":"win.cost","twist":"none"}
