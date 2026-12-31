@@ -1,0 +1,4 @@
+{"id":"animal-rescue-05","codes":["find.truth","bargain","refuse","find.evidence","disaster","give","betray","deceive","escape","settle+give"],"ending":"win","twist":"none"}
+{"id":"animal-rescue-10","codes":["find.thing","tell.confess","death.found","threaten","steal+protect","fight","escape","protect+expose","punish","recover"],"ending":"win.cost","twist":"none"}
+{"id":"animal-rescue-15","codes":["kill+capture","threaten","persuade","bargain","protect","find.truth","protect","quarrel","give","gain+deceive"],"ending":"win","twist":"none"}
+{"id":"animal-rescue-20","codes":["bond","hide","hide","loss+travel","refuse","attempt.fail","bond","institution","refuse","steal+punish","reconcile"],"ending":"win.cost","twist":"none"}

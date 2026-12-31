@@ -1,0 +1,4 @@
+{"id":"blizzard-05","codes":["everyday+obstacle","disaster","destroy","persuade","undertake","attempt.fail","sacrifice","attempt.win","find.person+death.found"],"ending":"win.cost","twist":"none"}
+{"id":"blizzard-10","codes":["travel+obstacle","find.evidence","tell.warn","find.truth","contact","travel","attempt.fail","protect","find.person","recover+settle"],"ending":"win","twist":"none"}
+{"id":"blizzard-15","codes":["disaster","protect+give","recover","tell.warn","protect","death.found","obstacle+give","attempt.win","punish+give"],"ending":"win.cost","twist":"none"}
+{"id":"blizzard-20","codes":["disaster","escape","plan","betray+hide","illness","undertake","death","resolve","arrive","deceive"],"ending":"win.cost","twist":"none"}

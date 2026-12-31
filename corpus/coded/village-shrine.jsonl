@@ -1,0 +1,4 @@
+{"id":"village-shrine-05","codes":["steal","deceive","give+deceive","find.truth","birth+bargain","sacrifice","obstacle","tell.confess","reconcile","ritual"],"ending":"better","twist":"none"}
+{"id":"village-shrine-10","codes":["institution","attempt.fail+illness","recover+tell.explain","attempt.win","disaster","illness","find.truth","hide","death","make"],"ending":"mixed","twist":"none"}
+{"id":"village-shrine-15","codes":["arrive","everyday","illness+persuade","undertake","find.evidence","find.truth","tell.explain","death","tell.explain+reconcile","settle"],"ending":"better","twist":"none"}
+{"id":"village-shrine-20","codes":["steal","disguise","find.evidence","illness","attempt.fail","tell.confess","tell.confess","tell.explain","teach","death+ritual"],"ending":"better","twist":"fake"}
