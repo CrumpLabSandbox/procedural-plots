@@ -47,7 +47,7 @@ export function writeBrief(film, plot, address) {
   if (film.warnings.length) add(...film.warnings.map(w => `- ${w}`));
 
   add('## The look', '',
-    `- **Medium: ${film.medium.label}.** ${film.medium.say} How to make it: ${film.medium.how}${film.medium.tested ? '' : ' This medium hasn\'t been tried in this project yet, so make one test frame before planning around it.'}`,
+    `- **Medium: ${film.medium.label}.** ${film.medium.say} How to make it: ${film.medium.how}${film.medium.tested ? ` A working method is in the project at cinema/recipes/${film.medium.id}.js, tried on the test scene in cinema/tests/. Start from it.` : ' This medium hasn\'t been tried in this project yet, so make one test frame before planning around it.'}`,
     `- **In the tradition of: ${film.tradition.label}** (${film.tradition.from}). ${film.tradition.say} ${film.tradition.why}`,
     `- **Picture: ${film.shape.label}**, ${width} × ${height} pixels at 24 frames a second.${film.shape.say ? ` ${film.shape.say}` : ''}`,
     `- **Palette: ${film.palette.label}.** ${film.palette.colours.join(' ')}. The first is the ground and the last is the accent.${mono ? ' This medium works in one colour: use the ground for the paper, the darkest colour for the marks, and the accent once or twice at most.' : ''}`,

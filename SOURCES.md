@@ -17,6 +17,6 @@ Every bank in `data/` was written for this project, except the ones listed here.
 
 **The designs.** Ascent, Threads and Paper Theatre in `designs/` load [three.js](https://threejs.org/) 0.160.0 from jsDelivr, under the [MIT licence](https://github.com/mrdoob/three.js/blob/r160/LICENSE). These, Title Sequence and the site itself load typefaces from [Google Fonts](https://fonts.google.com/). The pictures are made by the code in `designs/` and `js/ink.js`.
 
-**The film.** The narration in `movie/` is made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open speech model under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) licence, run locally. It is a synthetic voice. The drawings and music are made by the code in `movie/`.
+**The film.** The narration in `movie/` is made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), an open speech model under the [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) licence, run locally. It is a synthetic voice. The drawings and music are made by the code in `movie/`. The line in the test clips in `cinema/tests/` is made with the same voice, their background sound is generated noise, and their pictures are drawn by the code in `cinema/recipes/`.
 
 **Real people in the corpus.** The outlines in `corpus/outlines/biographical-fiction.jsonl` are fiction about real historical people, all of them long dead. They mix remembered facts with invented scenes and minor characters, and nothing in them was checked against sources.

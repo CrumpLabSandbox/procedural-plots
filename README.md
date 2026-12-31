@@ -27,6 +27,7 @@ node tests/print.js myseed 3 long  # print three long plots
 - `index.html`, `js/ink.js`, `css/ink.css`: the site, which tells each plot as ink in water.
 - `script.html`, `js/script.js`, `css/script.css`: the same plot laid out as a film script.
 - `film.html`, `js/film.js`, `css/film.css`: how the plot would be filmed, and its brief.
+- `cinema/`: a working method for each medium in `recipes/`, and the test scene with its clips in `tests/`.
 - `js/shell.js`, `js/studio.js`, `js/parts.js`, `js/map.js`, `css/shell.css`: the menus, settings and plot text.
 - `banks.html`, `js/banks.js`, `css/banks.css`: the bank browser.
 - `designs/`: four other designs for the site, with a page to compare them.
