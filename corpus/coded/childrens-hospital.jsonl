@@ -1,0 +1,4 @@
+{"id":"childrens-hospital-05","codes":["disaster+obstacle","institution","deceive+sacrifice","disaster+protect","recruit","protect","illness","find.truth+sacrifice","recover+bond","gain"],"ending":"win.cost","twist":"none"}
+{"id":"childrens-hospital-10","codes":["everyday","other: a patient marks her doctor down","disbelieve","tell.explain","disbelieve","tell.warn","deceive","find.truth","punish","recover+gain"],"ending":"win","twist":"none"}
+{"id":"childrens-hospital-15","codes":["tell.explain","refuse","steal+recruit","interrupt+recruit","arrive","illness","arrive+protect","recover+bond","punish+give","death"],"ending":"win","twist":"none"}
+{"id":"childrens-hospital-20","codes":["illness","persuade","persuade","find.evidence","make","accuse","illness+refuse","recover","reconcile","gain+make"],"ending":"win","twist":"rule"}

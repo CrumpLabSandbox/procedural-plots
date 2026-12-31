@@ -1,0 +1,4 @@
+{"id":"cold-case-retrial-05","codes":["death.found","punish","undertake","find.truth","death.found","bargain","find.evidence","find.truth","tell.confess","gain+make"],"ending":"win","twist":"culprit"}
+{"id":"cold-case-retrial-10","codes":["institution","obstacle","persuade+institution","attempt.fail","find.evidence","find.truth","tell.explain","obstacle","persuade+institution","death.found","death"],"ending":"mixed","twist":"other: the client's memories are of a different, unknown victim"}
+{"id":"cold-case-retrial-15","codes":["punish+institution","institution","tell.explain","confront","find.truth","institution","refuse","gain+ritual","death+escape","undertake+loss"],"ending":"win.cost","twist":"culprit"}
+{"id":"cold-case-retrial-20","codes":["punish","make+undertake","attempt.win","accuse","institution","obstacle+make","find.evidence","tell.confess","punish","give"],"ending":"win","twist":"culprit"}
