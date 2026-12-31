@@ -1,0 +1,4 @@
+{"id":"auction-catalogue-05","codes":["undertake","tell.explain","gain","quarrel","tell.confess","protect","tell.confess","hide","refuse+tell.confess","reconcile","give"],"ending":"better","twist":"none"}
+{"id":"auction-catalogue-10","codes":["undertake","find.evidence","tell.explain","find.truth","tell.explain","persuade","persuade","expose","gain","punish","give"],"ending":"win.cost","twist":"none"}
+{"id":"auction-catalogue-15","codes":["find.evidence","omen","persuade","refuse+give","transform","transform","find.truth","tell.explain","destroy","return.dead","hide"],"ending":"reversal","twist":"other: the dolls are children kept from growing up"}
+{"id":"auction-catalogue-20","codes":["institution","tell.explain","recruit","find.evidence","transform","find.evidence","hide","confront","sacrifice","punish","find.evidence"],"ending":"better","twist":"alive"}

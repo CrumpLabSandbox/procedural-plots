@@ -1,0 +1,4 @@
+{"id":"devils-bargain-05","codes":["bargain","bargain","recover","find.evidence","accuse","tell.explain","refuse+bargain","tell.confess","sacrifice","death","settle"],"ending":"better","twist":"rule"}
+{"id":"devils-bargain-10","codes":["find.thing","bargain","gain","illness","give","recover","capture","institution","destroy","attempt.win","omen"],"ending":"win.cost","twist":"none"}
+{"id":"devils-bargain-15","codes":["bargain","bargain","unrestrained","tell.explain","tell.explain","tell.explain","find.thing","attempt.win","ritual","loss","settle"],"ending":"win.cost","twist":"none"}
+{"id":"devils-bargain-20","codes":["bargain","mistake","gain","death","illness","tell.explain","bargain","bargain+destroy","loss","death","settle"],"ending":"win.cost","twist":"rule"}

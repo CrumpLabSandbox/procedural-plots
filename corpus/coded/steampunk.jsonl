@@ -1,0 +1,4 @@
+{"id":"steampunk-05","codes":["travel","find.truth","tell.confess","obstacle","attempt.win","tell.explain","travel","protect+sacrifice","death+sacrifice","escape"],"ending":"win.cost","twist":"none"}
+{"id":"steampunk-10","codes":["make","bargain+institution","destroy","teach","make","find.truth+obstacle","capture+threaten","arrive","bargain+punish","arrive+find.thing"],"ending":"win","twist":"none"}
+{"id":"steampunk-15","codes":["illness+recruit","make","deceive","persuade","tell.explain","death.found","institution","expose","punish","settle"],"ending":"win","twist":"ally"}
+{"id":"steampunk-20","codes":["everyday","find.evidence","tell.explain","hide","persuade","refuse","expose","punish","protect","leave+return.dead"],"ending":"win.cost","twist":"rule"}

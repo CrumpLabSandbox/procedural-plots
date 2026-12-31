@@ -1,0 +1,4 @@
+{"id":"relic-story-05","codes":["tell.explain","tell.warn","overhear+betray","arrive","make","deceive","steal+interrupt","recruit","mistake","hide","settle"],"ending":"win","twist":"none"}
+{"id":"relic-story-10","codes":["undertake","bond","omen","persuade","interrupt","persuade","bond","leave","tell.explain","find.thing+grieve"],"ending":"better","twist":"none"}
+{"id":"relic-story-15","codes":["find.evidence","tell.explain","bargain","ritual","omen","give","punish","expose","institution","travel","ritual"],"ending":"win","twist":"none"}
+{"id":"relic-story-20","codes":["travel","capture","persuade","bargain","refuse+teach","settle","steal+give","give","omen","arrive"],"ending":"win","twist":"none"}
