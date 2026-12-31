@@ -1,0 +1,4 @@
+{"id":"instrument-maker-05","codes":["threaten","attempt.fail","find.thing","make","attempt.win","grieve","resolve+threaten","give","recover+bond","gain+travel"],"ending":"win","twist":"none"}
+{"id":"instrument-maker-10","codes":["institution","recruit","make","obstacle+make","protect","obstacle","find.evidence","protect","birth+sacrifice","make"],"ending":"win.cost","twist":"enemy"}
+{"id":"instrument-maker-15","codes":["institution+hide","arrive+persuade","refuse+undertake","make+hide","plan","mistake","persuade","give","punish+death","teach"],"ending":"mixed","twist":"none"}
+{"id":"instrument-maker-20","codes":["sacrifice","attempt.fail+steal","loss","persuade","give","disaster+death","arrive","illness+bond","death+give","teach+make"],"ending":"win.cost","twist":"none"}

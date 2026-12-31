@@ -1,0 +1,4 @@
+{"id":"dead-drop-mystery-05","codes":["find.evidence","death.found","tell.explain","find.evidence","find.truth","find.person","tell.explain","find.truth","punish","punish+give"],"ending":"win","twist":"culprit"}
+{"id":"dead-drop-mystery-10","codes":["find.evidence","find.evidence","hide","search+persuade","tell.explain","confront","find.truth","deceive+capture","escape","escape"],"ending":"win.cost","twist":"known"}
+{"id":"dead-drop-mystery-15","codes":["find.evidence","find.evidence","find.evidence","disguise+attempt.fail","tell.confess","find.truth","steal+deceive","persuade","gain","settle"],"ending":"win","twist":"none"}
+{"id":"dead-drop-mystery-20","codes":["find.evidence","find.truth","find.thing","deceive+capture","find.evidence","tell.confess","tell.confess","expose","punish","undertake"],"ending":"win.cost","twist":"ally"}

@@ -1,0 +1,4 @@
+{"id":"last-of-the-titans-05","codes":["find.evidence","tell.confess+find.person","everyday","overhear","arrive+threaten","persuade","institution","settle","punish+settle"],"ending":"win.cost","twist":"none"}
+{"id":"last-of-the-titans-10","codes":["hide+transform","undertake","tell.explain","find.truth","deceive","mistake","protect","kill","tell.explain","grieve+institution"],"ending":"win.cost","twist":"self"}
+{"id":"last-of-the-titans-15","codes":["find.person+death.found","birth","threaten","threaten","teach","persuade","attempt.win","fight","protect","reconcile"],"ending":"win","twist":"none"}
+{"id":"last-of-the-titans-20","codes":["find.person","tell.explain","tell.explain+bond","tell.explain","find.truth","confront+tell.confess","persuade+refuse","reconcile","death","settle"],"ending":"better","twist":"culprit"}

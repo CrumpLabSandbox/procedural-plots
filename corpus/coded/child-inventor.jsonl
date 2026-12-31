@@ -1,0 +1,4 @@
+{"id":"child-inventor-05","codes":["make","attempt.win","gain","bargain","persuade","refuse","deceive","leave+loss","make","gain+recruit"],"ending":"win","twist":"none"}
+{"id":"child-inventor-10","codes":["make","gain","threaten","obstacle","find.evidence+obstacle","attempt.fail+attempt.win","accuse","tell.confess","punish+teach","settle"],"ending":"better","twist":"none"}
+{"id":"child-inventor-15","codes":["make","steal","betray","tell.explain","obstacle","find.thing","persuade","refuse","attempt.win+institution","gain"],"ending":"win","twist":"none"}
+{"id":"child-inventor-20","codes":["hide+make","bargain","gain","deceive","tell.explain","make","deceive+attempt.fail","attempt.win","other: a child happily takes a toy to pieces","expose+gain"],"ending":"win","twist":"plan"}
