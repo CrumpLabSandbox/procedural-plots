@@ -1,0 +1,4 @@
+{"id":"deathbed-reflection-05","codes":["quarrel","tell.confess","persuade","accuse","accuse","search","apologise","refuse+death","tell.explain","destroy+make"],"ending":"better","twist":"culprit"}
+{"id":"deathbed-reflection-10","codes":["illness+punish","arrive","persuade","tell.confess","tell.confess","hide","leave","tell.confess","refuse+persuade","tell.explain+death","ritual"],"ending":"better","twist":"self"}
+{"id":"deathbed-reflection-15","codes":["illness","arrive","attempt.win","tell.confess","resolve","bond","bond","overhear+hide","death+deceive","expose+punish"],"ending":"win","twist":"none"}
+{"id":"deathbed-reflection-20","codes":["resolve","ritual","persuade","undertake","obstacle","deceive","everyday","tell.explain","find.truth+resolve","death"],"ending":"better","twist":"none"}

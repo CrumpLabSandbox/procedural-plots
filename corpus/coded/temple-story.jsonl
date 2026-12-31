@@ -1,0 +1,4 @@
+{"id":"temple-story-05","codes":["institution","illness+undertake","tell.explain","persuade+capture","bargain","make+hide","find.truth","escape","find.truth+attempt.fail","ritual"],"ending":"win","twist":"none"}
+{"id":"temple-story-10","codes":["find.truth","hide","find.truth","find.truth","find.thing","undertake","bargain","attempt.win","institution","ritual+resolve"],"ending":"win","twist":"none"}
+{"id":"temple-story-15","codes":["arrive","recruit","tell.warn","accuse","leave","find.truth","find.person","apologise+give","obstacle","settle"],"ending":"win","twist":"nothing"}
+{"id":"temple-story-20","codes":["persuade","tell.warn","tell.explain","persuade+refuse","resolve","arrive","tell.explain","resolve","tell.confess","expose+gain"],"ending":"better","twist":"known"}
