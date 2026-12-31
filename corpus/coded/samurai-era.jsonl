@@ -1,0 +1,4 @@
+{"id": "samurai-era-05", "codes": ["kill+institution", "illness", "undertake", "search", "teach", "find.person", "persuade", "refuse", "deceive", "settle"], "ending": "better", "twist": "none"}
+{"id": "samurai-era-10", "codes": ["find.evidence", "accuse", "find.truth", "tell.confess", "persuade+deceive", "loss", "fight", "gain", "refuse"], "ending": "win", "twist": "none"}
+{"id": "samurai-era-15", "codes": ["punish", "find.truth", "steal", "find.evidence+bargain", "deceive+capture", "tell.explain", "deceive", "give", "death+gain", "refuse+settle"], "ending": "better", "twist": "motive"}
+{"id": "samurai-era-20", "codes": ["undertake", "teach", "fight", "fight", "protect", "kill", "gain", "illness+protect", "leave", "arrive+settle"], "ending": "better", "twist": "none"}

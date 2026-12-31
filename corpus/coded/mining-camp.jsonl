@@ -1,0 +1,4 @@
+{"id": "mining-camp-05", "codes": ["gain", "obstacle", "institution", "make", "fight+bargain", "gain", "threaten+bargain", "bargain", "protect", "loss+leave"], "ending": "mixed", "twist": "none"}
+{"id": "mining-camp-10", "codes": ["institution", "deceive", "refuse", "find.truth", "deceive", "tell.explain", "tell.explain", "institution+leave", "loss"], "ending": "win", "twist": "none"}
+{"id": "mining-camp-15", "codes": ["find.evidence", "hide", "find.evidence", "find.truth", "tell.confess", "refuse", "persuade", "escape", "disaster+death", "make"], "ending": "win.cost", "twist": "none"}
+{"id": "mining-camp-20", "codes": ["institution", "omen+refuse", "disbelieve+omen", "deceive", "hide", "find.truth+bargain", "deceive", "omen", "protect+disaster", "gain"], "ending": "win", "twist": "rule"}

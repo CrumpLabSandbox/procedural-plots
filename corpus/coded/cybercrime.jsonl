@@ -1,0 +1,4 @@
+{"id": "cybercrime-05", "codes": ["threaten", "find.evidence", "steal+hide", "find.truth", "threaten", "tell.confess", "persuade+plan", "attempt.win", "punish", "punish"], "ending": "win.cost", "twist": "motive"}
+{"id": "cybercrime-10", "codes": ["make", "recruit", "gain+deceive", "loss+death", "find.evidence", "plan+tell.explain", "expose", "destroy", "expose+illness"], "ending": "mixed", "twist": "none"}
+{"id": "cybercrime-15", "codes": ["find.truth", "tell.explain", "bond+hide", "threaten+overhear", "find.evidence+search", "tell.warn", "protect", "punish+expose", "bargain"], "ending": "win", "twist": "none"}
+{"id": "cybercrime-20", "codes": ["steal", "find.evidence", "recruit+disguise", "tell.explain", "tell.confess", "bargain", "find.truth", "give+deceive", "fight", "reconcile"], "ending": "better", "twist": "identity"}

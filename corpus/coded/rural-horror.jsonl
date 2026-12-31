@@ -1,0 +1,4 @@
+{"id": "rural-horror-05", "codes": ["death.found", "find.evidence", "deceive", "find.evidence", "tell.explain", "find.truth", "threaten+protect", "escape", "find.truth"], "ending": "reversal", "twist": "identity"}
+{"id": "rural-horror-10", "codes": ["loss", "overhear", "attempt.win", "illness", "death+hide", "deceive", "find.evidence+destroy", "capture", "destroy+death", "find.thing"], "ending": "lose", "twist": "none"}
+{"id": "rural-horror-15", "codes": ["bargain", "tell.warn", "gain", "find.evidence", "find.evidence", "tell.confess", "find.truth", "tell.confess", "persuade", "resolve"], "ending": "lose", "twist": "rule"}
+{"id": "rural-horror-20", "codes": ["bargain", "omen", "omen", "find.evidence", "omen", "attempt.fail", "arrive+threaten", "kill", "find.truth+protect", "leave"], "ending": "mixed", "twist": "other: the livestock understood their fate all along"}

@@ -1,0 +1,4 @@
+{"id": "last-stand-05", "codes": ["institution", "institution", "tell.explain", "protect", "arrive", "fight", "attempt.fail", "destroy", "kill", "destroy+death", "protect+leave"], "ending": "win.cost", "twist": "none"}
+{"id": "last-stand-10", "codes": ["loss", "refuse", "undertake", "refuse", "ritual", "obstacle", "bargain", "protect+kill", "destroy", "death", "escape+settle"], "ending": "win.cost", "twist": "none"}
+{"id": "last-stand-15", "codes": ["leave", "tell.explain", "plan", "tell.explain", "fight", "mistake", "fight+death", "bargain", "fight", "leave", "ritual+punish"], "ending": "win.cost", "twist": "none"}
+{"id": "last-stand-20", "codes": ["everyday", "fight", "mistake", "illness", "contact", "bond+tell.explain", "find.truth", "institution", "refuse+destroy", "give+recover", "protect"], "ending": "better", "twist": "turned"}

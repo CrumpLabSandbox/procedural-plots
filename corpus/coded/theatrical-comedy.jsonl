@@ -1,0 +1,4 @@
+{"id": "theatrical-comedy-05", "codes": ["institution", "resolve", "attempt.win", "plan", "persuade", "mistake", "disguise", "accident+unrestrained", "give", "institution"], "ending": "win", "twist": "none"}
+{"id": "theatrical-comedy-10", "codes": ["bargain", "refuse", "bargain+make", "persuade", "deceive", "mistake", "interrupt", "persuade", "institution", "love.declare", "love.declare+give"], "ending": "win", "twist": "none"}
+{"id": "theatrical-comedy-15", "codes": ["institution", "deceive+recruit", "make", "persuade", "deceive+destroy", "quarrel", "arrive+quarrel", "gain+mistake", "find.truth", "reconcile"], "ending": "win", "twist": "other: the invented past proves real"}
+{"id": "theatrical-comedy-20", "codes": ["other: spends shared money on himself", "interrupt", "accident", "accident", "deceive", "ritual", "apologise", "quarrel", "protect+accident", "punish", "reconcile+settle"], "ending": "better", "twist": "none"}

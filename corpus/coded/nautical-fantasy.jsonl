@@ -1,0 +1,4 @@
+{"id": "nautical-fantasy-05", "codes": ["omen", "find.person", "tell.explain", "undertake", "refuse", "steal", "obstacle", "sacrifice", "return.dead", "settle"], "ending": "win", "twist": "none"}
+{"id": "nautical-fantasy-10", "codes": ["persuade", "refuse", "institution", "persuade", "hide", "find.evidence", "expose", "expose", "institution", "leave", "loss"], "ending": "win", "twist": "identity"}
+{"id": "nautical-fantasy-15", "codes": ["capture", "tell.explain", "find.truth", "make+undertake", "attempt.win+persuade", "bargain", "search", "attempt.win", "arrive+loss", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "nautical-fantasy-20", "codes": ["omen", "contact+tell.warn", "accident+hide", "disaster", "arrive+omen", "find.truth", "obstacle", "make", "transform", "find.person", "leave"], "ending": "win", "twist": "none"}

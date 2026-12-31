@@ -1,0 +1,4 @@
+{"id": "prisoner-escape-05", "codes": ["arrive", "tell.explain", "plan", "bargain", "escape", "obstacle", "sacrifice", "arrive", "illness", "arrive+escape"], "ending": "win.cost", "twist": "none"}
+{"id": "prisoner-escape-10", "codes": ["arrive", "bargain", "find.truth", "tell.explain", "find.truth", "plan", "attempt.win", "tell.confess", "sacrifice", "arrive"], "ending": "win", "twist": "rule"}
+{"id": "prisoner-escape-15", "codes": ["bargain", "gain+bargain", "plan", "interrupt+give", "tell.confess", "mistake", "escape+protect", "fight", "death", "deceive"], "ending": "win.cost", "twist": "enemy"}
+{"id": "prisoner-escape-20", "codes": ["everyday", "find.evidence", "find.person", "tell.explain", "confront", "deceive", "escape", "accident", "protect+tell.explain", "protect", "deceive+leave"], "ending": "win", "twist": "identity"}

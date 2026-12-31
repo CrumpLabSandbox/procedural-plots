@@ -1,0 +1,4 @@
+{"id": "con-comedy-05", "codes": ["loss+deceive", "mistake", "deceive", "deceive", "bargain", "recruit", "attempt.win", "tell.confess", "tell.confess", "punish+gain"], "ending": "reversal", "twist": "turned"}
+{"id": "con-comedy-10", "codes": ["loss", "disguise", "deceive", "hide", "attempt.win", "deceive", "bargain", "steal", "attempt.win+accident", "hide", "gain+bargain"], "ending": "win", "twist": "none"}
+{"id": "con-comedy-15", "codes": ["accident", "disguise", "attempt.win+gain", "persuade", "bond", "bond", "refuse", "interrupt", "bargain", "expose", "loss+settle"], "ending": "better", "twist": "none"}
+{"id": "con-comedy-20", "codes": ["tell.confess", "recruit", "deceive", "mistake", "gain", "deceive+find.truth", "fight", "tell.explain", "expose", "gain+loss", "settle"], "ending": "better", "twist": "identity"}

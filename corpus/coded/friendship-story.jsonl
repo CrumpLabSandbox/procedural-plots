@@ -1,0 +1,4 @@
+{"id": "friendship-story-05", "codes": ["overhear", "illness+accuse", "deceive", "loss+leave", "bond", "overhear", "quarrel", "expose", "quarrel+tell.confess", "refuse"], "ending": "lose", "twist": "none"}
+{"id": "friendship-story-10", "codes": ["travel", "tell.explain", "persuade", "hide", "obstacle", "obstacle+bond", "tell.confess+reconcile", "persuade", "arrive", "death+teach"], "ending": "better", "twist": "none"}
+{"id": "friendship-story-15", "codes": ["bond", "quarrel", "tell.explain", "find.truth", "hide", "steal+persuade", "sacrifice", "punish", "betray", "give", "settle"], "ending": "better", "twist": "fake"}
+{"id": "friendship-story-20", "codes": ["bargain", "birth", "everyday", "refuse", "find.truth+quarrel", "quarrel", "illness", "leave", "love.declare+hide", "arrive+bond", "bargain"], "ending": "win", "twist": "none"}

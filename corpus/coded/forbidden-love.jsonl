@@ -1,0 +1,4 @@
+{"id": "forbidden-love-05", "codes": ["death+recruit", "bond", "attempt.fail", "accuse", "institution", "love.declare", "refuse", "attempt.win", "settle", "settle"], "ending": "mixed", "twist": "none"}
+{"id": "forbidden-love-10", "codes": ["love.declare", "obstacle", "hide", "everyday", "find.evidence", "obstacle", "tell.confess", "find.truth", "punish+gain", "reconcile"], "ending": "win.cost", "twist": "plan"}
+{"id": "forbidden-love-15", "codes": ["bond", "recruit", "bond", "interrupt+punish", "confront", "tell.confess", "love.declare+recruit", "expose", "disguise", "leave+gain"], "ending": "win", "twist": "none"}
+{"id": "forbidden-love-20", "codes": ["everyday", "love.declare", "resolve", "tell.warn", "leave", "leave", "find.person", "bond", "leave", "gain+ritual"], "ending": "win", "twist": "none"}

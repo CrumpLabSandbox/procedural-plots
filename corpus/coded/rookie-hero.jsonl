@@ -1,0 +1,4 @@
+{"id": "rookie-hero-05", "codes": ["find.thing", "tell.confess", "tell.warn+teach", "deceive", "give+hide", "mistake", "tell.confess", "disaster", "undertake+obstacle", "attempt.win+sacrifice", "find.truth+loss"], "ending": "win", "twist": "rule"}
+{"id": "rookie-hero-10", "codes": ["transform", "plan", "attempt.win", "attempt.fail", "undertake", "bond", "capture", "undertake", "attempt.win", "attempt.fail", "gain+recruit"], "ending": "win", "twist": "none"}
+{"id": "rookie-hero-15", "codes": ["transform", "tell.warn", "uprising+fight", "fight", "bargain", "bargain", "obstacle", "protect+accident", "sacrifice", "attempt.win", "gain+transform"], "ending": "win.cost", "twist": "none"}
+{"id": "rookie-hero-20", "codes": ["illness+give", "transform", "accident", "deceive", "obstacle", "find.truth", "tell.confess", "tell.confess", "refuse", "uprising+attempt.win", "leave"], "ending": "win", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "military-academy-05", "codes": ["disguise", "bargain", "tell.confess", "hide", "accuse", "protect+deceive", "find.truth", "escape+deceive", "interrupt+uprising", "persuade", "protect"], "ending": "win", "twist": "none"}
+{"id": "military-academy-10", "codes": ["bond", "tell.explain", "give", "uprising", "refuse+punish", "institution", "persuade", "refuse", "kill+betray", "gain+give", "hide"], "ending": "lose", "twist": "none"}
+{"id": "military-academy-15", "codes": ["arrive", "protect", "make", "institution", "bargain", "obstacle", "attempt.win", "refuse+steal", "steal+disaster", "illness+arrive", "teach+apologise"], "ending": "better", "twist": "none"}
+{"id": "military-academy-20", "codes": ["accuse", "gain", "find.evidence", "tell.warn", "tell.explain", "find.truth", "bargain", "attempt.fail", "protect", "tell.confess", "gain+steal"], "ending": "win", "twist": "culprit"}

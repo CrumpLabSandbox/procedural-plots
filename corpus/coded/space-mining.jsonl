@@ -1,0 +1,4 @@
+{"id": "space-mining-05", "codes": ["contact", "mistake", "find.evidence", "kill", "find.truth", "apologise+contact", "contact", "obstacle", "sacrifice", "escape+death"], "ending": "win.cost", "twist": "self"}
+{"id": "space-mining-10", "codes": ["bargain", "refuse", "accuse", "find.thing", "tell.explain", "tell.confess", "tell.confess", "hide", "deceive", "leave"], "ending": "win", "twist": "known"}
+{"id": "space-mining-15", "codes": ["everyday", "find.truth", "tell.confess", "find.truth", "hide", "bargain", "attempt.win+gain", "find.truth", "escape", "sacrifice"], "ending": "win.cost", "twist": "identity"}
+{"id": "space-mining-20", "codes": ["omen", "mistake", "find.evidence", "omen", "find.evidence", "tell.explain", "bargain", "death", "sacrifice+kill", "recover"], "ending": "win.cost", "twist": "rule"}
