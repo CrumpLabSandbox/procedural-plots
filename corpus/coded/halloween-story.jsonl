@@ -1,0 +1,4 @@
+{"id":"halloween-story-05","codes":["tell.warn","bargain","vanish+omen","omen","undertake","omen","find.person+refuse","sacrifice","escape+destroy","vanish+settle"],"ending":"win.cost","twist":"none"}
+{"id":"halloween-story-10","codes":["everyday","bargain","find.evidence+bargain","hide","accident","mistake","protect","mistake","tell.confess+expose","punish"],"ending":"better","twist":"none"}
+{"id":"halloween-story-15","codes":["arrive","find.evidence","tell.explain","find.evidence","bargain","tell.warn+persuade","find.truth","transform+find.person","find.truth","find.truth"],"ending":"reversal","twist":"identity"}
+{"id":"halloween-story-20","codes":["institution","refuse","omen","refuse+threaten","capture+omen","bargain","tell.confess+escape","sacrifice+escape","attempt.fail","punish+omen"],"ending":"lose","twist":"none"}

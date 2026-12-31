@@ -1,0 +1,4 @@
+{"id":"psychological-horror-05","codes":["love.declare","tell.warn","leave","omen","tell.explain","tell.explain","omen+threaten","travel","find.evidence","arrive+deceive","settle"],"ending":"lose","twist":"none"}
+{"id":"psychological-horror-10","codes":["vanish","omen","tell.explain","find.evidence","tell.explain","search","find.truth","tell.confess","tell.confess+find.evidence","unrestrained","omen"],"ending":"lose","twist":"self"}
+{"id":"psychological-horror-15","codes":["omen","disbelieve","attempt.win","tell.warn","illness","omen","find.truth","refuse","fight+protect","protect","omen+settle"],"ending":"better","twist":"none"}
+{"id":"psychological-horror-20","codes":["find.evidence","find.evidence","tell.explain+persuade","find.evidence","tell.explain+disbelieve","mistake","omen","tell.explain","find.evidence","threaten","escape+illness"],"ending":"lose","twist":"self"}

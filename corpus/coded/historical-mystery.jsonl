@@ -1,0 +1,4 @@
+{"id":"historical-mystery-05","codes":["death.found+institution","mistake+institution","find.evidence","tell.explain","find.evidence","find.truth","find.truth","tell.confess","obstacle","hide+deceive"],"ending":"win","twist":"identity"}
+{"id":"historical-mystery-10","codes":["kill+overhear","find.evidence","capture","search","find.evidence","find.evidence","overhear+deceive","find.truth","obstacle","expose+sacrifice","protect+punish"],"ending":"win.cost","twist":"culprit"}
+{"id":"historical-mystery-15","codes":["kill","obstacle","attempt.win","find.evidence","mistake+fight","tell.explain","find.truth","interrupt+find.truth","deceive+illness","expose"],"ending":"win","twist":"culprit"}
+{"id":"historical-mystery-20","codes":["death.found+arrive","institution","find.evidence","find.evidence","tell.explain","find.evidence","find.truth","deceive","confront","escape+death","gain+loss"],"ending":"reversal","twist":"identity"}

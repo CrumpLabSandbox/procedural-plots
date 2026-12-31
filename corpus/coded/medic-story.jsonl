@@ -1,0 +1,4 @@
+{"id":"medic-story-05","codes":["arrive","tell.warn","find.truth","refuse","recruit","steal+punish","expose+deceive","institution","recover","death+illness","give"],"ending":"win.cost","twist":"none"}
+{"id":"medic-story-10","codes":["everyday","disguise","protect","obstacle","protect","vanish+destroy","travel","recover","find.person","deceive","give"],"ending":"win","twist":"none"}
+{"id":"medic-story-15","codes":["everyday","capture","teach","refuse","illness","recruit+refuse","threaten","attempt.win+recover","give","resolve","bond"],"ending":"better","twist":"none"}
+{"id":"medic-story-20","codes":["undertake","bargain","illness+mistake","recover","disbelieve+punish","deceive","obstacle","sacrifice","recover+arrive","deceive","expose"],"ending":"reversal","twist":"none"}
