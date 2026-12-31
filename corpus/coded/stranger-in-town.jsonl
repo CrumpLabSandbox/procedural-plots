@@ -1,0 +1,4 @@
+{"id":"stranger-in-town-05","codes":["protect","tell.warn","tell.explain","hide","refuse","other: two sides keep a standoff","tell.confess","resolve","give","undertake","quarrel"],"ending":"open","twist":"identity"}
+{"id":"stranger-in-town-10","codes":["arrive","tell.explain","give","bond","make","institution","deceive","arrive+find.person","persuade","leave+loss","settle"],"ending":"mixed","twist":"none"}
+{"id":"stranger-in-town-15","codes":["illness+institution","arrive+gain","tell.explain","search","find.truth","institution+give","settle","recover+arrive","give","other: someone cannot answer a searching question","leave+settle"],"ending":"mixed","twist":"none"}
+{"id":"stranger-in-town-20","codes":["arrive","protect+mistake","teach","other: claims shared things as his own","steal","refuse","fight","fight","protect","arrive","refuse"],"ending":"open","twist":"none"}

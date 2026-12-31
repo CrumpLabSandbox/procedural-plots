@@ -1,0 +1,4 @@
+{"id":"chemical-spill-05","codes":["tell.warn","refuse","disaster","protect","protect","obstacle","attempt.win","protect","accuse+deceive","uprising","gain+illness"],"ending":"win.cost","twist":"none"}
+{"id":"chemical-spill-10","codes":["accident","disaster","protect+obstacle","tell.warn","tell.explain","undertake","hide+undertake","attempt.win","bond","find.person+death.found","expose+ritual"],"ending":"win.cost","twist":"none"}
+{"id":"chemical-spill-15","codes":["disaster","find.truth","obstacle","tell.warn","contact","tell.explain","bargain+find.truth","travel+capture","sacrifice","attempt.win+punish","give"],"ending":"win.cost","twist":"none"}
+{"id":"chemical-spill-20","codes":["undertake","accident","unrestrained","illness+find.truth","death.found","accuse+undertake","tell.warn","protect","death","attempt.win","give"],"ending":"win.cost","twist":"none"}

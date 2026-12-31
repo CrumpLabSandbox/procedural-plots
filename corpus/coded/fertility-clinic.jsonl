@@ -1,0 +1,4 @@
+{"id":"fertility-clinic-05","codes":["bargain","disguise","find.evidence","persuade","illness","hide","protect","recover+loss","expose+punish","leave"],"ending":"lose","twist":"none"}
+{"id":"fertility-clinic-10","codes":["disguise","everyday","bond","bargain","persuade","refuse+accuse","find.truth+betray","birth+loss","hide+tell.explain","reconcile+birth"],"ending":"win","twist":"culprit"}
+{"id":"fertility-clinic-15","codes":["everyday","obstacle","give+persuade","persuade","arrive+recruit","disguise+persuade","attempt.win+travel","obstacle+attempt.win","birth","settle"],"ending":"win","twist":"none"}
+{"id":"fertility-clinic-20","codes":["arrive","find.evidence","find.truth","persuade","threaten","tell.explain","tell.confess+quarrel","punish","expose","leave"],"ending":"win","twist":"none"}

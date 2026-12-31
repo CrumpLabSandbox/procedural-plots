@@ -1,0 +1,4 @@
+{"id":"border-road-05","codes":["undertake","steal","obstacle+escape","search","find.truth","quarrel+attempt.win","fight","capture+attempt.fail","bargain","tell.explain+gain"],"ending":"better","twist":"none"}
+{"id":"border-road-10","codes":["escape","search","tell.explain","deceive+escape","protect","fight","attempt.win+hide","escape","kill","disguise+ritual","disguise+settle"],"ending":"win.cost","twist":"none"}
+{"id":"border-road-15","codes":["loss","tell.explain","tell.warn","persuade","travel","find.evidence","find.truth","confront+expose","give","make"],"ending":"better","twist":"other: her best songs were secretly written by a stranger"}
+{"id":"border-road-20","codes":["institution","bargain+escape","undertake","illness+find.person","protect+capture","find.evidence","obstacle","make","attempt.win+loss","arrive+reconcile","refuse+punish"],"ending":"win.cost","twist":"none"}

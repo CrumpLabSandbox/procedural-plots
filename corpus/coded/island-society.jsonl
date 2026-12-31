@@ -1,0 +1,4 @@
+{"id":"island-society-05","codes":["undertake","destroy","obstacle","tell.warn","hide","punish","protect+hide","mistake+expose","uprising","leave+vanish","make"],"ending":"lose","twist":"none"}
+{"id":"island-society-10","codes":["disaster+quarrel","persuade+leave","refuse","bargain+steal","obstacle","interrupt+persuade","apologise+give","teach","steal+leave","attempt.fail","settle"],"ending":"win.cost","twist":"none"}
+{"id":"island-society-15","codes":["arrive+death","undertake","resolve","find.thing","gain","find.thing","refuse+destroy","travel+ritual","settle","illness+protect","find.person"],"ending":"win","twist":"none"}
+{"id":"island-society-20","codes":["everyday","institution","find.truth","illness+institution","protect+hide","illness+accident","protect","find.evidence","persuade","refuse+tell.confess","undertake"],"ending":"win","twist":"none"}

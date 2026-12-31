@@ -1,0 +1,4 @@
+{"id":"mutant-outcasts-05","codes":["protect","arrive","tell.explain","bargain","find.truth+steal","illness+protect","attempt.fail","arrive","give+tell.explain","uprising","arrive+recover"],"ending":"better","twist":"none"}
+{"id":"mutant-outcasts-10","codes":["everyday","everyday","refuse","death+deceive","expose","punish","uprising","loss+destroy","expose","attempt.win","punish+quarrel"],"ending":"win.cost","twist":"none"}
+{"id":"mutant-outcasts-15","codes":["everyday","make","persuade","refuse","capture+punish","threaten","make+deceive","uprising+capture","attempt.win","betray","make+escape"],"ending":"win","twist":"none"}
+{"id":"mutant-outcasts-20","codes":["disaster+accuse","tell.explain","bargain","refuse+capture","illness","destroy","death","protect+sacrifice","tell.explain","gain+mistake","leave"],"ending":"lose","twist":"none"}

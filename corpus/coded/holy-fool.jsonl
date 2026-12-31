@@ -1,0 +1,4 @@
+{"id":"holy-fool-05","codes":["everyday","other: a fool greets someone with a riddling insult","bargain","other: accepts an honour in a mocking way","expose","find.truth","expose+hide","leave+undertake","give","attempt.win"],"ending":"win","twist":"none"}
+{"id":"holy-fool-10","codes":["give","undertake+loss","overhear","tell.explain","give","bargain","steal+give","accuse","tell.confess","punish+give","leave+institution"],"ending":"mixed","twist":"none"}
+{"id":"holy-fool-15","codes":["institution","other: obeys a rule to absurd excess","punish+protect","accuse","persuade","refuse","expose","tell.confess","punish+persuade","leave","settle"],"ending":"win","twist":"identity"}
+{"id":"holy-fool-20","codes":["arrive","quarrel","attempt.fail","undertake+attempt.fail","loss","undertake","illness","protect","punish","recover+reconcile","death+settle"],"ending":"win.cost","twist":"none"}

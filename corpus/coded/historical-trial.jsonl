@@ -1,0 +1,4 @@
+{"id":"historical-trial-05","codes":["capture","persuade","bargain","refuse","find.truth","persuade","persuade","punish","steal+destroy","escape"],"ending":"win","twist":"none"}
+{"id":"historical-trial-10","codes":["death+accuse","undertake","persuade","find.evidence","find.truth","search","tell.explain+grieve","institution","settle"],"ending":"win","twist":"culprit"}
+{"id":"historical-trial-15","codes":["death.found+find.evidence","tell.explain","disbelieve","tell.explain","find.evidence","find.truth","attempt.fail","tell.confess","tell.explain","punish+bond"],"ending":"win","twist":"culprit"}
+{"id":"historical-trial-20","codes":["accuse","obstacle","tell.explain","find.evidence","find.evidence","tell.confess","quarrel","betray","institution+gain","leave"],"ending":"better","twist":"nothing"}
