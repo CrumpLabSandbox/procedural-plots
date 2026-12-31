@@ -1,0 +1,4 @@
+{"id":"prairie-gothic-05","codes":["everyday","omen","leave","tell.explain","find.truth","omen+death.found","find.truth","persuade","bond+destroy","settle"],"ending":"win.cost","twist":"none"}
+{"id":"prairie-gothic-10","codes":["everyday","tell.explain","disbelieve+tell.explain","tell.explain","obstacle","deceive","disaster","interrupt+threaten","capture","gain"],"ending":"lose","twist":"none"}
+{"id":"prairie-gothic-15","codes":["omen","omen","tell.explain","find.truth","find.evidence","confront","tell.confess","search","find.thing","death+omen"],"ending":"win","twist":"none"}
+{"id":"prairie-gothic-20","codes":["undertake","teach","death","persuade","find.evidence","find.evidence","disbelieve","disguise+sacrifice","kill","settle","disaster+leave"],"ending":"win.cost","twist":"none"}
