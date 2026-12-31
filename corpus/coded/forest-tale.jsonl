@@ -1,0 +1,4 @@
+{"id":"forest-tale-05","codes":["find.person","tell.warn+arrive","love.declare+omen","find.evidence","persuade","transform","death.found","search","grieve","transform+find.person","settle"],"ending":"win.cost","twist":"none"}
+{"id":"forest-tale-10","codes":["undertake","tell.warn","attempt.fail","attempt.fail","arrive","attempt.win","find.thing","find.person+persuade","attempt.win+find.person","omen+arrive","leave"],"ending":"win.cost","twist":"rule"}
+{"id":"forest-tale-15","codes":["undertake","persuade","threaten","attempt.fail","recruit","teach","attempt.win+capture","gain","obstacle","destroy","destroy+leave"],"ending":"win.cost","twist":"none"}
+{"id":"forest-tale-20","codes":["arrive+find.evidence","undertake+tell.warn","travel","find.truth","birth+obstacle","attempt.win","bargain","attempt.win+give","mistake","find.truth+attempt.fail","bond"],"ending":"win","twist":"other: the worthless reward was gold"}

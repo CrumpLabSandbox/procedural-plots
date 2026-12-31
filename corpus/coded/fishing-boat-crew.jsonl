@@ -1,0 +1,4 @@
+{"id":"fishing-boat-crew-05","codes":["undertake","find.truth","confront+punish","vanish","make","deceive","disbelieve+hide","expose","punish","return.dead"],"ending":"win.cost","twist":"alive"}
+{"id":"fishing-boat-crew-10","codes":["everyday","hide","find.truth+persuade","tell.confess+persuade","expose","quarrel","illness","attempt.win","persuade+reconcile","leave+give"],"ending":"win","twist":"none"}
+{"id":"fishing-boat-crew-15","codes":["bargain","tell.explain","refuse","tell.confess","attempt.win","obstacle","persuade","loss","give+bargain","settle"],"ending":"mixed","twist":"none"}
+{"id":"fishing-boat-crew-20","codes":["arrive","find.evidence","destroy","tell.explain","destroy","find.evidence","tell.confess","tell.explain","unrestrained","reconcile+bargain","settle"],"ending":"better","twist":"culprit"}

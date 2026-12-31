@@ -1,0 +1,4 @@
+{"id":"psychic-detective-05","codes":["undertake","omen","contact","everyday","accuse","search","find.evidence","find.truth","tell.confess","refuse","settle"],"ending":"win","twist":"culprit"}
+{"id":"psychic-detective-10","codes":["everyday","death.found","find.evidence","accuse","find.evidence","threaten","tell.confess","find.truth","expose","death","give+quarrel"],"ending":"win","twist":"ally"}
+{"id":"psychic-detective-15","codes":["accuse","punish","death","find.truth","tell.explain","search","tell.confess","refuse","find.truth","expose+sacrifice"],"ending":"win.cost","twist":"rule"}
+{"id":"psychic-detective-20","codes":["everyday","everyday","undertake+find.evidence","deceive","find.evidence","find.truth","search","find.evidence","find.person","punish","settle"],"ending":"win","twist":"none"}

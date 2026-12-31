@@ -1,0 +1,4 @@
+{"id":"naughty-child-05","codes":["tell.warn","steal","disguise","leave","travel","accuse","capture","persuade","arrive","quarrel","apologise"],"ending":"mixed","twist":"none"}
+{"id":"naughty-child-10","codes":["institution","steal","make","punish+accuse","loss","tell.confess+refuse","tell.confess","punish+attempt.fail","obstacle+attempt.win","deceive+punish"],"ending":"mixed","twist":"none"}
+{"id":"naughty-child-15","codes":["everyday","deceive+disguise","leave","arrive","disaster","obstacle","tell.confess+protect","protect","arrive","punish+give"],"ending":"mixed","twist":"none"}
+{"id":"naughty-child-20","codes":["punish+interrupt","refuse","punish","interrupt","punish","disbelieve+tell.confess","threaten+capture","attempt.fail","punish","birth"],"ending":"better","twist":"none"}

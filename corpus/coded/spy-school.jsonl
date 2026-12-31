@@ -1,0 +1,4 @@
+{"id":"spy-school-05","codes":["teach","teach","recruit","persuade","disguise","bond","tell.explain","tell.warn","escape","sacrifice+capture","settle"],"ending":"win.cost","twist":"enemy"}
+{"id":"spy-school-10","codes":["death.found","find.evidence+hide","find.person","tell.explain","refuse","confront","tell.confess","tell.confess","deceive","death+hide","ritual+find.truth"],"ending":"win.cost","twist":"other: the deserter was killed by his classmates"}
+{"id":"spy-school-15","codes":["undertake","give","find.evidence","find.truth","tell.confess","institution","tell.explain","find.truth","threaten","escape+capture","arrive"],"ending":"win.cost","twist":"rule"}
+{"id":"spy-school-20","codes":["everyday","capture","teach","plan","capture","plan","fight","confront","expose","leave","disguise"],"ending":"win","twist":"identity"}
