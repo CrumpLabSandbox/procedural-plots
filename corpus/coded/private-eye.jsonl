@@ -1,0 +1,4 @@
+{"id":"private-eye-05","codes":["recruit","find.evidence","find.evidence","death.found","find.truth","bargain","unrestrained","tell.explain","tell.confess","tell.explain+travel"],"ending":"better","twist":"known"}
+{"id":"private-eye-10","codes":["disguise","bond+gain","persuade","betray","kill","undertake","find.truth","confront","tell.confess","resolve"],"ending":"lose","twist":"none"}
+{"id":"private-eye-15","codes":["recruit","tell.explain","vanish+obstacle","find.person","tell.warn","find.evidence","find.truth","plan","attempt.win","gain+make"],"ending":"win","twist":"none"}
+{"id":"private-eye-20","codes":["recruit","find.truth","tell.explain","tell.explain","persuade","bargain","find.truth","betray","fight+death","give"],"ending":"win","twist":"ally"}

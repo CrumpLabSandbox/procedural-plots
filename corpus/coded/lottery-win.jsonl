@@ -1,0 +1,4 @@
+{"id":"lottery-win-05","codes":["gain","give","give","quarrel","disaster+give","leave","unrestrained","loss","settle"],"ending":"lose","twist":"none"}
+{"id":"lottery-win-10","codes":["ritual","gain+arrive","find.evidence","tell.explain","find.truth","bargain","deceive","expose","uprising","loss"],"ending":"mixed","twist":"rule"}
+{"id":"lottery-win-15","codes":["gain","tell.warn+refuse","arrive+bond","quarrel","leave","bond","tell.explain","leave","settle"],"ending":"better","twist":"none"}
+{"id":"lottery-win-20","codes":["undertake","gain","steal","find.truth","tell.explain+bargain","threaten+betray","capture+accuse","expose","punish+gain","sacrifice"],"ending":"win.cost","twist":"none"}

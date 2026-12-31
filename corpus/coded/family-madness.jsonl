@@ -1,0 +1,4 @@
+{"id":"family-madness-05","codes":["gain","omen","arrive","find.evidence","vanish","find.evidence","find.truth","tell.explain","plan","attempt.fail"],"ending":"lose","twist":"self"}
+{"id":"family-madness-10","codes":["tell.warn","illness","kill","tell.explain","tell.explain","illness","hide+betray","tell.confess","escape","death.found","hide"],"ending":"win.cost","twist":"none"}
+{"id":"family-madness-15","codes":["ritual","arrive","tell.explain","disbelieve","destroy+ritual","tell.explain","deceive","loss","destroy","leave"],"ending":"lose","twist":"none"}
+{"id":"family-madness-20","codes":["hide","overhear","tell.explain","find.evidence","search","capture","capture","disguise","punish","institution+quarrel"],"ending":"lose","twist":"identity"}

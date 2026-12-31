@@ -1,0 +1,4 @@
+{"id":"email-chain-05","codes":["mistake","tell.warn","obstacle","bond","tell.explain","mistake+leave","persuade","tell.confess","reconcile","bond"],"ending":"win","twist":"none"}
+{"id":"email-chain-10","codes":["persuade","hide","find.evidence","refuse","tell.warn","confront","mistake","death","accuse","expose+leave"],"ending":"lose","twist":"none"}
+{"id":"email-chain-15","codes":["find.evidence","persuade","find.evidence","obstacle","deceive","find.truth","tell.explain","find.person","give","plan"],"ending":"win","twist":"motive"}
+{"id":"email-chain-20","codes":["undertake","accuse","hide","tell.explain","find.truth","find.truth","obstacle","tell.confess","attempt.win","settle"],"ending":"win","twist":"none"}

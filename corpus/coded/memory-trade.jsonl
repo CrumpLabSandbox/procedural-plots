@@ -1,0 +1,4 @@
+{"id":"memory-trade-05","codes":["bargain","everyday","find.person","tell.explain","give","refuse+tell.explain","recover","sacrifice","birth+make"],"ending":"win","twist":"none"}
+{"id":"memory-trade-10","codes":["everyday","bargain","capture+threaten","bargain","sacrifice","find.truth","tell.explain","bargain","refuse+give","settle"],"ending":"win.cost","twist":"none"}
+{"id":"memory-trade-15","codes":["everyday","find.evidence","find.truth","expose","persuade","persuade","deceive","illness","punish","make"],"ending":"lose","twist":"none"}
+{"id":"memory-trade-20","codes":["tell.explain","everyday","find.evidence","refuse","deceive","find.truth","find.evidence","tell.explain","resolve","uprising+escape","tell.confess"],"ending":"win","twist":"rule"}
