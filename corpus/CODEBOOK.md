@@ -90,6 +90,10 @@ Give every point one main code: **what changes, or what the sentence exists to t
 - `recruit` if someone joins; `plan` if the group prepares; `undertake` if a person commits to the task.
 - In the last point, use `settle` only if nothing else happens in it.
 - An uncanny event is `omen`, unless a person or thing has changed for good: `transform`.
+- A rescue is `protect`. Being accepted or recognised at last is `gain`. Getting away unpunished is `escape`.
+- An ultimatum is `threaten`, unless the point is that someone won't do what was asked: `refuse`.
+- Breaking a taboo is coded by the act itself. Keeping something back from people who need it is `refuse` if they asked and `hide` if they don't know.
+- A siege or war beginning is `disaster`; one battle in it is `fight`.
 
 ## Whole plot
 
@@ -105,7 +109,7 @@ In an ensemble, judge by the group. Use `culprit` only if someone else was suspe
 - `open`: the outcome is left unsettled
 - `reversal`: a final irony turns the result round
 
-**twist**, the most important reveal that changes the meaning of earlier points:
+**twist**, the most important reveal that changes the meaning of earlier points. Judge by what the reader knows: a reveal that only surprises a character is `none`. If a thing, not a person, proves to be something else, use `fake` if it is false or worthless, and otherwise `other`.
 
 - `none`
 - `culprit`: the person responsible is not who it seemed
