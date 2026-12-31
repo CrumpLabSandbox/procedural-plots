@@ -1,0 +1,50 @@
+# Writing the banks
+
+The authored banks are plain JSON. The engine drops their entries into sentences, so the form of each entry matters.
+
+## General rules
+
+- Original wording. Nothing quoted from a book, film or game, no brand names, no real living people.
+- British spelling, plain words, concrete detail. Prefer a thing you can see to an idea.
+- Every entry different in kind, not a reworded neighbour. After each hundred, look back and vary.
+- No stereotypes: no trait, job or crime tied to a nationality, religion, gender, disability or skin colour. Looks describe a person without ranking them.
+- Mix light and dark, everyday and odd: roughly six ordinary entries to three striking ones to one very strange one.
+
+## `worlds/<file>.json`
+
+An array of worlds, one per line. A world is a time and kind of place that several plots could share.
+
+`{"id":"tang_changan","label":"Tang dynasty China","kind":"historical","settings":[...],"places":[...],"jobs":[...]}`
+
+- `id`: lower case with underscores, unique. `kind`: `present`, `historical`, `fantasy`, `future` or `mythic`.
+- `label` completes "a story set in ___".
+- `settings`: 6. Each completes "in ___": "a canal town in flood". Specific, with an article, no proper names unless historical.
+- `places`: 14. Each completes "They meet at ___" and starts with "the": "the ferry landing". Mix public, private, indoor, outdoor, high, low.
+- `jobs`: 16. Lower case, no article, no gendered forms where a plain one exists. High and low status, and jobs people really had (or, in invented worlds, would need).
+- Historical worlds are accurate: no job, building or thing that did not exist there and then. Leave out a doubtful one. Cover the whole world, not mostly Europe. Peoples are written as people with ordinary lives, not as scenery or victims.
+
+## `people.json`
+
+- `traits`: pairs of opposites, `["brave","timid"]`, each word or short phrase fitting "a ___ baker" and "she is ___". Both sides about equally specific. No medical or diagnostic words, no insults.
+- `wants` completes "wants ___": "to be forgiven". `fears` completes "fears ___": "deep water".
+- `wounds` completes "years ago, ___", with {X} as the person: "{X} left a brother behind at a border".
+- `beliefs`, the lie a person lives by, completes "believes that ___": "love has to be earned".
+- `lines`, the thing they will not do, completes "will never ___": "break a promise to a child".
+- `habits` completes "___": "counts stairs" (present tense, no subject, no "his" or "her": use {their}, {them}, {they} where needed).
+- `looks` completes "has ___": "a scar through one eyebrow".
+- `skills` completes "is good at ___": "reading upside down".
+- `speech` completes "___": "speaks in short sentences".
+- `tells`, what they do under stress, same form as habits.
+- `possessions` completes "always carries ___": "a dead radio".
+- `reputations` completes "is known for ___": "a wedding that ended in court".
+
+## `things.json`
+
+- `objects`: starts with "a" or "an" and reads well after "the" once that is removed: "a ledger with a missing page". Small enough to hand over, steal or hide.
+- `themes`: completes "a story about ___". `tones`: one adjective.
+- `narrators`: completes "told by ___": "a neighbour who saw half of it".
+- `weathers`: completes "___.", a short sentence for a scene: "Fog has come up off the river".
+- `sounds`: completes "Somewhere, ___": "a generator coughs and stops".
+- `secrets`: completes "the secret ___", starts with "that {X}": "that {X} cannot read".
+
+Each list is unique within itself, ignoring case and a leading article.

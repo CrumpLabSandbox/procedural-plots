@@ -1,0 +1,4 @@
+{"id":"lawman-story-05","codes":["death+gain","undertake","tell.warn","capture+find.truth","find.evidence","tell.explain","resolve","deceive+find.truth","expose+punish","loss","gain"],"ending":"win.cost","twist":"identity"}
+{"id":"lawman-story-10","codes":["arrive","everyday","find.evidence","tell.explain","return.dead","bargain","threaten","tell.confess+disbelieve","sacrifice","hide"],"ending":"mixed","twist":"alive"}
+{"id":"lawman-story-15","codes":["undertake","find.evidence","protect+find.evidence","tell.explain","find.person","tell.explain","deceive","punish","find.person","deceive+protect"],"ending":"win","twist":"none"}
+{"id":"lawman-story-20","codes":["institution","obstacle","destroy+punish","institution","destroy","hide+find.evidence","bargain","hide+punish","loss","loss","leave"],"ending":"lose","twist":"none"}

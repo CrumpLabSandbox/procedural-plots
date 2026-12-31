@@ -1,0 +1,4 @@
+{"id":"cyberpunk-05","codes":["everyday+bargain","find.evidence","hide+deceive","find.truth","death.found","find.truth","find.truth","attempt.fail","escape+protect","confront","tell.confess+institution"],"ending":"win.cost","twist":"self"}
+{"id":"cyberpunk-10","codes":["bargain+loss","bond","loss","illness+loss","loss","hide+give","find.truth","undertake","expose","attempt.win","make"],"ending":"better","twist":"none"}
+{"id":"cyberpunk-15","codes":["find.truth","tell.explain","tell.warn+institution","transform","find.truth","make+obstacle","refuse","persuade","destroy","attempt.win","quarrel"],"ending":"mixed","twist":"none"}
+{"id":"cyberpunk-20","codes":["loss","loss","protect","find.truth","tell.explain","tell.explain","bargain","refuse","make+gain","sacrifice","refuse"],"ending":"win","twist":"none"}

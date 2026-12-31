@@ -1,0 +1,4 @@
+{"id":"sword-and-sorcery-05","codes":["undertake+bargain","death.found+return.dead","recruit","recruit+tell.warn","loss","tell.explain","fight","arrive+give","expose","betray+punish","refuse"],"ending":"win","twist":"none"}
+{"id":"sword-and-sorcery-10","codes":["undertake+attempt.fail","steal","gain","threaten","escape","sacrifice","confront+bargain","persuade","kill","transform","protect+settle"],"ending":"win","twist":"none"}
+{"id":"sword-and-sorcery-15","codes":["arrive+mistake","tell.explain","plan+bargain","tell.explain","fight","find.truth","find.truth","expose","kill+leave","gain","loss"],"ending":"win","twist":"fake"}
+{"id":"sword-and-sorcery-20","codes":["institution","disaster","attempt.fail","confront+expose","recruit+fight","tell.explain","betray+fight","protect","kill","expose","uprising+kill"],"ending":"win.cost","twist":"none"}

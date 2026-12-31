@@ -1,0 +1,4 @@
+{"id":"team-up-05","codes":["interrupt","tell.explain","disbelieve","find.truth","recruit","teach","plan","attempt.fail","attempt.win","punish+give"],"ending":"win","twist":"enemy"}
+{"id":"team-up-10","codes":["capture","threaten","arrive","bargain","escape","betray","capture","arrive","attempt.win","protect","give"],"ending":"win","twist":"none"}
+{"id":"team-up-15","codes":["arrive","tell.explain","find.person+tell.explain","tell.explain","find.truth","disguise","find.truth+give","attempt.win","death","settle"],"ending":"win","twist":"ally"}
+{"id":"team-up-20","codes":["persuade","find.evidence+hide","quarrel","find.truth","deceive","find.truth","tell.confess","kill","resolve","punish","destroy"],"ending":"win.cost","twist":"identity"}

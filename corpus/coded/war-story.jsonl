@@ -1,0 +1,4 @@
+{"id":"war-story-05","codes":["everyday","institution","illness","steal","find.truth","threaten","death.found","tell.confess","death","escape","settle"],"ending":"win.cost","twist":"enemy"}
+{"id":"war-story-10","codes":["everyday","give","interrupt+recruit","find.evidence","tell.confess","refuse","protect","interrupt+bargain","attempt.fail+punish","death.found","grieve+settle"],"ending":"lose","twist":"none"}
+{"id":"war-story-15","codes":["travel","arrive","everyday","bond","disaster","search","find.person+illness","obstacle","travel+refuse","accuse","find.person+search"],"ending":"win.cost","twist":"none"}
+{"id":"war-story-20","codes":["everyday","everyday","bargain","plan","betray","punish","fight+disaster","protect+death","protect","capture","settle"],"ending":"reversal","twist":"none"}
