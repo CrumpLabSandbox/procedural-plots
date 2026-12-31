@@ -1,0 +1,4 @@
+{"id":"bibliomystery-05","codes":["death.found","find.evidence","accuse","find.evidence","find.truth","death.found","find.truth","find.truth","deceive","punish"],"ending":"win","twist":"culprit"}
+{"id":"bibliomystery-10","codes":["bargain","steal","find.evidence","tell.explain","kill","find.truth","expose","disbelieve","expose+gain","escape+grieve"],"ending":"win.cost","twist":"none"}
+{"id":"bibliomystery-15","codes":["find.evidence","death","search","find.evidence","find.truth","deceive","confront","tell.explain+apologise","escape","punish","settle"],"ending":"win","twist":"other: the marked passages were a diary of her own poisoning"}
+{"id":"bibliomystery-20","codes":["death","tell.confess","undertake","find.evidence","tell.explain","find.evidence","find.truth","hide+accuse","disguise","attempt.fail","expose+protect"],"ending":"win","twist":"nothing"}

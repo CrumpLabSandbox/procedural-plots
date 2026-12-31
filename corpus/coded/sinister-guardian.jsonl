@@ -1,0 +1,4 @@
+{"id":"sinister-guardian-05","codes":["everyday","deceive","tell.explain","steal+find.evidence","deceive+find.truth","punish+threaten","find.evidence","deceive","find.truth","expose+disguise","death.found+punish"],"ending":"win.cost","twist":"other: a supposed suicide was murder"}
+{"id":"sinister-guardian-10","codes":["birth","deceive","arrive+hide","tell.explain","find.evidence","find.truth","tell.confess","tell.confess","deceive","protect+expose","death+settle"],"ending":"win.cost","twist":"identity"}
+{"id":"sinister-guardian-15","codes":["accuse","find.evidence","disbelieve","disbelieve+betray","protect","illness","find.truth","find.truth","confront","leave","recover"],"ending":"win","twist":"culprit"}
+{"id":"sinister-guardian-20","codes":["arrive","tell.warn","find.evidence","tell.explain","plan","find.truth","tell.confess","attempt.fail+omen","contact","omen"],"ending":"win","twist":"rule"}
