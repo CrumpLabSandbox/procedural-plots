@@ -1,0 +1,4 @@
+{"id":"saloon-story-05","codes":["gain+arrive","tell.explain","attempt.fail","teach","attempt.win+find.truth","arrive+accuse","bargain","attempt.fail","sacrifice","gain","quarrel"],"ending":"win","twist":"none"}
+{"id":"saloon-story-10","codes":["gain","refuse","everyday","plan","hide","plan+arrive","confront","bond","protect","kill+institution","death"],"ending":"win.cost","twist":"none"}
+{"id":"saloon-story-15","codes":["persuade","tell.explain","find.truth","plan","attempt.win","arrive","loss","obstacle","expose","destroy+escape","sacrifice+leave"],"ending":"win.cost","twist":"none"}
+{"id":"saloon-story-20","codes":["everyday","overhear","disbelieve","everyday","undertake+deceive","obstacle","overhear","overhear","destroy+protect","capture+illness","settle"],"ending":"win.cost","twist":"none"}

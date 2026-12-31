@@ -1,0 +1,4 @@
+{"id":"walled-town-05","codes":["everyday","make","contact","bond","tell.warn","bond","punish","persuade","uprising","refuse"],"ending":"win","twist":"none"}
+{"id":"walled-town-10","codes":["everyday","find.evidence","tell.explain","attempt.fail","arrive","omen","find.truth","ritual","transform","leave+settle"],"ending":"open","twist":"rule"}
+{"id":"walled-town-15","codes":["everyday","find.truth","find.truth","search","find.truth","find.truth","find.truth","persuade","birth+threaten","expose","settle"],"ending":"win","twist":"rule"}
+{"id":"walled-town-20","codes":["everyday","everyday","tell.explain","find.truth","tell.explain","find.truth","tell.confess","tell.confess","expose","find.truth","leave"],"ending":"win.cost","twist":"fake"}

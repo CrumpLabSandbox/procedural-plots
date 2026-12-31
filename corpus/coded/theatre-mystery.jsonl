@@ -1,0 +1,4 @@
+{"id":"theatre-mystery-05","codes":["vanish","death.found","find.evidence","find.truth","deceive","tell.explain","find.person+tell.explain","find.truth","make+confront","expose","gain+loss"],"ending":"win","twist":"identity"}
+{"id":"theatre-mystery-10","codes":["vanish","find.evidence","find.evidence","find.evidence","find.evidence","tell.explain","travel","find.person","threaten","arrive"],"ending":"win","twist":"plan"}
+{"id":"theatre-mystery-15","codes":["vanish","death.found","find.evidence","find.evidence","find.evidence","accuse","tell.confess","tell.confess","confront","ritual"],"ending":"win","twist":"nothing"}
+{"id":"theatre-mystery-20","codes":["vanish","tell.explain","find.evidence","tell.explain","find.truth","tell.explain","find.truth+capture","bargain","find.truth","deceive","capture+escape"],"ending":"win","twist":"plan"}

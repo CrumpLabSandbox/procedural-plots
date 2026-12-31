@@ -1,0 +1,4 @@
+{"id":"urban-legend-05","codes":["everyday","illness","find.evidence","tell.explain","illness","find.truth","tell.explain","attempt.fail","destroy+death","hide+death"],"ending":"win.cost","twist":"rule"}
+{"id":"urban-legend-10","codes":["everyday","love.declare","omen+quarrel","find.truth","hide","tell.explain","undertake","death+escape","death.found","settle"],"ending":"win.cost","twist":"rule"}
+{"id":"urban-legend-15","codes":["everyday","arrive","omen","threaten","refuse+protect","contact","tell.explain","tell.explain","omen","escape+punish","settle"],"ending":"win","twist":"motive"}
+{"id":"urban-legend-20","codes":["everyday","bargain","bargain","arrive+deceive","find.evidence","find.truth","find.truth","deceive","kill","steal+give"],"ending":"win","twist":"identity"}

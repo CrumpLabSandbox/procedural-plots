@@ -1,0 +1,4 @@
+{"id":"journalist-thriller-05","codes":["tell.explain","mistake+tell.explain","find.evidence","find.truth","find.evidence","find.truth","contact","arrive","capture+escape","fight","tell.confess"],"ending":"win","twist":"none"}
+{"id":"journalist-thriller-10","codes":["hide","tell.explain","refuse+capture","deceive","find.truth","expose","recruit","destroy+fight","make","protect","settle"],"ending":"win.cost","twist":"none"}
+{"id":"journalist-thriller-15","codes":["everyday","bargain","capture+make","find.evidence","find.evidence","find.truth","tell.confess","deceive","capture+find.truth","punish+death"],"ending":"mixed","twist":"enemy"}
+{"id":"journalist-thriller-20","codes":["find.evidence","recruit","find.person","tell.explain","find.truth","deceive","kill","confront+bargain","expose","kill","punish+refuse"],"ending":"win.cost","twist":"none"}
