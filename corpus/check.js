@@ -26,7 +26,8 @@ for (const file of process.argv.slice(2)) {
     if (n < 120 || n > 200) report(`${id}: ${n} words in points`);
     for (const c of p.cast) {
       const name = c.split(',')[0].trim().replace(TITLES, '').split(/\s+/)[0];
-      if (names.has(name)) report(`${id}: name ${name} already used in ${names.get(name)}`);
+      // Relatives in one plot may share a family name that comes first
+      if (names.has(name) && names.get(name) !== id) report(`${id}: name ${name} already used in ${names.get(name)}`);
       names.set(name, id);
     }
     plots++; words += n;
