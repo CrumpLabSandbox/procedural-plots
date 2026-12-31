@@ -1,0 +1,4 @@
+{"id":"ambulance-crew-05","codes":["institution","illness","resolve","find.truth","hide","recover+find.truth","illness","quarrel+expose","institution","undertake+teach"],"ending":"mixed","twist":"identity"}
+{"id":"ambulance-crew-10","codes":["death","undertake+make","recruit","find.truth","attempt.win","destroy","betray","recruit","illness+protect","give+punish"],"ending":"win","twist":"ally"}
+{"id":"ambulance-crew-15","codes":["illness","travel+obstacle","teach+recover","obstacle","arrive+accident","find.person+illness","recover+sacrifice","contact","recover","persuade"],"ending":"win","twist":"none"}
+{"id":"ambulance-crew-20","codes":["fight","persuade","apologise","refuse+accuse","illness+obstacle","accuse","tell.explain","uprising","punish+tell.confess","settle+accuse"],"ending":"win.cost","twist":"none"}

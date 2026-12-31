@@ -1,0 +1,4 @@
+{"id":"assassination-plot-05","codes":["undertake","search","find.truth","find.evidence","find.truth","disbelieve","tell.warn","mistake+betray","kill","gain+bargain","gain+undertake"],"ending":"lose","twist":"culprit"}
+{"id":"assassination-plot-10","codes":["recruit","find.truth","refuse","plan","protect+illness","protect","obstacle","betray","kill","gain+institution","tell.explain"],"ending":"reversal","twist":"none"}
+{"id":"assassination-plot-15","codes":["overhear","tell.explain","obstacle+institution","disguise","recruit","find.truth","find.truth","tell.warn","kill+escape","leave+find.evidence","love.declare"],"ending":"win","twist":"ally"}
+{"id":"assassination-plot-20","codes":["plan","overhear","obstacle","expose","recruit","tell.warn","tell.explain+disbelieve","bargain+deceive","mistake+kill","gain+give","settle"],"ending":"win","twist":"known"}

@@ -1,0 +1,4 @@
+{"id":"teen-activist-05","codes":["destroy","refuse","refuse","persuade","gain","accuse","tell.explain+resolve","disaster","death","make+refuse"],"ending":"win.cost","twist":"none"}
+{"id":"teen-activist-10","codes":["punish","give+find.truth","plan","uprising","threaten","punish","find.truth+apologise","recruit","give+attempt.win","gain"],"ending":"win","twist":"none"}
+{"id":"teen-activist-15","codes":["destroy","punish","tell.explain","disbelieve","persuade","refuse","find.person","make+give","attempt.win+obstacle","give"],"ending":"win","twist":"none"}
+{"id":"teen-activist-20","codes":["find.truth","persuade+refuse","give+punish","make","steal","find.truth+hide","capture","uprising","institution","steal"],"ending":"win","twist":"none"}

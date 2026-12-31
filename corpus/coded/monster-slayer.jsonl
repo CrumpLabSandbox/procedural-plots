@@ -1,0 +1,4 @@
+{"id":"monster-slayer-05","codes":["omen","omen","institution","deceive","sacrifice","deceive","attempt.win","death","bargain"],"ending":"win","twist":"none"}
+{"id":"monster-slayer-10","codes":["omen","omen","tell.explain","tell.explain","plan","attempt.fail","undertake","attempt.win","kill","loss"],"ending":"win.cost","twist":"none"}
+{"id":"monster-slayer-15","codes":["disaster","quarrel+search","recruit","travel+betray","tell.explain","find.truth","tell.confess","refuse+kill","sacrifice","deceive"],"ending":"better","twist":"enemy"}
+{"id":"monster-slayer-20","codes":["disaster","attempt.fail","institution","death","find.truth","plan","grieve","attempt.win","death","gain"],"ending":"win.cost","twist":"none"}

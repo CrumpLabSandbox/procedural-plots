@@ -1,0 +1,4 @@
+{"id":"powers-with-a-cost-05","codes":["omen","loss","disaster+illness","attempt.win+loss","obstacle","deceive","attempt.win","capture","sacrifice","tell.confess+make"],"ending":"win.cost","twist":"none"}
+{"id":"powers-with-a-cost-10","codes":["omen","find.truth+sacrifice","make","threaten","refuse+threaten","sacrifice","kill","death","recover+quarrel","settle"],"ending":"win.cost","twist":"none"}
+{"id":"powers-with-a-cost-15","codes":["omen","hide","attempt.win+disaster","find.truth","omen","persuade","resolve","deceive+protect","death","punish+attempt.fail"],"ending":"win.cost","twist":"none"}
+{"id":"powers-with-a-cost-20","codes":["omen","mistake","refuse+escape","tell.explain","find.truth","resolve+death","bargain","sacrifice+ritual","death+find.truth","arrive+tell.explain"],"ending":"better","twist":"identity"}

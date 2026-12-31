@@ -1,0 +1,4 @@
+{"id":"hurricane-05","codes":["leave","disaster","protect","bargain","protect","obstacle","sacrifice","escape","attempt.win","death.found","give"],"ending":"win","twist":"none"}
+{"id":"hurricane-10","codes":["tell.warn","obstacle","refuse","obstacle","refuse+attempt.win","protect","arrive","disaster","death","grieve","settle"],"ending":"win.cost","twist":"none"}
+{"id":"hurricane-15","codes":["disaster","refuse","persuade","protect","protect","arrive","bargain","protect","death","ritual","settle"],"ending":"win.cost","twist":"none"}
+{"id":"hurricane-20","codes":["find.evidence","disbelieve","disbelieve","mistake","arrive","disaster","travel","disaster","escape","protect","apologise"],"ending":"win","twist":"none"}

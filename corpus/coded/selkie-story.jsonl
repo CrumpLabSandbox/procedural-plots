@@ -1,0 +1,4 @@
+{"id":"selkie-story-05","codes":["give","love.declare","tell.warn","give","destroy","illness","protect","make+attempt.fail","settle"],"ending":"mixed","twist":"none"}
+{"id":"selkie-story-10","codes":["tell.explain","illness","tell.warn","search","find.truth","find.thing+steal","make+attempt.fail","tell.explain","attempt.win","love.declare"],"ending":"win","twist":"rule"}
+{"id":"selkie-story-15","codes":["bargain","deceive","mistake","find.truth","tell.explain","expose","find.truth+persuade","transform+death","ritual","grieve+omen"],"ending":"lose","twist":"alive"}
+{"id":"selkie-story-20","codes":["death","capture","tell.explain","tell.explain","disbelieve","escape+undertake","find.thing","tell.explain","persuade+fight","death"],"ending":"win.cost","twist":"none"}

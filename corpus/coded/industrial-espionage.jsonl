@@ -1,0 +1,4 @@
+{"id":"industrial-espionage-05","codes":["bargain","tell.explain","refuse","bargain","find.truth","deceive","mistake","tell.warn","find.truth+expose","settle"],"ending":"win","twist":"none"}
+{"id":"industrial-espionage-10","codes":["persuade","find.truth","disbelieve","find.truth","find.truth","bargain","quarrel+teach","deceive","attempt.fail","settle"],"ending":"win","twist":"none"}
+{"id":"industrial-espionage-15","codes":["find.evidence","find.truth","hide","contact","tell.explain","find.truth","find.truth","persuade","expose","punish"],"ending":"win","twist":"identity"}
+{"id":"industrial-espionage-20","codes":["betray","betray","steal","arrive","tell.explain","tell.confess","refuse","deceive","attempt.win","tell.confess+death"],"ending":"win.cost","twist":"none"}

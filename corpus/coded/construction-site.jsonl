@@ -1,0 +1,4 @@
+{"id":"construction-site-05","codes":["undertake","obstacle","find.evidence","find.evidence","hide","expose","tell.confess","persuade","arrive","gain","gain"],"ending":"win","twist":"known"}
+{"id":"construction-site-10","codes":["find.evidence","tell.explain","find.evidence","find.truth","tell.confess","confront+tell.explain","destroy+threaten","plan","hide+gain","hide"],"ending":"mixed","twist":"none"}
+{"id":"construction-site-15","codes":["undertake","refuse","tell.explain","deceive","bargain","omen","find.truth","tell.confess","attempt.fail+death","settle"],"ending":"mixed","twist":"none"}
+{"id":"construction-site-20","codes":["loss","find.evidence","hide","find.truth","disbelieve","find.truth","find.truth","obstacle","tell.explain+deceive","gain","loss"],"ending":"win","twist":"enemy"}
