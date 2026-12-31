@@ -1,0 +1,4 @@
+{"id":"conservation-story-05","codes":["find.thing","find.truth+obstacle","bargain","attempt.fail","tell.explain","find.truth","refuse+uprising","resolve","teach","settle"],"ending":"win","twist":"rule"}
+{"id":"conservation-story-10","codes":["bargain","persuade","refuse","tell.explain","make","arrive","everyday","betray+find.truth","protect","resolve","loss"],"ending":"win.cost","twist":"none"}
+{"id":"conservation-story-15","codes":["disaster","find.thing","make","institution","bargain","attempt.fail","interrupt","punish","disaster","attempt.win"],"ending":"mixed","twist":"none"}
+{"id":"conservation-story-20","codes":["undertake","bargain","arrive+destroy","bond","tell.warn+attempt.fail","gain","persuade","illness+institution","kill","leave","loss"],"ending":"lose","twist":"none"}
