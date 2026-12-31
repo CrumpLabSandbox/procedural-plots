@@ -1,0 +1,4 @@
+{"id":"travelling-salesman-05","codes":["steal","death.found","capture","give","find.evidence","find.truth","resolve","deceive","institution","give"],"ending":"win","twist":"culprit"}
+{"id":"travelling-salesman-10","codes":["undertake","destroy+deceive","obstacle","illness","obstacle","protect","confront","tell.confess","persuade","expose+sacrifice","loss+give"],"ending":"better","twist":"none"}
+{"id":"travelling-salesman-15","codes":["everyday","threaten","find.evidence","tell.explain","illness","tell.explain","bargain","ritual","refuse","punish+refuse"],"ending":"better","twist":"none"}
+{"id":"travelling-salesman-20","codes":["undertake","attempt.fail","bargain","obstacle","resolve","fight","make","arrive","mistake","gain+give","settle"],"ending":"better","twist":"none"}

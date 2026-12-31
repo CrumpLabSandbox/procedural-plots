@@ -1,0 +1,4 @@
+{"id":"curse-breaker-05","codes":["bargain","omen","find.truth","tell.confess","bargain","attempt.win","betray","threaten","omen","gain"],"ending":"win","twist":"turned"}
+{"id":"curse-breaker-10","codes":["illness","recruit","find.evidence","refuse","find.truth","tell.confess","obstacle","protect","loss","accuse"],"ending":"win","twist":"none"}
+{"id":"curse-breaker-15","codes":["accident","omen","accuse","find.truth","find.evidence","accuse","tell.confess","ritual","attempt.win+reconcile","teach"],"ending":"win","twist":"culprit"}
+{"id":"curse-breaker-20","codes":["death","recruit","find.truth","deceive","tell.explain","tell.confess","obstacle","illness","sacrifice","recover+destroy","attempt.fail"],"ending":"better","twist":"self"}

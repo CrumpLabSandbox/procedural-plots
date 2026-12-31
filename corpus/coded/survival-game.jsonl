@@ -1,0 +1,4 @@
+{"id":"survival-game-05","codes":["institution","sacrifice","tell.explain","find.thing+hide","kill","find.truth","tell.confess","persuade","uprising","destroy","bond"],"ending":"win","twist":"ally"}
+{"id":"survival-game-10","codes":["capture","kill","deceive","find.evidence","find.evidence","expose","bargain+kill","expose","punish+death","bargain","bargain+escape"],"ending":"win","twist":"none"}
+{"id":"survival-game-15","codes":["bargain","omen","illness","find.thing","overhear","illness","tell.confess","deceive","attempt.fail","attempt.win+gain","destroy+give"],"ending":"win","twist":"none"}
+{"id":"survival-game-20","codes":["threaten+capture","betray","protect","give+tell.warn","find.evidence","find.truth+death.found","find.truth","obstacle","deceive+capture","attempt.win","escape+leave"],"ending":"win.cost","twist":"nothing"}
