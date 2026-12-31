@@ -1,0 +1,4 @@
+{"id":"plane-crash-05","codes":["find.person","bargain","escape+disguise","find.person+bargain","refuse","give+hide","find.truth","tell.explain","find.truth","give"],"ending":"better","twist":"other: a stranger gave his seat belt to save him"}
+{"id":"plane-crash-10","codes":["disaster","threaten","find.thing","find.truth","persuade","overhear+destroy","kill+tell.warn","illness","recover","leave","settle"],"ending":"win","twist":"identity"}
+{"id":"plane-crash-15","codes":["disaster","obstacle","tell.explain","institution","refuse+protect","find.person","protect","find.person","disaster","find.person"],"ending":"win","twist":"none"}
+{"id":"plane-crash-20","codes":["disaster","institution","protect","protect","make+persuade","undertake","bond","persuade","escape","betray","punish+give"],"ending":"win.cost","twist":"ally"}

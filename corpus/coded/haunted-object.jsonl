@@ -1,0 +1,4 @@
+{"id":"haunted-object-05","codes":["tell.warn","arrive+omen","bargain","omen","tell.explain","tell.confess","steal+obstacle","omen","protect","loss","omen"],"ending":"better","twist":"self"}
+{"id":"haunted-object-10","codes":["undertake+omen","find.evidence","omen","tell.explain","persuade","omen+illness","attempt.fail","contact","make","transform","bargain"],"ending":"win","twist":"none"}
+{"id":"haunted-object-15","codes":["omen","attempt.fail","find.truth","vanish","find.evidence","find.truth","find.evidence","tell.explain","death.found","punish","apologise"],"ending":"win.cost","twist":"identity"}
+{"id":"haunted-object-20","codes":["bargain","omen","find.truth","tell.explain","protect","bargain","steal","protect","give","arrive","return.dead"],"ending":"win","twist":"none"}

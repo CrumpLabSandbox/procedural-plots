@@ -1,0 +1,4 @@
+{"id":"honey-trap-05","codes":["threaten","deceive","love.declare","steal+hide","punish","find.truth+protect","punish","tell.confess+refuse","death","expose"],"ending":"lose","twist":"none"}
+{"id":"honey-trap-10","codes":["recruit","teach","attempt.win+deceive","attempt.fail+death","tell.explain","undertake","attempt.win+find.truth","punish","gain","teach+grieve"],"ending":"mixed","twist":"identity"}
+{"id":"honey-trap-15","codes":["deceive","threaten","steal+unrestrained","find.evidence+hide","tell.explain","tell.confess+bargain","bargain+plan","capture+bargain","betray+punish","bond","punish+bond"],"ending":"mixed","twist":"known"}
+{"id":"honey-trap-20","codes":["undertake","deceive","overhear","interrupt+mistake","hide","reconcile+love.declare","find.truth","threaten","protect+death","destroy+hide","leave"],"ending":"win","twist":"none"}
