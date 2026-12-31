@@ -1,0 +1,4 @@
+{"id": "lawyers-downfall-05", "codes": ["bargain", "recruit", "kill", "refuse+plan", "tell.explain", "betray", "vanish", "confront", "attempt.fail", "death.found+expose"], "ending": "lose", "twist": "none"}
+{"id": "lawyers-downfall-10", "codes": ["gain", "confront", "threaten", "bargain+deceive", "overhear", "persuade", "find.truth", "deceive", "persuade", "tell.confess", "quarrel"], "ending": "lose", "twist": "self"}
+{"id": "lawyers-downfall-15", "codes": ["love.declare+undertake", "persuade", "undertake", "find.evidence", "hide", "institution", "love.declare", "refuse", "expose", "bargain+reconcile", "punish"], "ending": "lose", "twist": "none"}
+{"id": "lawyers-downfall-20", "codes": ["everyday", "bargain", "deceive", "gain", "confront", "hide", "destroy", "attempt.fail", "loss", "punish", "leave"], "ending": "lose", "twist": "none"}

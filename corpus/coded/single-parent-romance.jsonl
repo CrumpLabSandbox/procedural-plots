@@ -1,0 +1,4 @@
+{"id": "single-parent-romance-05", "codes": ["leave", "contact", "gain", "find.truth", "hide", "find.truth+hide", "bond", "love.declare", "resolve", "love.declare", "settle"], "ending": "win", "twist": "none"}
+{"id": "single-parent-romance-10", "codes": ["disguise", "bond", "persuade", "deceive", "love.declare", "obstacle", "refuse", "tell.confess+quarrel", "tell.explain", "leave+contact", "arrive+gain"], "ending": "win", "twist": "none"}
+{"id": "single-parent-romance-15", "codes": ["bond", "bond", "bond", "bond", "love.declare", "recover+illness", "bond", "death", "quarrel+leave", "contact", "reconcile"], "ending": "win.cost", "twist": "none"}
+{"id": "single-parent-romance-20", "codes": ["sacrifice", "refuse", "deceive", "bargain", "bond", "tell.explain", "tell.warn", "teach", "find.truth", "undertake", "love.declare"], "ending": "win", "twist": "none"}

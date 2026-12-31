@@ -1,0 +1,4 @@
+{"id": "clone-story-05", "codes": ["death.found+find.evidence", "capture", "persuade", "persuade", "resolve", "search", "tell.explain", "refuse", "find.truth", "institution", "institution"], "ending": "win", "twist": "culprit"}
+{"id": "clone-story-10", "codes": ["birth", "everyday", "love.declare", "leave", "illness+arrive", "disaster", "mistake", "find.truth", "tell.explain", "make+give", "leave"], "ending": "better", "twist": "none"}
+{"id": "clone-story-15", "codes": ["capture+threaten", "find.evidence", "arrive+tell.explain", "find.truth", "institution", "obstacle", "bond", "find.truth+undertake", "bargain", "gain", "leave"], "ending": "better", "twist": "none"}
+{"id": "clone-story-20", "codes": ["everyday", "find.person", "tell.explain", "confront", "refuse", "institution", "arrive", "expose", "uprising+threaten", "escape+death", "ritual"], "ending": "win.cost", "twist": "fake"}

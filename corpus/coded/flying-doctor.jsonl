@@ -1,0 +1,4 @@
+{"id": "flying-doctor-05", "codes": ["capture", "threaten", "obstacle", "death.found", "disbelieve+threaten", "grieve", "obstacle", "protect", "escape", "deceive+expose"], "ending": "mixed", "twist": "none"}
+{"id": "flying-doctor-10", "codes": ["bargain", "undertake", "illness", "teach", "tell.explain", "resolve", "accident", "protect+recover", "refuse+punish", "settle+obstacle"], "ending": "better", "twist": "none"}
+{"id": "flying-doctor-15", "codes": ["everyday", "illness", "find.evidence", "tell.explain", "tell.warn+disbelieve", "illness", "accuse", "protect", "find.truth", "reconcile+tell.confess", "loss"], "ending": "win", "twist": "nothing"}
+{"id": "flying-doctor-20", "codes": ["accident", "find.evidence", "accuse", "find.truth", "bargain", "refuse+destroy", "tell.explain", "tell.confess", "travel", "punish", "tell.warn"], "ending": "mixed", "twist": "ally"}

@@ -1,0 +1,4 @@
+{"id": "rural-noir-05", "codes": ["death.found", "mistake", "hide", "search", "deceive", "steal+find.evidence", "tell.confess", "tell.warn", "hide", "disbelieve", "settle"], "ending": "mixed", "twist": "identity"}
+{"id": "rural-noir-10", "codes": ["undertake", "accuse", "tell.explain", "tell.explain", "find.truth", "capture+threaten", "death", "institution", "persuade", "give", "kill+tell.confess"], "ending": "win.cost", "twist": "culprit"}
+{"id": "rural-noir-15", "codes": ["find.evidence", "hide", "find.evidence", "accuse", "escape", "give+tell.explain", "death.found+find.evidence", "travel+expose", "death", "punish", "give+leave"], "ending": "win.cost", "twist": "none"}
+{"id": "rural-noir-20", "codes": ["gain", "bargain", "undertake", "find.evidence", "give+deceive", "steal", "threaten", "deceive", "kill", "death.found+gain", "loss+leave"], "ending": "mixed", "twist": "none"}

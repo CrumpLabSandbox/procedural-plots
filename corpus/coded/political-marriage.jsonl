@@ -1,0 +1,4 @@
+{"id": "political-marriage-05", "codes": ["love.declare", "quarrel", "punish", "tell.explain+find.truth", "tell.confess", "expose", "kill", "attempt.fail+uprising", "punish", "refuse", "leave"], "ending": "mixed", "twist": "known"}
+{"id": "political-marriage-10", "codes": ["bargain+love.declare", "tell.explain", "find.truth", "deceive", "steal", "find.truth+accuse", "tell.confess", "persuade", "institution+punish", "institution+bond"], "ending": "better", "twist": "known"}
+{"id": "political-marriage-15", "codes": ["refuse+deceive", "disguise", "find.evidence", "tell.confess", "bargain", "obstacle", "tell.warn", "plan", "deceive", "leave+give"], "ending": "win", "twist": "identity"}
+{"id": "political-marriage-20", "codes": ["everyday", "arrive+undertake", "obstacle", "make", "accuse", "find.truth+hide", "find.thing+give", "obstacle", "betray+tell.confess", "quarrel+reconcile"], "ending": "better", "twist": "none"}

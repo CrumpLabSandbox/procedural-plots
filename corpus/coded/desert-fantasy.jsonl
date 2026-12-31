@@ -1,0 +1,4 @@
+{"id": "desert-fantasy-05", "codes": ["undertake", "omen", "find.truth", "bargain", "bargain", "bargain", "bargain+loss", "betray", "bargain", "punish", "gain"], "ending": "lose", "twist": "none"}
+{"id": "desert-fantasy-10", "codes": ["everyday", "steal", "omen", "contact+omen", "deceive", "tell.confess", "steal", "tell.confess+sacrifice", "bargain+make", "punish", "leave"], "ending": "mixed", "twist": "rule"}
+{"id": "desert-fantasy-15", "codes": ["sacrifice", "contact", "obstacle", "attempt.fail", "tell.explain", "persuade+quarrel", "destroy+undertake", "transform", "loss+quarrel", "death+omen"], "ending": "win.cost", "twist": "enemy"}
+{"id": "desert-fantasy-20", "codes": ["make", "omen", "undertake", "attempt.fail", "omen", "threaten", "destroy", "confront+make", "leave+steal", "death", "make"], "ending": "win", "twist": "none"}
