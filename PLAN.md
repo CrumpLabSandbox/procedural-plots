@@ -110,7 +110,7 @@ Weight of a candidate next event:
 `base × genre fit × phase fit × transition from last event × tension fit × open-thread bonus × novelty`
 
 - A **chaos** control flattens or sharpens these weights.
-- A **rare events** control multiplies the weight of events that are uncommon in the corpus. At its lowest setting plots follow the measured frequencies; higher settings bring in more unusual events. It differs from chaos, which also favours events that fit the moment badly: a rare event still has to meet its preconditions and suit the scene. It is built once the corpus gives real rarity values.
+- A **rare events** control multiplies the weight of events that are uncommon in the corpus. At its lowest setting plots follow the measured frequencies; higher settings bring in more unusual events. It differs from chaos, which also favours events that fit the moment badly: a rare event still has to meet its preconditions and suit the scene. It is built, on the pilot's frequencies for now. `node corpus/analyse.js && node corpus/rarity.js` updates it as more of the corpus is coded.
 - Later phases favour events that close threads. Generation ends when the main conflict is resolved and required threads are closed.
 - The banks must include enough general-purpose events that something valid can always happen. The tests check this.
 - Subplots run as separate threads that share characters with the main plot (phase 5).

@@ -55,7 +55,7 @@ function setupControls() {
 }
 
 function options() {
-  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rerolls, picks };
+  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks };
   for (const f of FIELDS) {
     const v = field(f).value;
     if (v !== '') o[f] = ['twists', 'castSize'].includes(f) ? Number(v) : v;
@@ -68,6 +68,7 @@ function writeHash() {
   const q = new URLSearchParams({ seed: field('seed').value });
   for (const f of FIELDS) if (field(f).value !== '') q.set(f, field(f).value);
   q.set('chaos', field('chaos').value);
+  q.set('rare', field('rare').value);
   for (const [k, n] of Object.entries(rerolls)) q.append('reroll', `${k}.${n}`);
   for (const [k, key] of Object.entries(picks)) q.append('pick', `${k}.${key}`);
   history.replaceState(null, '', `#${q}`);
@@ -85,6 +86,7 @@ function readHash() {
   fillSubgenres();
   for (const f of FIELDS.slice(1)) set(f, f === 'length' ? 'standard' : '');
   field('chaos').value = q.get('chaos') ?? 0.5;
+  field('rare').value = q.get('rare') ?? 0;
   field('seed').value = q.get('seed');
   const split = s => [s.slice(0, s.indexOf('.')), s.slice(s.indexOf('.') + 1)];
   rerolls = Object.fromEntries(q.getAll('reroll').map(split).map(([k, n]) => [k, Number(n) || 0]));
@@ -205,7 +207,7 @@ form.addEventListener('change', e => {
 window.addEventListener('hashchange', () => { if (readHash()) update(); });
 
 try {
-  const names = ['events', 'grammar', 'worlds', 'characters'];
+  const names = ['events', 'grammar', 'worlds', 'characters', 'rarity'];
   const files = await Promise.all(names.map(async n => {
     const response = await fetch(`data/${n}.json`);
     if (!response.ok) throw new Error(`${n}: ${response.status}`);

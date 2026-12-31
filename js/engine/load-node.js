@@ -3,4 +3,4 @@ import { readFileSync } from 'node:fs';
 import { prepare } from './generate.js';
 
 const read = name => JSON.parse(readFileSync(new URL(`../../data/${name}.json`, import.meta.url), 'utf8'));
-export const loadBank = () => prepare(Object.fromEntries(['events', 'grammar', 'worlds', 'characters'].map(n => [n, read(n)])));
+export const loadBank = () => prepare(Object.fromEntries(['events', 'grammar', 'worlds', 'characters', 'rarity'].map(n => [n, read(n)])));

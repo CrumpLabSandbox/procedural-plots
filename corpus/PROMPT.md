@@ -27,4 +27,6 @@ One file per subgenre: `corpus/outlines/<slug>.jsonl`, with one JSON object per 
 - Use no real living people and no characters or plots from existing works.
 - Write the outlines yourself. Don't use a script to combine parts.
 
+In `cast`, put the given name first, without a rank or title, even for people whose family name normally comes first. The checker reads the first word as the given name.
+
 Check your files with `node corpus/check.js corpus/outlines/<slug>.jsonl` and fix anything it reports.

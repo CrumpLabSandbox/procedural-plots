@@ -43,6 +43,20 @@ test('twists appear when asked for, and not otherwise', () => {
   }
 });
 
+test('the rare events control brings in rarer events', () => {
+  const mean = rare => {
+    const seen = Array.from({ length: 200 }, (_, i) => generate(bank, { seed: `x${i}`, rare }))
+      .flatMap(p => p.scenes.flatMap(s => s.events)).map(e => bank.events.find(x => x.id === e.id).rarity).filter(r => r !== undefined);
+    return seen.reduce((a, b) => a + b, 0) / seen.length;
+  };
+  const [low, middle, high] = [0, 0.5, 1].map(mean);
+  assert.ok(middle > low + 0.03 && high > middle + 0.03, `mean rarity ${low}, ${middle}, ${high}`);
+});
+
+test('every coded event has a rarity', () => {
+  for (const e of bank.events) if (e.code) assert.ok(e.rarity >= 0 && e.rarity <= 1, `${e.id} (${e.code})`);
+});
+
 test('the same seed gives the same plot', () => {
   for (let i = 0; i < 20; i++) assert.deepEqual(generate(bank, { seed: `d${i}` }), generate(bank, { seed: `d${i}` }));
 });

@@ -57,6 +57,7 @@ export function bindings(event, state, story) {
 }
 
 const PLOT_ARMOUR = ['dead', 'gone'];
+const RARE_BOOST = 300;
 const SYMMETRIC = ['romance', 'rift'];
 
 // Rules that protect the main conflict until the climax settles it.
@@ -85,7 +86,7 @@ function allowed(event, binding, state, story, phase) {
 export const candidateKey = (event, binding) =>
   `${event.id}|${event.vars.map(v => `${v}=${binding[v]}`).join(',')}`;
 
-// ctx: phase, last family, used counts, genre, chaos (0 to 1), target tension, filter
+// ctx: phase, last family, used counts, genre, chaos (0 to 1), rare (0 to 1), target tension, filter
 export function candidates(events, state, story, ctx) {
   const out = [];
   for (const event of events) {
@@ -109,7 +110,9 @@ export function candidates(events, state, story, ctx) {
     const novelty = 0.12 ** used;
     const outcome = event.outcome ? ctx.endings[event.outcome] ?? 1 : 1;
     const raw = genre * transition * tension * (event.conflict ? 7 : 1) * closing * novelty * outcome;
-    const weight = Math.max(raw, 1e-9) ** (1.6 - 1.3 * ctx.chaos);
+    // Events that are uncommon in the corpus gain weight as rare goes up. At 0 nothing changes.
+    const boost = RARE_BOOST ** (ctx.rare * (event.rarity ?? 0));
+    const weight = Math.max(raw, 1e-9) ** (1.6 - 1.3 * ctx.chaos) * boost;
 
     // Focus: bindings with the protagonist or antagonist are favoured.
     const focus = options.map(b => {

@@ -1,4 +1,4 @@
-// List subgenres that still need outlines, with their file slugs: node corpus/next.js [count]
+// The full round in batches of four subgenres: node corpus/next.js shows what is left, node corpus/next.js <n> lists batch n
 import { existsSync, readFileSync } from 'node:fs';
 
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ'’]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -13,7 +13,14 @@ for (const s of all) {
   if (seen.has(s.slug)) throw new Error(`slug ${s.slug} is used by ${seen.get(s.slug)} and ${s.name}`);
   seen.set(s.slug, s.name);
 }
-const done = s => ['outlines', 'pilot/outlines'].some(d => existsSync(new URL(`${d}/${s.slug}.jsonl`, import.meta.url)));
-const left = all.filter(s => !done(s));
-console.log(`${all.length - left.length} of ${all.length} done`);
-for (const s of left.slice(0, Number(process.argv[2] || 20))) console.log(`${s.slug} | ${s.name} (${s.genre})`);
+const has = (s, ...dirs) => dirs.some(d => existsSync(new URL(`${d}/${s.slug}.jsonl`, import.meta.url)));
+const round = all.filter(s => !has(s, 'pilot/outlines'));
+const SIZE = 4;
+const show = s => console.log(`${s.slug} | ${s.name} (${s.genre})`);
+const n = Number(process.argv[2]);
+if (n) round.slice((n - 1) * SIZE, n * SIZE).forEach(show);
+else {
+  const left = round.map((s, i) => [s, Math.floor(i / SIZE) + 1]).filter(([s]) => !has(s, 'outlines'));
+  console.log(`${round.length - left.length} of ${round.length} written, ${Math.ceil(round.length / SIZE)} batches`);
+  console.log(`first unfinished batches: ${[...new Set(left.map(x => x[1]))].slice(0, 12).join(' ')}`);
+}

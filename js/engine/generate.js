@@ -7,16 +7,17 @@ import { compileEvents, candidates, candidateKey } from './grammar.js';
 export const VERSION = 1;
 
 export function prepare(raw) {
-  return { ...raw.worlds, ...raw.grammar, characters: raw.characters, events: compileEvents(raw.events) };
+  return { ...raw.worlds, ...raw.grammar, characters: raw.characters, events: compileEvents(raw.events.map(e => ({ ...e, rarity: raw.rarity[e.code] }))) };
 }
 
-// options: seed, genre, subgenre, conflict, structure, length, ending, twists, castSize, chaos,
+// options: seed, genre, subgenre, conflict, structure, length, ending, twists, castSize, chaos, rare,
 //   rerolls: { c2: 1, s5: 3 }, picks: { 5: candidateKey }. Anything left out is random.
 export function generate(bank, options = {}) {
   const seed = String(options.seed ?? 'plot');
   const rerolls = options.rerolls ?? {};
   const picks = options.picks ?? {};
   const chaos = options.chaos ?? 0.5;
+  const rare = options.rare ?? 0;
   const stream = name => makeRng(`${seed}:${name}:${rerolls[name] ?? 0}`);
 
   // Premise. Each choice has its own stream, so fixing one leaves the rest alone.
@@ -102,7 +103,7 @@ export function generate(bank, options = {}) {
   let place = null;
 
   const context = (phase, extra = {}) => ({
-    phase, last, used, chaos, conflict: conflict.id, endings, genre, transitions: bank.transitions, target: bank.tensionTargets[phase], ...extra,
+    phase, last, used, chaos, rare, conflict: conflict.id, endings, genre, transitions: bank.transitions, target: bank.tensionTargets[phase], ...extra,
   });
 
   const runScene = (phase, label, { mode = 'open', count = 1, twist = false } = {}) => {

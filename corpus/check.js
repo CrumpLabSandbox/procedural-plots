@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { basename } from 'node:path';
 
-const TITLES = /^(the|a|an|old|young|aunt|uncle|captain|dr\.?|doctor|father|mother|sister|brother|king|queen|prince|princess|lord|lady|sir|mrs?\.?|ms\.?|professor|sergeant|inspector|detective|lieutenant|pastor|reverend|colonel|major|commander|judge|chief|great|mayor|herr|frau|se[nñ]ora?|madame|monsieur)\s+/i;
+const TITLES = /^(the|a|an|old|young|aunt|uncle|captain|dr\.?|doctor|father|mother|sister|brother|king|queen|prince|princess|lord|lady|sir|mrs?\.?|ms\.?|professor|sergeant|inspector|detective|lieutenant|pastor|reverend|colonel|major|commander|judge|chief|great|mayor|herr|frau|se[nñ]ora?|madame|monsieur|emperor|empress|high|ambassador|constable|baron|baroness|count|countess|duke|duchess|general|private|corporal|admiral|bishop|abbot|abbess|senator|governor|president|coach|nurse|rabbi|imam|deputy|sheriff|marshal|master|mistress|grandmother|grandfather|granny|grandma|grandpa|cousin|little|big|saint|st\.?)\s+/i;
 const KEYS = ['cast', 'id', 'points', 'setting', 'title'];
 let problems = 0, plots = 0, words = 0;
 const report = text => { problems++; console.log(text); };
