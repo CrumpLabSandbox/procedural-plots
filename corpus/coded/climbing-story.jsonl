@@ -1,0 +1,4 @@
+{"id":"climbing-story-05","codes":["undertake","illness","refuse","tell.warn","illness","protect","sacrifice","attempt.win","recover+loss","expose+punish","settle"],"ending":"win.cost","twist":"none"}
+{"id":"climbing-story-10","codes":["illness+loss","give","recruit+attempt.fail","make","undertake+quarrel","quarrel+recruit","attempt.fail+teach","teach","attempt.win","reconcile"],"ending":"better","twist":"none"}
+{"id":"climbing-story-15","codes":["undertake","tell.warn","find.thing+omen","omen","omen","find.evidence","persuade+refuse","escape","vanish","settle","omen"],"ending":"lose","twist":"none"}
+{"id":"climbing-story-20","codes":["undertake","recruit","obstacle","confront","hide+tell.explain","disaster+bond","sacrifice","attempt.win","arrive","death","give"],"ending":"win.cost","twist":"none"}
