@@ -1,0 +1,4 @@
+{"id":"custody-battle-05","codes":["death","refuse+betray","accuse","tell.explain","institution+loss","search+find.evidence","find.truth","threaten","gain","destroy+settle"],"ending":"win","twist":"none"}
+{"id":"custody-battle-10","codes":["attempt.win+undertake","obstacle","persuade","expose","find.truth","hide","find.truth+illness","expose+sacrifice","everyday","contact"],"ending":"better","twist":"none"}
+{"id":"custody-battle-15","codes":["quarrel","persuade","punish","hide","find.truth+bond","find.truth","give","fight+reconcile","institution","settle"],"ending":"better","twist":"none"}
+{"id":"custody-battle-20","codes":["find.person","persuade","travel+tell.explain","disbelieve","institution","attempt.fail","contact","attempt.win","illness+death","gain+refuse"],"ending":"win.cost","twist":"none"}

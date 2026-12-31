@@ -1,0 +1,4 @@
+{"id":"revenge-western-05","codes":["death.found","mistake","search+find.evidence","find.evidence","find.person+tell.explain","tell.confess","confront+fight","kill","ritual","leave+settle"],"ending":"win.cost","twist":"known"}
+{"id":"revenge-western-10","codes":["undertake","kill+mistake","tell.explain","find.truth","plan","find.person+resolve","bond","confront","sacrifice+kill","tell.explain"],"ending":"better","twist":"identity"}
+{"id":"revenge-western-15","codes":["hide","gain","deceive","fight+punish","find.evidence+confront","tell.confess","disaster+capture","resolve","protect+illness","tell.confess+death","settle"],"ending":"better","twist":"known"}
+{"id":"revenge-western-20","codes":["kill+capture","capture+death","teach","arrive","give","find.truth","tell.confess","arrive+persuade","refuse","settle"],"ending":"better","twist":"none"}

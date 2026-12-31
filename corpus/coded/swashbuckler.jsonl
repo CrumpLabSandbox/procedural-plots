@@ -1,0 +1,4 @@
+{"id":"swashbuckler-05","codes":["disguise","tell.explain","fight+love.declare","love.declare","capture+mistake","protect+disguise","find.truth","disguise","protect","leave+settle"],"ending":"win","twist":"identity"}
+{"id":"swashbuckler-10","codes":["make+betray","bargain","disguise","deceive","escape","attempt.win","sacrifice","protect","punish+loss","escape+give"],"ending":"mixed","twist":"none"}
+{"id":"swashbuckler-15","codes":["threaten","undertake+disguise","interrupt+fight","tell.explain","bargain","find.thing+loss","tell.confess","confront","sacrifice+punish","attempt.win+give"],"ending":"mixed","twist":"culprit"}
+{"id":"swashbuckler-20","codes":["disaster+undertake","capture+deceive","bond+fight","protect","find.truth","steal","betray+kill","protect","punish+give","arrive"],"ending":"win.cost","twist":"none"}

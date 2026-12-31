@@ -1,0 +1,4 @@
+{"id":"farm-succession-05","codes":["death","threaten","find.truth","tell.explain+fight","reconcile+plan","bargain","refuse+deceive","attempt.win+illness","gain","give+reconcile"],"ending":"win.cost","twist":"none"}
+{"id":"farm-succession-10","codes":["gain","loss","plan","find.truth","accuse","betray","confront","tell.confess","tell.confess","punish+refuse","gain"],"ending":"mixed","twist":"motive"}
+{"id":"farm-succession-15","codes":["undertake","death+omen","travel+find.person","bargain","tell.explain+find.truth","persuade","find.truth","give","attempt.win","gain+ritual"],"ending":"win","twist":"identity"}
+{"id":"farm-succession-20","codes":["illness","quarrel","tell.explain","hide+loss","disaster","bargain","recover+persuade","refuse","give","loss","settle"],"ending":"mixed","twist":"none"}
