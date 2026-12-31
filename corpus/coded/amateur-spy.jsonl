@@ -1,0 +1,4 @@
+{"id":"amateur-spy-05","codes":["recruit","overhear+make","persuade","deceive","tell.explain","tell.explain","persuade+refuse","protect","attempt.win","find.truth+capture","punish"],"ending":"win.cost","twist":"none"}
+{"id":"amateur-spy-10","codes":["recruit","threaten","overhear","deceive","tell.explain","undertake","deceive","find.truth","tell.confess","expose","loss+travel"],"ending":"mixed","twist":"enemy"}
+{"id":"amateur-spy-15","codes":["recruit","refuse","undertake","bond","overhear+tell.explain","tell.explain","find.truth","sacrifice+deceive","gain","kill","grieve"],"ending":"win.cost","twist":"none"}
+{"id":"amateur-spy-20","codes":["bargain","everyday","death.found","bargain","deceive","tell.warn","plan","expose","leave","give","gain"],"ending":"win","twist":"none"}

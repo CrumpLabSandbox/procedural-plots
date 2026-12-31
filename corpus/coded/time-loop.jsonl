@@ -1,0 +1,4 @@
+{"id":"time-loop-05","codes":["omen","attempt.fail","arrive","tell.explain","attempt.fail","tell.explain","find.truth","bond","transform","escape","omen"],"ending":"win","twist":"none"}
+{"id":"time-loop-10","codes":["attempt.fail+omen","attempt.win+accuse","attempt.fail","teach","transform","find.evidence","find.truth","bond","bond","gain","settle"],"ending":"better","twist":"none"}
+{"id":"time-loop-15","codes":["disbelieve","omen","everyday","search","find.truth","disbelieve","teach+attempt.fail","protect","capture","tell.explain","leave"],"ending":"win","twist":"none"}
+{"id":"time-loop-20","codes":["steal+kill","omen","attempt.fail","kill+omen","kill+illness","give","tell.explain","find.truth","give","threaten+reconcile","escape+tell.confess"],"ending":"better","twist":"none"}

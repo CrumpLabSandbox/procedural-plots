@@ -1,0 +1,4 @@
+{"id":"teen-detective-05","codes":["illness+attempt.win","find.evidence+hide","tell.explain","punish","find.evidence","tell.confess","find.truth","capture","attempt.win","punish+refuse"],"ending":"win","twist":"culprit"}
+{"id":"teen-detective-10","codes":["omen","persuade","find.evidence","find.evidence","find.truth","overhear","capture","refuse+tell.explain","punish","gain"],"ending":"win","twist":"fake"}
+{"id":"teen-detective-15","codes":["disaster","death.found","accuse","find.evidence","find.evidence","vanish","find.person+find.truth","tell.confess","bond","deceive","contact"],"ending":"win","twist":"culprit"}
+{"id":"teen-detective-20","codes":["illness","find.truth","institution+make","tell.explain","threaten","bargain","find.truth","expose","recover+tell.explain","punish","settle"],"ending":"mixed","twist":"none"}

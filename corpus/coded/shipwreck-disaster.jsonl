@@ -1,0 +1,4 @@
+{"id":"shipwreck-disaster-05","codes":["resolve","disaster","escape","disaster+hide","undertake+recruit","find.person","tell.explain","death.found","refuse","uprising+attempt.win"],"ending":"mixed","twist":"none"}
+{"id":"shipwreck-disaster-10","codes":["undertake","hide","disaster","attempt.fail","sacrifice","protect","contact+mistake","destroy","protect+death","tell.confess+punish"],"ending":"win.cost","twist":"none"}
+{"id":"shipwreck-disaster-15","codes":["bargain","undertake","find.evidence","protect+punish","disaster","protect","obstacle","attempt.win","accuse","expose","death+leave"],"ending":"win","twist":"none"}
+{"id":"shipwreck-disaster-20","codes":["undertake","tell.warn","disaster","death","find.evidence","give+undertake","protect","accuse+punish","deceive","attempt.win+gain"],"ending":"win","twist":"none"}

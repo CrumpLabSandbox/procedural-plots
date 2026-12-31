@@ -1,0 +1,4 @@
+{"id":"clever-peasant-05","codes":["threaten","persuade","institution","tell.confess","deceive","hide","find.truth","expose","punish+gain","love.declare"],"ending":"win","twist":"none"}
+{"id":"clever-peasant-10","codes":["bargain","attempt.fail+loss","undertake","other: agrees with an opponent to deny him an argument","other: agrees with an opponent to deny him an argument","other: agrees with an opponent to deny him an argument","attempt.win","institution","give","refuse","gain"],"ending":"win","twist":"none"}
+{"id":"clever-peasant-15","codes":["steal+capture","undertake+capture","deceive","other: suspects submit to a test of truth","disbelieve","refuse","deceive","tell.confess","find.thing","refuse","attempt.win+gain"],"ending":"win","twist":"culprit"}
+{"id":"clever-peasant-20","codes":["institution","everyday","threaten","deceive","institution","deceive","gain","transform+refuse","grieve","disguise","settle"],"ending":"win","twist":"none"}
