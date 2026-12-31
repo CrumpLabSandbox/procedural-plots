@@ -34,6 +34,8 @@ export class State {
         this.facts.delete(`unowned(${object})`);
       }
       this.facts.add(fact);
+      // A wound may heal, but the scar stays.
+      if (e.name === 'hurt') this.facts.add(ground({ name: 'scarred', args: e.args }, binding));
       if (PERMANENT.includes(e.name)) {
         const id = binding[e.args[0]];
         for (const u of UNAVAILABLE) if (!PERMANENT.includes(u)) this.facts.delete(`${u}(${id})`);

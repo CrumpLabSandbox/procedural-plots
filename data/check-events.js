@@ -14,7 +14,7 @@ const { transitions } = read('grammar.json');
 const FAMILIES = [...Object.keys(transitions).filter(k => k !== 'start'), 'climax', 'epilogue'];
 const PHASES = ['setup', 'rising', 'crisis', 'resolution', 'climax', 'epilogue'];
 const KINDS = ['present', 'historical', 'fantasy', 'future', 'mythic'];
-const FACTS = 'trusts loves resents suspects owes kin elder protagonist antagonist hurt captive away offstage dead gone missing about knows public has unowned mainObject mainSecret victim beloved destroyed'.split(' ');
+const FACTS = 'trusts loves resents suspects owes kin elder protagonist antagonist hurt scarred captive away offstage dead gone missing about knows public has unowned mainObject mainSecret victim beloved destroyed'.split(' ');
 const KEYS = 'id family code tension genres kinds from odd phases conflict outcome requires effects opens closes text plant'.split(' ');
 const PATTERN = /^[!-]?(\w+)\(([A-Z](?:,[A-Z])*)\)$/;
 const name = p => PATTERN.exec(p)?.[1];
@@ -45,7 +45,7 @@ for (const file of wanted) {
     for (const k of e.kinds ?? []) if (!KINDS.includes(k)) report(e, `kind ${k}`);
     for (const p of e.phases ?? []) if (!PHASES.includes(p)) report(e, `phase ${p}`);
     if (e.phases?.includes('resolution') && !e.closes?.length) report(e, 'in the resolution, but closes nothing');
-    if (file !== 'core.json' && e.closes?.length && e.opens?.length && e.family !== 'twist') report(e, 'closes and opens');
+    if (file !== 'core.json' && e.closes?.length && e.opens?.length && e.family !== 'twist' && !e.effects?.some(p => name(p) === 'dead')) report(e, 'closes and opens');
 
     const conditions = [...(e.requires ?? []), ...(e.effects ?? [])];
     for (const p of [...conditions, ...(e.opens ?? []), ...(e.closes ?? [])]) if (!PATTERN.test(p)) report(e, `bad pattern ${p}`);

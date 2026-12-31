@@ -87,7 +87,7 @@ export function bindings(event, state, story, fixed = {}) {
 
 const PLOT_ARMOUR = ['dead', 'gone'];
 const RARE_BOOST = 300;
-const ODD = 0.12;
+const ODD = 0.05;
 const GENRE = 7;
 const CORPUS_POWER = 0.5;
 const CORPUS_LIMIT = 2;
@@ -144,8 +144,9 @@ export function candidates(events, state, story, ctx) {
     if (used && !event.closes.length) continue;
     if (event.opens.length && !event.closes.length && state.threads.size >= story.maxThreads) continue;
 
-    // A genre can ban a family of events, but not the ending of something already begun.
-    const genre = Math.max(ctx.families[event.family] ?? 1, event.closes.length && ctx.phase === 'resolution' ? 0.05 : 0);
+    // A genre can ban a family of events, but not one written for that genre, nor the ending of something already begun.
+    const floor = event.genres ? 0.5 : event.closes.length && ctx.phase === 'resolution' ? 0.05 : 0;
+    const genre = Math.max(ctx.families[event.family] ?? 1, floor);
     if (genre === 0) continue;
     const options = bindings(event, state, story).filter(b =>
       allowed(event, b, state, story, ctx.phase) && (!ctx.bindingFilter || ctx.bindingFilter(event, b)));

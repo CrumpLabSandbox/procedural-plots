@@ -6,7 +6,7 @@ A procedural plot generator. It samples from banks of genres, characters, places
 
 Set what you care about and leave the rest random. You can reroll one character or everything from one scene on, choose a different next event, share a plot by link, read it as [a film script](https://crumplabsandbox.github.io/procedural-plots/script.html), and download it as JSON or Markdown.
 
-The banks hold 40 genres, 1,000 subgenres, 218 worlds, 112,000 names, 4,300 jobs, 1,000 objects, 1,248 events, 64 subplots and 331 conversation moves. You can [browse them all](https://crumplabsandbox.github.io/procedural-plots/banks.html). [PLAN.md](PLAN.md) covers what comes next, including turning a plot into a short movie. [CINEMA.md](CINEMA.md) plans a second generator that decides how that movie is filmed.
+The banks hold 40 genres, 1,000 subgenres, 218 worlds, 112,000 names, 4,300 jobs, 1,000 objects, 1,728 events, 64 subplots and 331 conversation moves. You can [browse them all](https://crumplabsandbox.github.io/procedural-plots/banks.html). [PLAN.md](PLAN.md) covers what comes next, including turning a plot into a short movie. [CINEMA.md](CINEMA.md) plans a second generator that decides how that movie is filmed.
 
 ## Run it locally
 

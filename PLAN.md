@@ -2,7 +2,7 @@
 
 Generate new storyboards by sampling from large banks (genres, names, traits, occupations, places, events) under a transition grammar that decides what can happen next. The tool is a static website. Any plot can be exported as a file and handed to Claude to make a movie of about 5 minutes.
 
-**Status:** phases 1, 2, 4, 5 and 6 are built. The full round of the corpus study in section 5 is under way. The movie comes next. Site: https://crumplabsandbox.github.io/procedural-plots/
+**Status:** phases 1 to 6 are built. The corpus study in section 5 is [written up here](corpus/REPORT.md). The movie comes next. Site: https://crumplabsandbox.github.io/procedural-plots/
 
 ## 1. The main design decision
 
@@ -142,7 +142,7 @@ Writing banks top-down only yields the categories we think of. The second route 
 | Main | 100 | 2,500 | 400,000 | Find the categories |
 | Full | 1,000 | 25,000 | 4 million | Fill the banks and measure genre differences |
 
-All three rounds will run. The full round is there for the **rare events**, which a smaller corpus would miss. Its 1,000 subgenres are listed in `corpus/subgenres.json`. The new-category curve is checked after each round, to show what the extra plots are adding.
+The full round has run, on 991 of the subgenres. It is there for the **rare events**, which a smaller corpus would miss. Its 1,000 subgenres are listed in `corpus/subgenres.json`. The new-category curve is checked after each round, to show what the extra plots are adding.
 
 **Step 2: open coding.** Read a sample of about 300 plots and label every plot point in plain words, without a fixed list. Do the same for characters, places, objects, stakes, twists and endings.
 
@@ -167,8 +167,8 @@ All three rounds will run. The full round is there for the **rare events**, whic
 **The bias to guard against.** These plots show Claude's habits and are not a sample of the world's stories. The same names, reveals and tidy endings will recur. So:
 
 - Overused patterns are marked as clichés and given *lower* weight. Frequency shows what is typical, not what is good.
-- Categories are compared with Propp, Polti and *Plotto*. Anything they have that the corpus lacks is a gap to fill by hand.
-- A set of human-written plot summaries, if a suitably licensed one is found, is coded with the same codebook for comparison.
+- Categories are to be compared with Propp, Polti and *Plotto* (**not done yet**). Anything they have that the corpus lacks is a gap to fill by hand.
+- A set of human-written plot summaries, if a suitably licensed one is found, will be coded with the same codebook for comparison.
 
 Outputs live in `corpus/`: the outlines, the codebook, the coded data and a short report. The finished generator can be coded the same way, to compare its variety with the corpus.
 
@@ -208,9 +208,9 @@ The engine has no browser code, so the same files run in Node for tests and for 
 |---|---|---|
 | 1. Engine with small banks (**built**) | 176 events, 12 genres, 138 subgenres, 13 twists | 1,000 seeds all finish with no broken rules |
 | 2. Site (**built**) | Generate, storyboard, reroll, pick the next event, export | Works on phone and desktop |
-| 3. Corpus study (**under way**) | A codebook, 25,000 outlines and measured transitions | All 1,000 subgenres are written and coded |
+| 3. Corpus study (**built**) | A codebook, 24,775 outlines and measured transitions | The subgenres are written, and four plots of each are coded |
 | 4. Big banks (**built**) | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
-| 5. Full grammar (**built**) | 1,248 events, 331 conversation moves, 34 structures, 64 subplots | Quality checks below pass |
+| 5. Full grammar (**built**) | 1,728 events, 331 conversation moves, 34 structures, 64 subplots | Quality checks below pass |
 | 6. Exploration tools (**built**) | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
 | 7. First movie (**animatic ready for approval**) | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |
 

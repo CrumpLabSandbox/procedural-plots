@@ -44,6 +44,7 @@ One event per line in a JSON array:
 | `elder(A,B)` | A is at least 17 years older. Condition only |
 | `protagonist(A)` `antagonist(A)` | Condition only |
 | `hurt(A)` `captive(A)` `away(A)` | Injured, held, lost or absent. Someone captive or away can't act until freed or found |
+| `scarred(A)` | Was hurt at some point. Set by `hurt`, and stays after the wound heals |
 | `offstage(A)` | Has not appeared yet. Only for arrivals: require it and remove it |
 | `dead(A)` `gone(A)` | Never comes back |
 | `about(S,A)` `knows(A,S)` `public(S)` | Secrets. An event with {S} must require `about(S,X)` for someone in it, or `knows` |

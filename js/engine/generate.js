@@ -4,11 +4,14 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, compileMoves, compileArcs, possible, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 7;
+export const VERSION = 8;
 
-const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life'].map(f => `events/${f}`);
+const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life', 'odd-1', 'odd-2'].map(f => `events/${f}`);
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
 export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'origins', ...WORLD_FILES];
+
+const SEA = /\b(sea|tide|pier|harbour|gulls)\b/i;
+const SHORE = /\b(sea|seaside|island|harbour|port|pier|quay|dock|docks|beach|coast|coastal|shore|ship|ferry|lighthouse|fishing|tide|tidal|jetty)\b/i;
 
 export function prepare(raw) {
   const worlds = { ...raw.worlds.worlds };
@@ -126,7 +129,9 @@ export function generate(bank, options = {}) {
 
   // Each part of the story has its weather, and some scenes have a sound.
   const labels = [...new Set(plan.map(p => p.label))];
-  const skies = bank.noWeather.includes(worldId) ? [] : stream('weather').sample(things('weathers'), labels.length);
+  // The sea and its tides need a place on the coast.
+  const coastal = SHORE.test(`${world.label}, ${setting}`);
+  const skies = bank.noWeather.includes(worldId) ? [] : stream('weather').sample(things('weathers').filter(w => coastal || !SEA.test(w)), labels.length);
   const sounds = stream('sounds').sample(things('sounds'), 40);
 
   // Subplots run beside the main story, each at its own pace. Some end after the climax.
