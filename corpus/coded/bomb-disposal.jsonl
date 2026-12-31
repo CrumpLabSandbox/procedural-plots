@@ -1,0 +1,4 @@
+{"id":"bomb-disposal-05","codes":["overhear","plan","undertake","find.thing","attempt.win+find.evidence","find.person","bond","kill","attempt.win","refuse"],"ending":"win.cost","twist":"none"}
+{"id":"bomb-disposal-10","codes":["find.evidence","accuse","destroy","find.evidence","tell.explain+institution","obstacle","bond","attempt.win+find.evidence","capture","gain"],"ending":"win","twist":"culprit"}
+{"id":"bomb-disposal-15","codes":["find.thing","arrive+institution","obstacle","find.evidence","institution","institution","obstacle","attempt.win+illness","deceive","settle"],"ending":"win.cost","twist":"none"}
+{"id":"bomb-disposal-20","codes":["disaster","undertake","death+accident","capture","persuade","refuse","teach","threaten","attempt.win","leave+give"],"ending":"win.cost","twist":"none"}

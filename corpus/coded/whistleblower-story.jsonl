@@ -1,0 +1,4 @@
+{"id":"whistleblower-story-05","codes":["find.truth","find.truth","threaten","kill","escape+protect","tell.explain","find.truth","threaten","attempt.win","expose","punish+tell.confess"],"ending":"win.cost","twist":"self"}
+{"id":"whistleblower-story-10","codes":["find.evidence","tell.explain","accuse","persuade","refuse","hide+escape","capture","persuade","expose+refuse","gain","leave+give"],"ending":"win.cost","twist":"none"}
+{"id":"whistleblower-story-15","codes":["loss+tell.explain","give+hide","refuse","search","bargain","mistake","expose","attempt.fail","expose","gain","quarrel"],"ending":"win.cost","twist":"none"}
+{"id":"whistleblower-story-20","codes":["institution+deceive","illness","deceive+find.evidence","accuse","threaten","make","undertake","betray+capture","obstacle","expose+leave","punish+bond"],"ending":"win.cost","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"retired-detective-05","codes":["death","capture","search","find.truth","tell.warn","find.evidence","find.evidence","tell.confess","deceive+sacrifice","punish+settle"],"ending":"win.cost","twist":"culprit"}
+{"id":"retired-detective-10","codes":["refuse","persuade","find.evidence","tell.explain","find.evidence","tell.explain","find.truth","grieve","plan","capture+make"],"ending":"win","twist":"culprit"}
+{"id":"retired-detective-15","codes":["institution","find.evidence","hide","find.evidence","undertake","threaten","hide","kill","undertake","expose","ritual"],"ending":"win.cost","twist":"none"}
+{"id":"retired-detective-20","codes":["confront","threaten","destroy+undertake","find.truth","tell.explain","find.truth","protect","refuse","tell.confess+give","expose+punish","settle"],"ending":"better","twist":"culprit"}

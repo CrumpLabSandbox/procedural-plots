@@ -1,0 +1,4 @@
+{"id":"class-story-05","codes":["hide","give","overhear","illness+refuse","travel","attempt.fail+refuse","death+ritual","accuse","punish+leave"],"ending":"lose","twist":"none"}
+{"id":"class-story-10","codes":["disguise","bargain","find.truth","deceive","search","disguise+find.person","protect","disbelieve","expose+tell.confess","punish+settle"],"ending":"better","twist":"none"}
+{"id":"class-story-15","codes":["undertake","teach","gain+mistake","deceive","obstacle","gain","everyday","find.truth","loss","reconcile+loss"],"ending":"mixed","twist":"identity"}
+{"id":"class-story-20","codes":["arrive","ritual","undertake","teach","find.truth","persuade","tell.explain","give","gain","gain+make"],"ending":"reversal","twist":"none"}
