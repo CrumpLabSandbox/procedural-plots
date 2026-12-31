@@ -1,0 +1,4 @@
+{"id": "possession-story-05", "codes": ["omen+refuse", "tell.explain", "institution", "accuse", "hide", "institution", "refuse", "persuade", "tell.confess", "ritual+quarrel"], "ending": "better", "twist": "culprit"}
+{"id": "possession-story-10", "codes": ["find.evidence", "unrestrained", "capture+omen", "death+omen", "disaster", "protect", "obstacle", "illness+find.truth", "protect+destroy", "sacrifice", "death.found+mistake"], "ending": "reversal", "twist": "none"}
+{"id": "possession-story-15", "codes": ["arrive+omen", "omen", "everyday", "tell.explain", "steal+recover", "find.truth", "betray", "sacrifice", "destroy", "recover"], "ending": "win.cost", "twist": "known"}
+{"id": "possession-story-20", "codes": ["omen", "find.evidence", "tell.explain", "bargain", "resolve", "illness", "accuse", "attempt.win", "recover", "omen", "omen"], "ending": "reversal", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "railroad-story-05", "codes": ["disaster", "undertake", "death", "protect", "make", "expose+punish", "illness+undertake", "mistake", "protect", "punish+death"], "ending": "win.cost", "twist": "none"}
+{"id": "railroad-story-10", "codes": ["steal", "capture+accuse", "find.evidence", "find.truth", "bargain", "deceive", "destroy", "expose", "capture+expose", "gain+refuse"], "ending": "win", "twist": "culprit"}
+{"id": "railroad-story-15", "codes": ["find.evidence", "accuse", "find.evidence", "find.thing", "find.truth", "hide", "threaten", "kill", "steal", "death", "escape"], "ending": "win", "twist": "none"}
+{"id": "railroad-story-20", "codes": ["institution", "find.truth", "bargain", "tell.warn", "undertake+institution", "kill", "find.thing", "threaten", "gain", "undertake"], "ending": "mixed", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "desert-crossing-05", "codes": ["persuade", "obstacle+destroy", "sacrifice+death", "find.truth", "destroy+give", "arrive", "sacrifice", "travel", "death", "arrive+hide"], "ending": "win.cost", "twist": "none"}
+{"id": "desert-crossing-10", "codes": ["bargain", "obstacle+vanish", "illness", "illness", "death.found", "persuade", "contact", "arrive", "give+tell.warn", "protect+search"], "ending": "win.cost", "twist": "none"}
+{"id": "desert-crossing-15", "codes": ["recruit", "vanish", "steal", "find.evidence", "illness+refuse", "protect+refuse", "death.found", "death.found", "death.found+bargain", "deceive", "disbelieve"], "ending": "lose", "twist": "fake"}
+{"id": "desert-crossing-20", "codes": ["disaster", "quarrel", "travel", "make", "tell.confess+death", "reconcile", "obstacle", "find.thing", "undertake", "vanish", "settle"], "ending": "win.cost", "twist": "none"}

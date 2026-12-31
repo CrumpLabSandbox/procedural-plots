@@ -1,0 +1,4 @@
+{"id": "tragedy-05", "codes": ["bargain+betray", "mistake", "gain+tell.explain", "persuade", "deceive", "fight+death", "accuse", "hide", "gain", "tell.confess", "quarrel+death"], "ending": "lose", "twist": "none"}
+{"id": "tragedy-10", "codes": ["sacrifice", "teach", "make", "tell.explain", "mistake+deceive", "illness", "persuade", "find.truth", "attempt.win", "loss", "hide"], "ending": "win.cost", "twist": "motive"}
+{"id": "tragedy-15", "codes": ["teach", "illness+disbelieve", "hide", "tell.warn", "bargain", "persuade", "refuse", "tell.warn+disbelieve", "attempt.win+death", "tell.confess", "refuse"], "ending": "lose", "twist": "none"}
+{"id": "tragedy-20", "codes": ["undertake", "sacrifice", "find.truth", "hide", "disbelieve+quarrel", "bargain", "tell.confess", "undertake", "kill", "gain", "ritual+leave"], "ending": "win.cost", "twist": "none"}
