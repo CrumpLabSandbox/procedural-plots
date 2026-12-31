@@ -1,0 +1,4 @@
+{"id":"fox-spirit-05","codes":["bargain","deceive","find.evidence","confront+tell.confess","threaten","deceive+give","punish","threaten","deceive","love.declare+settle","arrive"],"ending":"win","twist":"none"}
+{"id":"fox-spirit-10","codes":["find.thing","arrive+grieve","hide","threaten","illness","bargain","arrive+confront","give","transform","loss","bond+travel"],"ending":"better","twist":"none"}
+{"id":"fox-spirit-15","codes":["illness+protect","omen","find.truth+hide","arrive+accuse","capture+betray","deceive+protect","kill","protect+kill","death.found","ritual","settle"],"ending":"win.cost","twist":"none"}
+{"id":"fox-spirit-20","codes":["love.declare+give","find.evidence","bargain","tell.explain+give","love.declare+find.truth","capture","tell.confess","illness","persuade","escape","arrive+give"],"ending":"win","twist":"known"}

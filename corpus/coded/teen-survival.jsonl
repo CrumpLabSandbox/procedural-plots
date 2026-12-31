@@ -1,0 +1,4 @@
+{"id":"teen-survival-05","codes":["disaster","obstacle","protect","bargain","deceive","find.truth","undertake","capture+protect","make+destroy","arrive+institution","give"],"ending":"win","twist":"none"}
+{"id":"teen-survival-10","codes":["disaster+protect","arrive+tell.warn","make+protect","refuse","everyday","bargain","refuse","illness+sacrifice","capture+protect","recover+protect","leave"],"ending":"win","twist":"none"}
+{"id":"teen-survival-15","codes":["capture","illness","attempt.fail","obstacle","bond","plan","undertake","attempt.win+illness","mistake","protect+return.dead","settle"],"ending":"win.cost","twist":"alive"}
+{"id":"teen-survival-20","codes":["institution","undertake+deceive","quarrel+obstacle","everyday","illness","protect+tell.explain","search+illness","unrestrained+tell.explain","protect+deceive","escape","settle"],"ending":"win.cost","twist":"none"}
