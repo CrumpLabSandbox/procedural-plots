@@ -1,0 +1,4 @@
+{"id":"tower-rescue-05","codes":["disaster","obstacle","hide","attempt.fail","find.truth","plan","obstacle","protect","give","death+accident","expose+give"],"ending":"win.cost","twist":"none"}
+{"id":"tower-rescue-10","codes":["disaster+capture","disaster","institution+hide","hide","contact","undertake","obstacle+uprising","attempt.win","protect","disaster","deceive+punish"],"ending":"win.cost","twist":"none"}
+{"id":"tower-rescue-15","codes":["disaster","obstacle","obstacle","obstacle","refuse","plan","attempt.win","protect","escape","obstacle+escape","protect+love.declare"],"ending":"win","twist":"none"}
+{"id":"tower-rescue-20","codes":["teach","refuse","disaster","mistake","find.truth","institution","undertake","find.person+mistake","protect","punish+gain","gain"],"ending":"win","twist":"none"}

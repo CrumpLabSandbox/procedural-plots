@@ -1,0 +1,4 @@
+{"id":"talking-to-the-dead-05","codes":["deceive","bargain","attempt.fail","omen","find.truth","accuse","omen","bargain+find.truth","expose","tell.confess+loss","settle"],"ending":"reversal","twist":"identity"}
+{"id":"talking-to-the-dead-10","codes":["everyday","tell.warn","expose","institution","death","omen","protect","teach","tell.explain","attempt.win+leave","settle"],"ending":"win","twist":"none"}
+{"id":"talking-to-the-dead-15","codes":["omen","gain","gain","tell.warn","deceive","illness","deceive","tell.confess","tell.confess","punish","give+omen"],"ending":"better","twist":"none"}
+{"id":"talking-to-the-dead-20","codes":["omen+persuade","refuse+obstacle","undertake","recruit","deceive","disguise","obstacle","leave","love.declare+tell.confess","persuade","settle+teach"],"ending":"win","twist":"none"}
