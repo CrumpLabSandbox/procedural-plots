@@ -43,13 +43,16 @@ export function generate(bank, options = {}) {
   const conflict = bank.conflicts.find(c => c.id === options.conflict) ??
     stream('conflict').weighted(bank.conflicts, c => genre.conflicts[c.id] ?? 0.1);
   const structure = bank.structures.find(s => s.id === options.structure) ??
-    stream('structure').weighted(bank.structures, s => (genre.structures?.includes(s.id) ? 4 : ['three_act', 'five_act', 'kishotenketsu'].includes(s.id) ? 1 : 0));
+    stream('structure').weighted(bank.structures, s => (s.weight ?? 0) + (genre.structures.includes(s.id) ? 2 : 0));
   const lengthId = bank.lengths[options.length] ? options.length : 'standard';
   const length = bank.lengths[lengthId];
   const twistCount = options.twists ?? length.twists;
   const theme = stream('theme').pick(bank.things.themes);
   const tone = stream('tone').pick(bank.things.tones);
-  const endings = options.ending ? { win: 0, lose: 0, mixed: 0, [options.ending]: 1 } : genre.endings ?? { win: 1.3, mixed: 1.2, lose: 1 };
+  // A structure such as tragedy shifts the genre's usual endings.
+  const usual = genre.endings ?? { win: 1.3, mixed: 1.2, lose: 1 };
+  const endings = options.ending ? { win: 0, lose: 0, mixed: 0, [options.ending]: 1 }
+    : Object.fromEntries(Object.entries(usual).map(([k, w]) => [k, w * (structure.endings?.[k] ?? 1)]));
 
   const castSize = options.castSize ?? { short: 5, standard: 6, long: 8 }[lengthId];
   const people = Object.fromEntries(Object.entries(bank.characters).map(([k, v]) => [k, fitting(v, k)]));
@@ -120,13 +123,15 @@ export function generate(bank, options = {}) {
   const used = {};
   const plants = [];
   let last = 'start';
+  let tension;
   let place = null;
 
   const context = (phase, extra = {}) => ({
-    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, target: bank.tensionTargets[phase], ...extra,
+    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, target: tension ?? bank.tensionTargets[phase], ...extra,
   });
 
-  const runScene = (phase, label, { mode = 'open', count = 1, twist = false } = {}) => {
+  const runScene = (phase, label, { mode = 'open', count = 1, twist = false, target } = {}) => {
+    tension = target;
     const n = scenes.length;
     const rng = stream(`s${n}`);
     if (!place || rng.chance(0.75)) place = rng.pick(places.filter(p => p !== place));
@@ -240,7 +245,7 @@ export function generate(bank, options = {}) {
   };
 
   // Tell the story
-  plan.forEach(({ phase, label }, i) => {
+  plan.forEach(({ phase, label, tension: planned }, i) => {
     if (phase === 'climax') {
       const isLast = i === plan.length - 1;
       if (!isLast) { runScene('crisis', label, { twist: twistScenes.has(i) }); return; }
@@ -249,7 +254,7 @@ export function generate(bank, options = {}) {
       return;
     }
     const doubled = stream(`double${i}`).chance(lengthId === 'short' ? 0.55 : 0.4);
-    runScene(phase, label, { count: doubled ? 2 : 1, twist: twistScenes.has(i) });
+    runScene(phase, label, { count: doubled ? 2 : 1, twist: twistScenes.has(i), target: planned });
   });
   for (let guard = 0; guard < 12 && state.threads.size; guard++) {
     if (!runScene('resolution', 'Aftermath', { mode: 'close', count: 2 })) break;
@@ -384,7 +389,7 @@ const raw = (template, values) => template.replace(/\{(\w)\}/g, (_, v) => values
 
 function planScenes(structure, total) {
   const counts = structure.phases.map(([, , share]) => Math.max(1, Math.round(total * share / 100)));
-  return structure.phases.flatMap(([phase, label], i) => Array.from({ length: counts[i] }, () => ({ phase, label })));
+  return structure.phases.flatMap(([phase, label, , tension], i) => Array.from({ length: counts[i] }, () => ({ phase, label, tension })));
 }
 
 function placeTwists(plan, structure, count, rng) {

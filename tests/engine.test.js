@@ -125,6 +125,15 @@ test('every ending can be requested for every conflict', () => {
   }
 });
 
+test('every structure works at every length', () => {
+  for (const { id, phases } of bank.structures) for (const length of lengths) for (let i = 0; i < 5; i++) {
+    const p = generate(bank, { seed: `st${i}`, structure: id, length });
+    assert.equal(p.structure.id, id);
+    assert.ok(p.ending, `${id} ${length}`);
+    for (const [, label] of phases) assert.ok(p.scenes.some(s => s.label === label), `${id} ${length}: ${label}`);
+  }
+});
+
 test('every event is reachable and none dominates', { skip: SEEDS < 1000 }, () => {
   const count = {};
   for (const p of plots) for (const id of new Set(p.scenes.flatMap(s => s.events.map(e => e.id)))) count[id] = (count[id] ?? 0) + 1;
