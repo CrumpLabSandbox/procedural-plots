@@ -1,0 +1,4 @@
+{"id":"harvest-festival-05","codes":["find.thing","find.evidence","hide","accuse","omen","tell.confess+overhear","tell.confess","uprising","loss","leave+ritual"],"ending":"lose","twist":"culprit"}
+{"id":"harvest-festival-10","codes":["gain+plan","persuade","sacrifice","find.evidence","find.evidence+deceive","find.truth","expose","leave","confront+leave","settle+bond"],"ending":"win.cost","twist":"ally"}
+{"id":"harvest-festival-15","codes":["illness","institution+accuse","quarrel","find.evidence","protect","find.evidence","find.truth","tell.confess","recover","gain+reconcile"],"ending":"win","twist":"culprit"}
+{"id":"harvest-festival-20","codes":["ritual","refuse","arrive+recruit","tell.explain","find.truth","disaster+bond","other: asks after the son he disowned","tell.explain","persuade+reconcile","arrive+reconcile"],"ending":"win","twist":"identity"}

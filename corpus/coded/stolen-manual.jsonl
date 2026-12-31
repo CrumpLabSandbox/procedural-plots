@@ -1,0 +1,4 @@
+{"id":"stolen-manual-05","codes":["loss","undertake","attempt.fail","steal+bargain","betray","disguise","mistake","death+find.truth","attempt.win","arrive+teach","settle"],"ending":"win","twist":"fake"}
+{"id":"stolen-manual-10","codes":["accuse","persuade+find.evidence","accuse","disbelieve","fight+death","tell.explain","find.truth+find.thing","obstacle","plan+give","sacrifice","reconcile+loss"],"ending":"mixed","twist":"nothing"}
+{"id":"stolen-manual-15","codes":["steal","attempt.win","tell.explain","betray","deceive","tell.explain","hide","mistake","fight","kill","arrive+confront"],"ending":"lose","twist":"none"}
+{"id":"stolen-manual-20","codes":["undertake","undertake","deceive","interrupt","fight","find.truth","bond+deceive","fight","attempt.win","illness+quarrel","make"],"ending":"win","twist":"none"}

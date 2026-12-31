@@ -1,0 +1,4 @@
+{"id":"wildfire-05","codes":["disaster","arrive+obstacle","plan","tell.explain","find.evidence+deceive","tell.confess","escape+attempt.fail","protect","disaster","expose","give"],"ending":"win","twist":"none"}
+{"id":"wildfire-10","codes":["quarrel","disaster+obstacle","refuse","undertake","protect","find.evidence","mistake+protect","find.person","escape","quarrel","settle"],"ending":"win","twist":"none"}
+{"id":"wildfire-15","codes":["disaster+undertake","find.evidence","deceive","tell.explain","find.truth","tell.confess","leave","confront","tell.explain+expose","punish","settle"],"ending":"mixed","twist":"culprit"}
+{"id":"wildfire-20","codes":["find.person","refuse","gain","persuade","bargain","tell.confess","persuade","obstacle","death","death.found+expose","settle"],"ending":"mixed","twist":"none"}

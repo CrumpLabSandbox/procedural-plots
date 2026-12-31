@@ -1,0 +1,4 @@
+{"id":"case-file-05","codes":["death.found+vanish","accuse","hide","find.evidence","bargain","death.found","find.truth","tell.confess+expose","hide","leave+expose","refuse"],"ending":"win.cost","twist":"culprit"}
+{"id":"case-file-10","codes":["find.thing","attempt.fail","persuade","refuse","refuse+tell.explain","persuade","find.truth","plan","punish","reconcile","settle"],"ending":"win","twist":"none"}
+{"id":"case-file-15","codes":["find.thing","death.found","accuse","find.evidence","tell.explain","tell.explain","persuade","institution","escape","find.evidence","tell.confess"],"ending":"open","twist":"culprit"}
+{"id":"case-file-20","codes":["deceive","tell.explain+deceive","find.truth","expose","institution","persuade+mistake","tell.explain","expose+punish","institution","loss","attempt.fail+loss"],"ending":"lose","twist":"none"}

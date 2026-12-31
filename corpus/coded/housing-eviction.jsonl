@@ -1,0 +1,4 @@
+{"id":"housing-eviction-05","codes":["teach","find.truth","tell.confess","attempt.fail","tell.explain","obstacle","undertake+institution","loss","settle+leave"],"ending":"win.cost","twist":"none"}
+{"id":"housing-eviction-10","codes":["institution","hide","deceive+protect","bargain+refuse","betray+institution","punish+loss","find.person+protect","attempt.win","gain+leave"],"ending":"mixed","twist":"none"}
+{"id":"housing-eviction-15","codes":["loss+leave","make+teach","deceive","institution","plan","mistake","find.person","institution+loss","reconcile+refuse"],"ending":"better","twist":"none"}
+{"id":"housing-eviction-20","codes":["bargain","obstacle","institution","refuse+punish","destroy+find.truth","betray","find.truth+quarrel","travel+loss","reconcile","ritual"],"ending":"mixed","twist":"none"}
