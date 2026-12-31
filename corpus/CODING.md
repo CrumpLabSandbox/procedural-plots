@@ -13,3 +13,5 @@ Full coding is done for outlines 05, 10, 15 and 20 of each subgenre. For the oth
 
 - `corpus/coded/<slug>.jsonl`: the four fully coded outlines, with the `rare` field left out.
 - `corpus/rare/<slug>.jsonl`: all 25 outlines, one line each, `{"id": "...", "rare": "..."}`. `rare` follows the codebook's description. Leave it as `""` when nothing in the plot is unusual. Expect that to be common: being well told, or having an unusual setting, isn't enough. Ask whether you would be surprised to meet this event in ten other stories of any kind.
+- In speculative genres, record an event, not the premise. "A town where it never rains" is a premise; "a town sues the clouds" is an event.
+- `twist` counts a reveal at any point in the plot. If the main character is unclear, use the first cast member.

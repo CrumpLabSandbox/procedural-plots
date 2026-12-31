@@ -1,0 +1,4 @@
+{"id":"treasure-hunt-05","codes":["tell.explain","search","find.evidence","recruit","attempt.fail+destroy","find.thing","fight","find.truth","grieve","gain"],"ending":"better","twist":"fake"}
+{"id":"treasure-hunt-10","codes":["find.evidence","persuade","mistake","travel","attempt.win","find.truth","quarrel","find.evidence","find.thing","grieve","tell.confess"],"ending":"better","twist":"fake"}
+{"id":"treasure-hunt-15","codes":["find.thing","tell.explain","persuade+betray","capture+threaten","tell.confess","find.thing","bargain","accident","protect+punish","hide","ritual"],"ending":"better","twist":"none"}
+{"id":"treasure-hunt-20","codes":["disaster+find.evidence","tell.explain","protect","recruit+find.truth","threaten","protect+hide","find.evidence","tell.confess","sacrifice+death","kill","settle"],"ending":"better","twist":"none"}

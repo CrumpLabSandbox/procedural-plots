@@ -1,0 +1,4 @@
+{"id":"psychological-thriller-05","codes":["bond","find.evidence","accuse","find.truth","recruit","find.evidence","deceive","other: gives a secret command to someone feigning sleep","find.truth+deceive","find.truth+expose"],"ending":"win","twist":"ally"}
+{"id":"psychological-thriller-10","codes":["disaster","death","find.evidence","accuse","persuade","overhear","find.truth","find.truth","kill+tell.explain","death.found"],"ending":"mixed","twist":"nothing"}
+{"id":"psychological-thriller-15","codes":["arrive+find.evidence","tell.explain","deceive","find.evidence","accuse+persuade","find.evidence","find.truth","capture+deceive","threaten","protect"],"ending":"win","twist":"enemy"}
+{"id":"psychological-thriller-20","codes":["everyday","threaten","capture","deceive","find.truth","tell.confess","find.truth","tell.confess","capture","apologise"],"ending":"mixed","twist":"ally"}

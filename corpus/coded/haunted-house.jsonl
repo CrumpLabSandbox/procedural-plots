@@ -1,0 +1,4 @@
+{"id":"haunted-house-05","codes":["accident","deceive","omen","omen+find.evidence","omen","capture","protect+omen","omen+deceive","death","expose+settle"],"ending":"lose","twist":"none"}
+{"id":"haunted-house-10","codes":["arrive+tell.warn","omen","find.truth","omen","make","accuse+kill","vanish","vanish+attempt.fail","persuade","leave+find.truth"],"ending":"mixed","twist":"none"}
+{"id":"haunted-house-15","codes":["accuse","omen","find.truth","omen+capture","find.evidence","find.truth","capture","deceive","capture","transform","grieve"],"ending":"mixed","twist":"culprit"}
+{"id":"haunted-house-20","codes":["arrive","omen","omen","unrestrained","tell.explain","hide","omen","omen","tell.confess+give","death","refuse+institution"],"ending":"better","twist":"none"}

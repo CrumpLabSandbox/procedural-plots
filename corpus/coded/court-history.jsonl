@@ -1,0 +1,4 @@
+{"id":"court-history-05","codes":["bargain","refuse+bond","make","deceive","find.truth","deceive+teach","punish","protect+make","leave+refuse","settle"],"ending":"lose","twist":"none"}
+{"id":"court-history-10","codes":["punish","institution","plan","refuse","capture","protect","bargain","escape","punish","death+settle"],"ending":"better","twist":"none"}
+{"id":"court-history-15","codes":["capture","attempt.fail+threaten","persuade","give","death+make","deceive","bargain","attempt.fail+punish","gain","death+tell.confess"],"ending":"lose","twist":"none"}
+{"id":"court-history-20","codes":["hide","make+persuade","institution","recover+resolve","bargain","find.truth","expose+destroy","punish","tell.explain+give","escape","kill+gain"],"ending":"win.cost","twist":"known"}
