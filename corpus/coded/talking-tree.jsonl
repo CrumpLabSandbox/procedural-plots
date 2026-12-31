@@ -1,0 +1,4 @@
+{"id":"talking-tree-05","codes":["steal","tell.explain","bargain","sacrifice+tell.explain","deceive","tell.explain+find.person","escape","obstacle","protect","arrive","settle"],"ending":"win","twist":"none"}
+{"id":"talking-tree-10","codes":["loss","bargain","tell.explain","tell.explain","undertake+find.thing","capture","omen+escape","expose","gain","escape+protect","transform"],"ending":"win","twist":"none"}
+{"id":"talking-tree-15","codes":["bargain","leave","loss","threaten","persuade","find.person","find.truth","give","transform","give","settle"],"ending":"win","twist":"none"}
+{"id":"talking-tree-20","codes":["persuade","tell.confess","birth","everyday","threaten","sacrifice","refuse+undertake","fight","attempt.win","travel","travel"],"ending":"win","twist":"none"}
