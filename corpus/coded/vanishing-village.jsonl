@@ -1,0 +1,4 @@
+{"id":"vanishing-village-05","codes":["arrive","tell.explain","disbelieve","illness+persuade","accident","vanish","tell.explain","undertake","return.dead","omen"],"ending":"win.cost","twist":"rule"}
+{"id":"vanishing-village-10","codes":["disaster+protect","arrive+tell.explain","disbelieve","find.evidence","omen","tell.explain","tell.explain","persuade+hide","obstacle","tell.explain+ritual","death.found+ritual"],"ending":"better","twist":"identity"}
+{"id":"vanishing-village-15","codes":["accident","omen","tell.confess","attempt.fail","institution","capture+threaten","make","attempt.win","deceive","kill","destroy+give"],"ending":"win","twist":"rule"}
+{"id":"vanishing-village-20","codes":["undertake+omen","find.evidence","tell.explain","undertake+omen","find.truth","steal","attempt.fail","grieve","vanish","institution+attempt.fail","contact"],"ending":"win","twist":"none"}

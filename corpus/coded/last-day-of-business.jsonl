@@ -1,0 +1,4 @@
+{"id":"last-day-of-business-05","codes":["institution","find.truth","find.truth","institution","deceive","deceive","expose","overhear","punish","institution+gain"],"ending":"win.cost","twist":"none"}
+{"id":"last-day-of-business-10","codes":["plan","make","persuade+refuse","find.truth+give","bargain","deceive","tell.confess","tell.explain","give","recruit"],"ending":"mixed","twist":"none"}
+{"id":"last-day-of-business-15","codes":["institution+deceive","plan","hide","find.truth","bargain","deceive","interrupt","expose","hide+expose","expose+gain","death"],"ending":"win.cost","twist":"none"}
+{"id":"last-day-of-business-20","codes":["bargain","quarrel","tell.explain","tell.warn","persuade","ritual","obstacle","mistake","bargain","refuse","settle"],"ending":"win","twist":"none"}
