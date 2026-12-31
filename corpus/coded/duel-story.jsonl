@@ -1,0 +1,4 @@
+{"id":"duel-story-05","codes":["teach","fight+threaten","resolve","disguise","fight","interrupt","fight","escape","persuade","gain"],"ending":"win","twist":"none"}
+{"id":"duel-story-10","codes":["bargain","obstacle","find.truth","undertake","teach","refuse","fight","kill","threaten","escape+gain","ritual"],"ending":"win.cost","twist":"motive"}
+{"id":"duel-story-15","codes":["quarrel","undertake","undertake","deceive","disguise","fight","accident+interrupt","reconcile","punish","undertake+settle"],"ending":"win","twist":"none"}
+{"id":"duel-story-20","codes":["teach","deceive+steal","mistake+quarrel","undertake","find.truth+obstacle","fight","kill","arrive","mistake+fight","kill+teach"],"ending":"win.cost","twist":"none"}
