@@ -1,0 +1,4 @@
+{"id":"immigrant-story-05","codes":["find.thing","bargain","find.truth+loss","tell.confess","tell.confess","refuse","illness+loss","grieve","recover","resolve"],"ending":"lose","twist":"none"}
+{"id":"immigrant-story-10","codes":["plan","teach","persuade","refuse","threaten","persuade","attempt.win","attempt.win+expose","punish+accuse","obstacle","ritual"],"ending":"win.cost","twist":"none"}
+{"id":"immigrant-story-15","codes":["everyday","everyday","everyday","hide","vanish+steal","accuse","tell.explain","find.person+find.thing","sacrifice","leave","hide"],"ending":"lose","twist":"none"}
+{"id":"immigrant-story-20","codes":["institution","make","tell.explain","tell.explain","find.evidence","tell.explain","obstacle+find.evidence","persuade","institution","settle+give"],"ending":"mixed","twist":"none"}

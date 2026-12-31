@@ -1,0 +1,4 @@
+{"id":"robot-story-05","codes":["everyday","bond+tell.warn","overhear","accuse","attempt.fail+protect","other: a guardian carries off the child","capture+refuse","tell.confess","resolve+punish","institution+quarrel"],"ending":"mixed","twist":"none"}
+{"id":"robot-story-10","codes":["arrive","tell.warn","refuse","disaster+obstacle","obstacle","refuse","teach","obstacle+resolve","sacrifice+birth","ritual"],"ending":"win","twist":"none"}
+{"id":"robot-story-15","codes":["attempt.fail+undertake","institution","teach+hide","attempt.win+gain","find.evidence","capture","protect","confront","tell.confess+find.truth","leave+steal"],"ending":"better","twist":"none"}
+{"id":"robot-story-20","codes":["death+give","persuade","undertake","expose","overhear","deceive","tell.explain","institution","reconcile+give"],"ending":"better","twist":"motive"}

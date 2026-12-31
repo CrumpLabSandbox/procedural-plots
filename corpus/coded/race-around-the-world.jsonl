@@ -1,0 +1,4 @@
+{"id":"race-around-the-world-05","codes":["institution","bargain","tell.explain","recruit","protect","interrupt+punish","travel","arrive+mistake","attempt.win","gain+settle"],"ending":"win","twist":"none"}
+{"id":"race-around-the-world-10","codes":["disaster+bargain","undertake","obstacle","find.truth","disbelieve+threaten","persuade+expose","obstacle","recruit","attempt.fail","loss+recover","gain"],"ending":"better","twist":"fake"}
+{"id":"race-around-the-world-15","codes":["undertake","hide","tell.warn+illness","bond","illness+find.truth","threaten","tell.confess","persuade+refuse","travel+attempt.fail","arrive","reconcile"],"ending":"better","twist":"none"}
+{"id":"race-around-the-world-20","codes":["disaster","steal+undertake","tell.explain","protect","attempt.fail","threaten+bargain","bargain","sacrifice","attempt.win+recover","death.found","settle+refuse"],"ending":"win.cost","twist":"rule"}

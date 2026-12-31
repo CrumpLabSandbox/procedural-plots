@@ -1,0 +1,4 @@
+{"id":"small-town-horror-05","codes":["undertake","deceive","death.found","find.evidence","find.truth","omen","tell.confess","attempt.fail+destroy","refuse","settle"],"ending":"lose","twist":"identity"}
+{"id":"small-town-horror-10","codes":["omen","find.evidence","find.truth","omen+recruit","illness","find.truth","travel","undertake","attempt.win","death+illness"],"ending":"win.cost","twist":"none"}
+{"id":"small-town-horror-15","codes":["omen","disbelieve","death","find.evidence","betray","omen","find.truth","expose","fight","leave"],"ending":"reversal","twist":"self"}
+{"id":"small-town-horror-20","codes":["gain+tell.explain","arrive","gain+tell.warn","persuade+love.declare","omen+vanish","arrive","betray","bargain","kill+give","settle"],"ending":"win.cost","twist":"none"}

@@ -1,0 +1,4 @@
+{"id":"wagon-train-05","codes":["gain+accuse","persuade","quarrel","leave+plan","obstacle+loss","find.evidence","find.person","fight","gain","arrive+tell.confess"],"ending":"win.cost","twist":"enemy"}
+{"id":"wagon-train-10","codes":["obstacle","bargain","undertake+find.evidence","teach","give","death.found","find.evidence","tell.confess","protect","ritual+bond"],"ending":"win.cost","twist":"motive"}
+{"id":"wagon-train-15","codes":["omen","omen","tell.warn","death.found","find.truth","tell.explain","obstacle+omen","persuade+sacrifice","find.thing","vanish+omen"],"ending":"win.cost","twist":"identity"}
+{"id":"wagon-train-20","codes":["gain+obstacle","love.declare+bargain","bargain+destroy","make","bargain","undertake","accident","protect+attempt.win","gain","settle"],"ending":"win","twist":"none"}
