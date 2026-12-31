@@ -1,0 +1,4 @@
+{"id":"creature-story-05","codes":["make+omen","omen","vanish+deceive","find.evidence","tell.explain","find.truth","protect","death.found","destroy+omen"],"ending":"win","twist":"none"}
+{"id":"creature-story-10","codes":["omen","disbelieve","illness","find.evidence","find.truth","tell.warn","attempt.fail+disaster","attempt.win","settle"],"ending":"win","twist":"none"}
+{"id":"creature-story-15","codes":["disbelieve","find.evidence","find.evidence","tell.explain","find.person","protect+deceive","sacrifice","protect","punish"],"ending":"win.cost","twist":"none"}
+{"id":"creature-story-20","codes":["make","omen","persuade","arrive","kill","institution","death","give","leave+death.found"],"ending":"win.cost","twist":"none"}

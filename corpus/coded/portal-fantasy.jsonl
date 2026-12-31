@@ -1,0 +1,4 @@
+{"id":"portal-fantasy-05","codes":["find.thing","tell.explain","mistake","capture","undertake","find.truth","expose","institution+punish","protect+settle"],"ending":"win","twist":"none"}
+{"id":"portal-fantasy-10","codes":["mistake","gain","attempt.fail","find.truth","persuade","tell.explain","attempt.win+gain","sacrifice+punish","settle"],"ending":"better","twist":"identity"}
+{"id":"portal-fantasy-15","codes":["find.thing","tell.explain","tell.explain+betray","bargain","betray","kill+omen","fight","capture","loss+gain"],"ending":"win.cost","twist":"none"}
+{"id":"portal-fantasy-20","codes":["omen","find.person","bargain","resolve","deceive+transform","obstacle","find.truth","sacrifice","give"],"ending":"better","twist":"none"}

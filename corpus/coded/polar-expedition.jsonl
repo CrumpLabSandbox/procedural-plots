@@ -1,0 +1,4 @@
+{"id":"polar-expedition-05","codes":["plan","tell.warn","disbelieve+recruit","travel","obstacle","travel","destroy","travel+protect","loss+ritual","arrive","bargain+gain"],"ending":"mixed","twist":"none"}
+{"id":"polar-expedition-10","codes":["everyday","obstacle+persuade","threaten+deceive","find.truth","contact","find.evidence","find.truth+capture","disaster+death","protect","deceive","punish"],"ending":"win.cost","twist":"none"}
+{"id":"polar-expedition-15","codes":["disaster","quarrel","persuade","plan","ritual","make","obstacle","sacrifice","undertake","everyday","protect"],"ending":"win","twist":"none"}
+{"id":"polar-expedition-20","codes":["everyday","find.truth","hide","find.evidence","deceive","accident+protect","threaten","destroy+tell.confess","attempt.fail","bargain","protect"],"ending":"win","twist":"none"}
