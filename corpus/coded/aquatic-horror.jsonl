@@ -1,0 +1,4 @@
+{"id": "aquatic-horror-05", "codes": ["disaster", "vanish", "deceive", "find.evidence", "tell.warn", "omen", "deceive", "tell.confess", "kill", "settle"], "ending": "win.cost", "twist": "none"}
+{"id": "aquatic-horror-10", "codes": ["everyday", "recover+omen", "omen", "find.evidence", "find.truth", "find.truth", "refuse", "destroy+capture", "death+protect", "illness", "death"], "ending": "better", "twist": "rule"}
+{"id": "aquatic-horror-15", "codes": ["find.thing", "gain", "omen", "find.truth", "persuade+undertake", "find.thing+omen", "omen", "deceive", "kill", "leave+steal", "omen"], "ending": "win", "twist": "none"}
+{"id": "aquatic-horror-20", "codes": ["find.evidence", "omen+death.found", "mistake", "death.found", "find.truth", "attempt.win", "obstacle", "death", "contact", "omen", "escape"], "ending": "win.cost", "twist": "motive"}

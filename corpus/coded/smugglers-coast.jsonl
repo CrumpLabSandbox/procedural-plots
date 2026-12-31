@@ -1,0 +1,4 @@
+{"id": "smugglers-coast-05", "codes": ["institution", "undertake", "bargain", "destroy+refuse", "capture+punish", "bargain", "deceive", "attempt.win", "protect+destroy", "escape", "punish+obstacle"], "ending": "win.cost", "twist": "none"}
+{"id": "smugglers-coast-10", "codes": ["persuade", "undertake", "hide", "teach", "quarrel", "find.evidence", "tell.confess", "deceive", "punish", "undertake", "arrive+reconcile"], "ending": "better", "twist": "none"}
+{"id": "smugglers-coast-15", "codes": ["steal", "bargain", "arrive", "recruit", "steal+deceive", "death.found", "find.truth", "deceive", "kill", "travel", "give"], "ending": "better", "twist": "ally"}
+{"id": "smugglers-coast-20", "codes": ["institution+bargain", "refuse+betray", "tell.explain", "capture", "find.person", "escape", "escape+recruit", "deceive", "capture", "escape", "punish+give"], "ending": "win.cost", "twist": "none"}

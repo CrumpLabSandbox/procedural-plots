@@ -1,0 +1,4 @@
+{"id": "weird-western-05", "codes": ["find.thing", "tell.warn", "omen", "destroy", "omen", "omen", "undertake", "kill", "attempt.win", "transform", "hide+give"], "ending": "lose", "twist": "none"}
+{"id": "weird-western-10", "codes": ["undertake", "tell.explain", "omen", "omen", "find.truth", "refuse", "fight", "arrive", "tell.confess", "sacrifice", "transform"], "ending": "better", "twist": "other: the cattle are the missing stars"}
+{"id": "weird-western-15", "codes": ["find.evidence", "find.person", "tell.explain", "bargain", "deceive", "arrive", "kill", "disaster", "sacrifice", "death.found+expose", "settle"], "ending": "mixed", "twist": "none"}
+{"id": "weird-western-20", "codes": ["undertake", "tell.warn", "find.truth+hide", "accident", "omen", "find.truth", "find.truth", "find.truth", "sacrifice", "leave", "settle"], "ending": "lose", "twist": "self"}

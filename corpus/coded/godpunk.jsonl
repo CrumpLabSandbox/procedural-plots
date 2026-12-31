@@ -1,0 +1,4 @@
+{"id": "godpunk-05", "codes": ["everyday", "steal", "transform", "tell.explain", "find.truth", "destroy", "escape+omen", "institution+disaster", "make+transform", "gain+bargain"], "ending": "better", "twist": "rule"}
+{"id": "godpunk-10", "codes": ["everyday", "attempt.win+omen", "overhear", "find.truth", "bargain", "birth", "capture", "transform+persuade", "bargain", "leave+settle"], "ending": "win", "twist": "none"}
+{"id": "godpunk-15", "codes": ["omen", "tell.explain", "gain", "undertake", "resolve", "omen+death", "persuade", "persuade", "attempt.win", "transform"], "ending": "win.cost", "twist": "none"}
+{"id": "godpunk-20", "codes": ["death", "tell.explain", "everyday", "make+find.person", "bargain", "refuse", "destroy", "attempt.win", "leave", "settle"], "ending": "win.cost", "twist": "none"}

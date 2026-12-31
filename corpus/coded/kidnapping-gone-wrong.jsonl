@@ -1,0 +1,4 @@
+{"id": "kidnapping-gone-wrong-05", "codes": ["capture", "refuse", "bargain", "tell.explain", "steal", "plan+gain", "kill", "capture", "escape", "threaten+gain"], "ending": "win", "twist": "none"}
+{"id": "kidnapping-gone-wrong-10", "codes": ["capture", "find.person", "everyday", "undertake", "refuse", "mistake+expose", "uprising+find.truth", "protect", "tell.confess+punish", "loss+give"], "ending": "better", "twist": "none"}
+{"id": "kidnapping-gone-wrong-15", "codes": ["capture+death", "gain", "persuade", "refuse", "obstacle", "find.truth", "capture+protect", "expose+gain", "gain+arrive", "arrive+persuade"], "ending": "better", "twist": "fake"}
+{"id": "kidnapping-gone-wrong-20", "codes": ["capture", "threaten", "attempt.win+obstacle", "find.truth", "tell.confess", "destroy+leave", "protect+accident", "protect+death", "punish+hide", "grieve"], "ending": "lose", "twist": "culprit"}
