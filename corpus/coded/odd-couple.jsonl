@@ -1,0 +1,4 @@
+{"id": "odd-couple-05", "codes": ["accident+undertake", "recruit", "tell.warn", "travel", "obstacle+bargain", "refuse", "attempt.win", "accident", "tell.confess", "punish+bond"], "ending": "better", "twist": "none"}
+{"id": "odd-couple-10", "codes": ["arrive+accident", "everyday", "accident", "punish+make", "deceive", "find.truth", "refuse", "obstacle+attempt.win", "bond", "arrive+deceive", "deceive"], "ending": "better", "twist": "none"}
+{"id": "odd-couple-15", "codes": ["recruit", "refuse", "illness", "fight", "bargain", "teach", "gain", "attempt.win", "loss", "deceive", "find.truth+deceive"], "ending": "win", "twist": "none"}
+{"id": "odd-couple-20", "codes": ["escape", "interrupt+loss", "everyday", "bargain", "attempt.fail", "travel+quarrel", "disguise", "attempt.win", "attempt.fail", "find.truth", "settle"], "ending": "better", "twist": "none"}

@@ -1,0 +1,4 @@
+{"id": "hero-support-staff-05", "codes": ["search", "find.evidence", "tell.explain", "protect", "deceive", "threaten", "find.person+recruit", "bond", "expose", "punish", "settle"], "ending": "win", "twist": "none"}
+{"id": "hero-support-staff-10", "codes": ["everyday", "tell.warn", "tell.explain", "disbelieve", "attempt.win", "punish", "contact", "accident", "travel+protect", "protect", "leave+settle"], "ending": "better", "twist": "none"}
+{"id": "hero-support-staff-15", "codes": ["undertake", "find.evidence", "deceive", "hide", "find.truth", "find.truth", "persuade", "confront", "find.truth", "tell.confess", "expose"], "ending": "win", "twist": "identity"}
+{"id": "hero-support-staff-20", "codes": ["find.truth", "uprising", "obstacle", "uprising", "arrive", "attempt.fail+illness", "bargain", "expose", "other: enemies are equally shocked by the news", "recruit", "gain+settle"], "ending": "win", "twist": "other: both enemies are paid by the same company"}

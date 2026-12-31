@@ -1,0 +1,4 @@
+{"id": "ageing-story-05", "codes": ["arrive+find.evidence", "tell.confess", "find.evidence", "give", "find.truth", "hide", "persuade", "tell.explain", "refuse", "travel+give", "apologise"], "ending": "better", "twist": "none"}
+{"id": "ageing-story-10", "codes": ["undertake", "tell.warn", "plan", "deceive", "find.truth+recruit", "institution", "undertake", "illness", "refuse", "recover", "attempt.fail"], "ending": "better", "twist": "none"}
+{"id": "ageing-story-15", "codes": ["everyday", "attempt.fail", "attempt.fail", "find.truth", "persuade", "refuse", "persuade", "travel", "attempt.fail+find.truth", "tell.confess", "attempt.fail"], "ending": "better", "twist": "none"}
+{"id": "ageing-story-20", "codes": ["illness+mistake", "recruit+attempt.fail", "deceive", "gain", "persuade", "accuse", "tell.confess", "hide", "tell.confess+make", "make"], "ending": "better", "twist": "known"}

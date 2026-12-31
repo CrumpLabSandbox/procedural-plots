@@ -1,0 +1,4 @@
+{"id": "refugee-column-05", "codes": ["destroy+escape", "loss", "travel", "threaten+give", "threaten", "protect+punish", "leave+capture", "capture+mistake", "return.dead", "death+give", "find.truth"], "ending": "lose", "twist": "culprit"}
+{"id": "refugee-column-10", "codes": ["disaster+travel", "undertake", "institution", "deceive", "hide", "death.found", "find.truth+punish", "travel", "arrive+obstacle", "loss", "leave"], "ending": "win.cost", "twist": "none"}
+{"id": "refugee-column-15", "codes": ["disaster+leave", "destroy+give", "refuse+give", "persuade", "find.truth", "punish", "deceive", "capture", "other: she cannot tell her own motive", "escape+loss", "contact"], "ending": "win.cost", "twist": "none"}
+{"id": "refugee-column-20", "codes": ["disaster+leave", "refuse", "plan", "steal+recruit", "attempt.win", "mistake", "obstacle", "illness", "attempt.win", "deceive+protect", "travel+hide"], "ending": "win", "twist": "none"}
