@@ -1,0 +1,4 @@
+{"id":"spy-family-05","codes":["everyday","find.evidence","steal","disbelieve","punish","confront+tell.explain","tell.explain","obstacle","expose+punish","refuse"],"ending":"win.cost","twist":"culprit"}
+{"id":"spy-family-10","codes":["betray","deceive","everyday","expose","accuse","deceive","deceive+find.truth","tell.warn+refuse","fight+death","punish+death"],"ending":"lose","twist":"none"}
+{"id":"spy-family-15","codes":["loss","undertake","capture+disguise","plan","escape+disguise","resolve","protect","find.evidence","capture+persuade","punish","arrive"],"ending":"open","twist":"none"}
+{"id":"spy-family-20","codes":["death+give","persuade","tell.explain","quarrel","bargain+death.found","find.truth","betray","protect","bargain+find.truth","kill+death.found"],"ending":"win.cost","twist":"fake"}

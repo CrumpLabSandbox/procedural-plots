@@ -1,0 +1,4 @@
+{"id":"imperial-guard-05","codes":["institution","resolve","fight","unrestrained","expose+punish","institution","protect+persuade","refuse+fight","punish+death","grieve"],"ending":"lose","twist":"none"}
+{"id":"imperial-guard-10","codes":["everyday","omen","tell.explain","find.truth","tell.confess","persuade","expose","find.truth","give+death","make"],"ending":"win.cost","twist":"self"}
+{"id":"imperial-guard-15","codes":["capture","teach","recruit","make","tell.explain","institution","refuse","fight","attempt.win","apologise"],"ending":"win.cost","twist":"none"}
+{"id":"imperial-guard-20","codes":["disaster+leave","protect","persuade","refuse","deceive","fight","kill+death","death.found","disguise+protect","refuse"],"ending":"lose","twist":"none"}

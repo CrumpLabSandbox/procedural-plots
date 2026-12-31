@@ -1,0 +1,4 @@
+{"id":"sacred-animal-05","codes":["give+tell.warn","steal","omen","find.truth+persuade","find.truth+steal","death+disaster","tell.confess","sacrifice","death","destroy+settle"],"ending":"win.cost","twist":"none"}
+{"id":"sacred-animal-10","codes":["omen","deceive","steal","omen","transform","find.truth","refuse","make+sacrifice","recover+loss","resolve+vanish"],"ending":"win.cost","twist":"none"}
+{"id":"sacred-animal-15","codes":["institution","death+leave","travel","illness+undertake","protect","mistake","protect","protect","death","gain"],"ending":"win","twist":"none"}
+{"id":"sacred-animal-20","codes":["omen","institution","attempt.win+omen","disaster","persuade","tell.warn","attempt.win","death","death+omen","teach"],"ending":"win.cost","twist":"none"}

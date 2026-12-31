@@ -1,0 +1,4 @@
+{"id":"impossible-tasks-05","codes":["bargain","attempt.fail","attempt.win","attempt.win","bargain","deceive+betray","institution","give+attempt.win","persuade","give","escape"],"ending":"win","twist":"none"}
+{"id":"impossible-tasks-10","codes":["institution","attempt.fail","threaten","illness+undertake","destroy","tell.explain","make","attempt.win","find.truth","recover","deceive+omen"],"ending":"win","twist":"none"}
+{"id":"impossible-tasks-15","codes":["institution","threaten","attempt.fail","attempt.fail","contact","tell.explain","make","expose","omen","death","omen"],"ending":"win","twist":"motive"}
+{"id":"impossible-tasks-20","codes":["illness+tell.explain","attempt.fail","attempt.fail","arrive","attempt.win","attempt.win","confront","tell.confess","refuse","tell.confess+recover","punish"],"ending":"win","twist":"identity"}

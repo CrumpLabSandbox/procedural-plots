@@ -1,0 +1,4 @@
+{"id":"forbidden-room-05","codes":["recruit+tell.warn","find.evidence","bond+tell.explain","find.thing","find.thing","tell.confess","threaten","destroy+refuse","death","ritual"],"ending":"mixed","twist":"identity"}
+{"id":"forbidden-room-10","codes":["recruit+tell.warn","tell.warn","find.evidence","give","find.thing","find.truth","tell.explain","bargain","bargain+deceive","gain+recover","illness"],"ending":"win","twist":"rule"}
+{"id":"forbidden-room-15","codes":["arrive+tell.warn","everyday","find.evidence","tell.explain","find.thing","omen","accident","tell.explain","death.found","undertake"],"ending":"better","twist":"motive"}
+{"id":"forbidden-room-20","codes":["love.declare+tell.warn","accuse","everyday","search","find.truth","find.truth","institution+deceive","deceive","leave","betray+punish","gain"],"ending":"win","twist":"identity"}
