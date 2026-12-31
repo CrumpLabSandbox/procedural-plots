@@ -1,0 +1,63 @@
+/* The film page: a dark grading room, so that the film's own palette is the only strong colour. */
+:root {
+  --ground: #17191c; --ink: #eceef0; --soft: #a9b0b8; --line: #ffffff2e; --accent: #eceef0; --on-accent: #17191c; --panel: #212428; --twist: #ffb08a;
+  --trusts: #79b8ee; --loves: #f08cc0; --resents: #f0917d; --owes: #d9b65a; --suspects: #b9a5f2;
+  --display: Archivo, "Helvetica Neue", sans-serif; --text: var(--display);
+}
+body { font-size: 17px; line-height: 1.5; }
+h1, h2, h3, h4 { font-weight: 700; font-stretch: 112%; }
+.bar { position: sticky; background: var(--ground); }
+#story { width: min(76rem, 100%); margin: 0 auto; padding: 0 max(1.5rem, env(safe-area-inset-right)) 4rem max(1.5rem, env(safe-area-inset-left)); display: grid; grid-template-columns: minmax(0, 1fr); gap: 4.5rem; }
+#story section { padding: 0; min-width: 0; }
+section > h2, .heading h2 { font-size: 1.9rem; }
+h3 { font-size: 1.15rem; line-height: 1.25; }
+.meta, .role, .hint { font-size: 0.92rem; }
+
+.opening { display: grid; gap: 1.5rem; padding-top: 1rem !important; }
+.frame { width: min(100%, calc(62svh * var(--w))); margin: 0 auto; display: grid; grid-template-rows: 1fr auto; overflow: hidden; container-type: inline-size; }
+.opening .frame h1 { align-self: center; justify-self: center; text-align: center; padding: 1rem; font-size: clamp(1.5rem, 8.5cqw, 5.5rem); font-stretch: 125%; }
+.strip { display: flex; height: 1.4rem; }
+.frame .strip { height: clamp(1.2rem, 9cqw, 4.5rem); }
+.strip span { flex: 1; }
+.pitch { display: grid; gap: 0.7rem; max-width: 46rem; margin: 0 auto; justify-self: center; width: 100%; }
+.say { font-size: 1.35rem; font-weight: 600; line-height: 1.3; }
+.warning { border-left: 3px solid var(--twist); padding-left: 1rem; }
+
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 1rem 2.5rem; margin: 0.5rem 0 2.5rem; }
+.choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: 2.25rem 2.5rem; align-items: start; }
+.choice { display: grid; gap: 0.4rem; border-top: 1px solid var(--line); padding-top: 0.8rem; min-width: 0; }
+.choice.locked { border-top-color: var(--ink); box-shadow: inset 0 2px var(--ink); }
+.choice p:not(.role) { font-size: 1rem; }
+.choice .row { gap: 0.5rem; margin-top: 0.3rem; }
+.choice .small { min-height: 2.75rem; padding-inline: 0.8rem; }
+.choice summary { font-size: 0.95rem; color: var(--soft); padding: 0.5rem 0; }
+
+.sheets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); gap: 1.75rem 2.5rem; margin-top: 1.5rem; }
+.sheets article { border-top: 0.6rem solid var(--dot); padding-top: 0.7rem; display: grid; gap: 0.3rem; align-content: start; }
+.sheets p { font-size: 1rem; }
+
+.heading { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+.rhythm { display: flex; gap: 5px; height: 4.5rem; margin: 1.5rem 0 2.5rem; }
+.rhythm a { flex-basis: 0; min-width: 0; display: flex; gap: 1px; align-items: end; }
+.rhythm span { flex-basis: 0; min-width: 0; background: var(--soft); }
+.rhythm a:hover span, .rhythm .turn span { background: var(--ink); }
+.rhythm .wide { height: 22%; } .rhythm .full { height: 40%; } .rhythm .medium { height: 60%; } .rhythm .close { height: 80%; } .rhythm .detail { height: 100%; }
+.filmed { display: grid; grid-template: auto 1fr / minmax(0, 20rem) minmax(0, 1fr); gap: 0.75rem 2.5rem; border-top: 1px solid var(--line); padding: 1.25rem 0 2.25rem; scroll-margin-top: 5rem; }
+.filmed h3 { text-transform: uppercase; }
+.filmed .shots { grid-column: 2; grid-row: 1 / span 2; }
+.notes { display: grid; gap: 0.6rem; align-content: start; font-size: 0.98rem; }
+.shots { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; align-content: start; }
+.shots li { display: grid; grid-template-columns: 4rem 1fr; }
+.time { color: var(--soft); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 760px) {
+  #story { padding-inline: 1rem; gap: 3.5rem; }
+  .filmed { grid-template: none / minmax(0, 1fr); }
+  .filmed .shots { grid-column: 1; grid-row: auto; margin-top: 0.5rem; }
+  .shots li { grid-template-columns: 3.4rem 1fr; }
+}
+@media print {
+  .controls, .choice .row, .choice details, .heading button, .rhythm { display: none !important; }
+  .frame, .strip span, .sheets article { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .filmed { break-inside: avoid; }
+}

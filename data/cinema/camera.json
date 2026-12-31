@@ -1,0 +1,65 @@
+{
+"shape": [
+{"id":"academy","label":"4:3","ratio":1.333,"say":"Nearly square. Good for faces and small rooms.","likes":{"silent":4,"noir":3,"poetic":3,"found":2,"wide":0.5}},
+{"id":"european","label":"1.66","ratio":1.667,"say":"A little wider than square, relaxed and domestic.","likes":{"real":2.5,"newwave":2,"fairytale":2}},
+{"id":"standard","label":"16:9","ratio":1.778,"say":"The shape of the screen it will be watched on.","likes":{"documentary":2,"arena":2,"pixel":2}},
+{"id":"scope","label":"2.39","ratio":2.39,"say":"Very wide. Good for horizons and for the distance between two people.","likes":{"wide":3,"rich":1.6,"silent":0.2,"embroidery":0.5}},
+{"id":"square","label":"1:1","ratio":1,"say":"Square and airless. People are always too close to an edge.","weight":0.4,"likes":{"quiet_film":1.5,"strange_film":2,"wide":0.2}},
+{"id":"opening","label":"4:3 that opens to 16:9","ratio":1.778,"say":"The frame starts at 4:3 and widens once, at the turn. It never closes again.","weight":0.5,"likes":{"win":2.5,"lose":0.4}},
+{"id":"closing","label":"16:9 that closes to 4:3","ratio":1.778,"say":"The frame narrows once, at the turn, and stays narrow.","weight":0.4,"likes":{"lose":2.5,"win":0.3}}
+],
+"lens": [
+{"id":"wideclose","label":"Wide and near","say":"A wide lens a step too close. Rooms stretch and hands loom.","sizes":{"wide":2,"full":2,"medium":3,"close":3,"detail":1},"likes":{"expressionist":3,"depth":1.5,"slapstick":1.5,"loose":1.5}},
+{"id":"longflat","label":"Long and flattened","say":"A long lens from far away. Distance collapses and things in front of us get in the way.","sizes":{"wide":1,"full":2,"medium":4,"close":3,"detail":1},"likes":{"paranoia":4,"nature":3,"documentary":2,"heist":1.5}},
+{"id":"deep","label":"Everything sharp","say":"Near and far are equally clear, so two actions can share one frame.","sizes":{"wide":3,"full":3,"medium":3,"close":1,"detail":1},"likes":{"flat":1.8,"noir":2,"epic":2,"slapstick":2,"still":1.5}},
+{"id":"thin","label":"Thin focus","say":"One thing is sharp. The rest is soft shapes.","sizes":{"wide":1,"full":1,"medium":3,"close":4,"detail":3},"bans":["paper","cartoon","silhouette","woodcut","collage","pixel","chalk","embroidery","blueprint","engraving","glass","print","typewriter"],"likes":{"depth":2,"soft_film":2,"romance":1.5}},
+{"id":"stage","label":"Flat stage","say":"The camera faces the back wall squarely, like a seat in the theatre.","sizes":{"wide":2,"full":5,"medium":2,"close":1,"detail":1},"likes":{"painted":3,"silent":1.8,"flat":1.8,"musical":2,"training":2}},
+{"id":"above","label":"Seen from above","say":"Rooms read as plans, and people as pieces on a board.","sizes":{"wide":4,"full":3,"medium":2,"close":1,"detail":2},"weight":0.6,"likes":{"blueprint":6,"heist":2.5,"paranoia":1.8,"monster":1.5}},
+{"id":"small","label":"Model scale","say":"Big foreground objects and a tiny world behind them.","sizes":{"wide":2,"full":2,"medium":2,"close":1,"detail":4},"weight":0.6,"likes":{"clay":3,"paper":1.8,"childrens":2.5,"nature":2,"monster":2}}
+],
+"camera": [
+{"id":"locked","label":"Locked off","say":"The camera doesn't move. People enter and leave the frame.","moves":{"still":10},"at":{"turn":{"push":1,"pan":0.2}},"arc":["Still.","Still, but each frame is a little closer than the last one of the same place.","One slow move, the only one in the film.","Still again, in the opening position."],"likes":{"still":4,"painted":2,"limited":1.8,"silent":1.8,"loose":0.2}},
+{"id":"push","label":"Slow push","say":"Each scene creeps forward, so slowly that you notice only at the end.","moves":{"still":3,"push":6},"at":{"turn":{"pull":1}},"arc":["Pushes that stop early.","Pushes that go on until the frame holds one person.","The camera pulls back for the first time.","A last push that ends on an empty place."],"needs":["push"],"likes":{"ghost":3,"paranoia":2.5,"melodrama":1.8,"noir":1.8,"strange_film":1.6}},
+{"id":"handheld","label":"Hand-held","say":"Carried on a shoulder. It breathes, reacts late and sometimes loses its subject.","moves":{"drift":8,"pan":2},"at":{"turn":{"still":1},"end":{"still":1}},"arc":["Loose and curious.","Closer and less steady.","Held completely still.","Steady at last, or left lying on its side."],"needs":["drift"],"bans":["limited"],"likes":{"loose":5,"real":2.5,"newwave":2,"arena":2,"still":0.1}},
+{"id":"gliding","label":"Gliding","say":"Long smooth moves that link one person to the next.","moves":{"track":6,"rise":2,"orbit":1,"still":1},"arc":["Glides from face to face.","Glides past people without stopping.","The glide is broken by a cut.","One glide back through places we know, now changed."],"likes":{"gliding":5,"rich":1.6,"musical":2,"wuxia":2,"limited":0.6}},
+{"id":"sideways","label":"Sideways","say":"The camera only travels left or right, as along a street or a scroll.","moves":{"track":7,"still":3},"at":{"end":{"still":1}},"arc":["Always moving right.","Still moving right, faster.","It moves left for the first time.","It stops, and people walk out of it."],"likes":{"flat":2,"pixel":4,"ink":2.5,"travelogue":2,"embroidery":2,"slapstick":1.8}},
+{"id":"child","label":"At a child's height","say":"The lens stays about a metre from the ground. Adults are cut off or loom.","moves":{"still":6,"track":2},"arc":["Adults are legs and hands.","Adults crouch to be seen.","The camera is lifted up.","It returns to the ground, and one adult joins it."],"weight":0.7,"likes":{"childrens":4,"young_adult":2,"family_saga":1.8,"fairytale":2}},
+{"id":"watcher","label":"A watcher","say":"Seen through doorways, windows and gaps, as if by someone who shouldn't be there.","moves":{"still":6,"pan":3,"zoom":1},"arc":["Far away and hidden.","Closer than is polite.","Someone looks straight at us.","We are in the open, and nobody cares."],"likes":{"paranoia":4,"giallo":3,"ghost":2,"documentary":1.6,"mystery":1.6}},
+{"id":"zooms","label":"Zooms and whips","say":"Sudden zooms onto faces and fast pans between them.","moves":{"zoom":5,"pan":4,"still":3},"at":{"end":{"still":1}},"arc":["One zoom in each scene.","Zooms land on the wrong person.","A zoom out, for once.","No zooms at all."],"needs":["push"],"weight":0.7,"likes":{"giallo":2.5,"wuxia":3,"heist":2.5,"slow":0.05,"comedy":1.6}},
+{"id":"vertical","label":"Up and down","say":"Rises and descents. Height is power, and stairs matter.","moves":{"rise":5,"tilt":3,"still":3},"arc":["Rises to reveal.","Sinks to join people.","Drops fast.","Rises until people are dots."],"weight":0.7,"likes":{"epic":2.5,"expressionist":2,"cyberpunk":2,"monster":2.5,"glass":2}}
+],
+"framing": [
+{"id":"centred","label":"Centred","say":"The subject sits in the middle and the set mirrors itself.","likes":{"painted":2,"glass":3,"training":2.5,"musical":1.8,"playful":1.5,"loose":0.3}},
+{"id":"edge","label":"Crowded to one edge","say":"People stand against the side of the frame with nothing in the rest of it.","likes":{"paranoia":2.5,"noir":2,"slow":1.6,"strange_film":1.6}},
+{"id":"frames","label":"Frames within frames","say":"Doors, windows, mirrors and shelves box people in.","likes":{"melodrama":3,"ghost":2.5,"kitchen":2,"gothic":1.8}},
+{"id":"empty","label":"Large empty space","say":"The figure takes up less than a tenth of the picture.","likes":{"wide":2,"ink":3,"slow":2.5,"western":2,"samurai":2}},
+{"id":"lowline","label":"Low horizon","say":"The ground is a strip along the bottom and the sky is everything else.","likes":{"western":2.5,"epic":2,"silhouette":2.5,"travelogue":2,"monster":1.8}},
+{"id":"tilted","label":"Tilted","say":"Verticals lean by 5 to 15 degrees when somebody is lying.","likes":{"expressionist":4,"noir":2,"giallo":2,"montage":2,"slow":0.2}},
+{"id":"layers","label":"Three layers","say":"Something near, someone in the middle, something going on behind.","likes":{"paper":2.5,"depth":1.8,"neorealism":2,"slapstick":1.6,"watercolour":1.3}},
+{"id":"pieces","label":"Pieces of people","say":"Hands, shoes, backs of heads. Whole faces are rare and earned.","likes":{"heist":2.5,"montage":2.5,"spy":1.6,"print":1.6,"slapstick":0.2}},
+{"id":"rows","label":"Rows and patterns","say":"People and things are lined up, and the one out of line is the story.","likes":{"musical":3,"workplace":2.5,"blueprint":2,"montage":2,"speculative_society":2.5}},
+{"id":"overheard","label":"Partly blocked","say":"Something always covers part of the view.","likes":{"documentary":2.5,"longflat":2.5,"watcher":2,"found":1.8}}
+],
+"editing": [
+{"id":"long","label":"Long takes","pace":1.35,"say":"Let a scene run until it is uncomfortable, then a little more.","likes":{"slow":4,"still":2,"quiet_film":1.8,"fast":0.1,"pixel":0.6}},
+{"id":"plain","label":"Plain and invisible","pace":1,"say":"Cut on movement and looks, so that nobody notices.","likes":{"real":1.5,"noir":1.5,"melodrama":1.8}},
+{"id":"quick","label":"Quick cuts","pace":0.75,"say":"Cut early, before each movement ends.","likes":{"fast":3,"loud":1.6,"heist":2,"slow":0.02,"still":0.4}},
+{"id":"collide","label":"Collisions","pace":0.8,"say":"Follow each image with its opposite: large and small, still and moving, dark and light.","likes":{"montage":5,"expressionist":1.6,"surreal":2,"war":1.5}},
+{"id":"match","label":"Matching shapes","pace":1,"say":"Join scenes on a shared shape or movement: a wheel to a plate, a wave to a sleeve.","likes":{"surreal":2.5,"flat":1.6,"poetic":1.8,"musical":1.8}},
+{"id":"jump","label":"Jump cuts","pace":0.85,"say":"Drop seconds out of the middle of a shot.","likes":{"newwave":5,"limited":1.5,"collage":2,"slow":0.2,"epic":0.4}},
+{"id":"parallel","label":"Parallel action","pace":0.85,"say":"Two places at once, cut together faster and faster until they meet.","likes":{"heist":3,"epic":2,"spy":2,"thriller":1.8,"disaster":1.8}},
+{"id":"tableau","label":"One picture, one scene","pace":1.6,"say":"Each scene is a few full pictures with action inside them.","likes":{"painted":3,"silent":1.6,"embroidery":2.5,"glass":2.5,"slow":2,"fast":0.1}},
+{"id":"echo","label":"Echoes","pace":1,"say":"Repeat an earlier shot exactly, except for one thing.","weight":0.8,"likes":{"ghost":2.5,"strange_film":1.8,"family_saga":1.6,"mystery":1.6}}
+],
+"transition": [
+{"id":"cut","label":"Straight cuts","say":"No effects between scenes.","seconds":0,"likes":{"real":3,"fast":2.5,"paranoia":2}},
+{"id":"dissolve","label":"Dissolves","say":"One scene melts into the next over a second or more.","seconds":1.2,"bans":["pixel","woodcut","typewriter"],"likes":{"soft_film":2.5,"melodrama":2,"poetic":2,"watercolour":2}},
+{"id":"iris","label":"Iris","say":"A circle closes on the one thing to remember.","seconds":1.2,"likes":{"silent":4,"slapstick":2,"cartoon":2}},
+{"id":"wipe","label":"Wipes","say":"The new scene pushes the old one off.","seconds":0.7,"likes":{"space":4,"samurai":2.5,"pixel":2.5,"print":1.6}},
+{"id":"fade","label":"Fades to black","say":"Every scene ends in the dark for a moment.","seconds":1.5,"likes":{"ghost":2.5,"slow":2,"dark":1.5,"glass":1.5}},
+{"id":"page","label":"Page turn","say":"The picture is a sheet, and it turns.","seconds":0.9,"bans":["depth","pixel","glass"],"likes":{"childrens":2.5,"fairytale":3,"engraving":2.5,"collage":2}},
+{"id":"material","label":"The medium takes over","say":"The material itself changes the scene: ink floods, chalk is wiped, thread is pulled, paper is torn away.","seconds":1.2,"likes":{"handmade":3,"clean":0.4}},
+{"id":"passing","label":"Something passes","say":"A person, a cart or a wall crosses close to the lens, and it is a new place.","seconds":0.5,"likes":{"gliding":2.5,"sideways":2.5,"depth":1.8,"heist":1.8}},
+{"id":"white","label":"Fades to white","say":"Scenes burn out instead of going dark.","seconds":1.2,"weight":0.6,"bans":["chalk","glass","blueprint"],"likes":{"ink":2,"surreal":2,"philosophical":2}}
+]
+}

@@ -4,7 +4,7 @@ import { toMarkdown } from './engine/export.js';
 import { el, capital, loadBanks } from './dom.js';
 
 const FIELDS = ['genre', 'subgenre', 'world', 'conflict', 'structure', 'length', 'ending', 'twists', 'subplots', 'castSize'];
-const newSeed = () => Math.random().toString(36).slice(2, 8);
+export const newSeed = () => Math.random().toString(36).slice(2, 8);
 
 let form;
 let toast;
@@ -72,6 +72,8 @@ function writeHash() {
   q.set('rare', field('rare').value);
   for (const [k, n] of Object.entries(rerolls)) q.append('reroll', `${k}.${n}`);
   for (const [k, key] of Object.entries(picks)) q.append('pick', `${k}.${key}`);
+  // The film page keeps its own settings in the address. Every page passes them on.
+  for (const [k, v] of new URLSearchParams(location.hash.slice(1))) if (k.startsWith('film.')) q.append(k, v);
   history.replaceState(null, '', `#${q}`);
 }
 
@@ -123,7 +125,7 @@ export function newPlot() {
 export const endingLabel = id => bank.endings[id];
 
 let toastTimer;
-function say(message) {
+export function say(message) {
   toast.textContent = message;
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => { toast.textContent = ''; }, 2500);
@@ -139,8 +141,12 @@ export async function copyLink() {
 }
 
 export function download(ext) {
-  const text = ext === 'json' ? JSON.stringify(plot, null, 2) : toMarkdown(plot);
-  const url = URL.createObjectURL(new Blob([text], { type: ext === 'json' ? 'application/json' : 'text/markdown' }));
+  if (ext === 'json') save(JSON.stringify(plot, null, 2), ext, 'application/json');
+  else save(toMarkdown(plot), ext, 'text/markdown');
+}
+
+export function save(text, ext, type) {
+  const url = URL.createObjectURL(new Blob([text], { type }));
   const slug = plot.title.normalize('NFD').replace(/[^\w ]/g, '').trim().replace(/ +/g, '-').toLowerCase();
   el('a', { href: url, download: `${slug}.${ext}` }).click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);

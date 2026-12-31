@@ -2,7 +2,7 @@
 
 A second generator that decides how a plot is filmed. The plot generator says what happens. This one says how it looks, moves, sounds and is cut, and writes that up as instructions Claude can follow to make a film of about five minutes.
 
-Status: a plan. Nothing here is built yet. The open choices are in section 9.
+Status: the small generator is built (phase C), with 18 media, 30 traditions and a few entries in most other banks. It is on [the Film page](https://crumplabsandbox.github.io/procedural-plots/film.html). The rendering tests (phase B) come next. The film corpus and the research cards haven't been started.
 
 ## 1. What comes out
 
@@ -191,10 +191,11 @@ The trial film comes before the big research because it shows which instructions
 - **Copying living artists.** Banks describe techniques and traditions. They name no living director or studio as something to imitate.
 - **Characters that change between shots.** Every brief includes a fixed design sheet for each character.
 
-## 9. Decisions for you
+## 9. Working assumptions
 
-1. **Tools.** Free local tools only, or also a paid video service for realistic footage? The plan assumes local only.
-2. **What you want most.** One strong house look with variations, or films as different from each other as possible? The plan assumes the second.
-3. **Dialogue.** Should characters speak, or should a narrator carry the story? The plan leaves it to the generator, weighted towards narration.
-4. **Your part.** Two approvals for each film, style frames and animatic, or only one?
-5. **Order.** Start phases A and B now, or wait until the plot corpus is finished? They don't depend on it, so the plan assumes now.
+These hold until you change them.
+
+1. **Tools.** Free local tools only.
+2. **Variety.** Films as different from each other as possible, not one house look.
+3. **Dialogue.** The generator decides, and leans towards a narrator.
+4. **Approvals.** Two for each film: style frames with a rough moving version, then the final cut.

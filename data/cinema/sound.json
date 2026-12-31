@@ -1,0 +1,47 @@
+{
+"narration": [
+{"id":"warm","label":"A warm storyteller","say":"Unhurried and fond of everyone, even the guilty.","words":0.5,"pace":"slow","likes":{"fairytale":3,"childrens":3,"family_saga":1.8,"light":1.5}},
+{"id":"report","label":"A dry report","say":"Facts, times and places. The feeling is in what gets left out.","words":0.45,"pace":"even","likes":{"documentary":2.5,"training":3,"nature":2.5,"paranoia":1.6,"mystery":1.5}},
+{"id":"lookback","label":"Someone looking back","say":"One of the characters, years later, no longer sure of every detail.","words":0.5,"pace":"slow","likes":{"noir":3,"literary":2.5,"family_saga":2,"poetic":2,"war":1.5}},
+{"id":"unreliable","label":"A narrator who is wrong","say":"The voice and the picture disagree, and the picture is right.","words":0.45,"pace":"even","weight":0.6,"likes":{"strange_film":2.5,"comedy":1.8,"mystery":1.8}},
+{"id":"letters","label":"Letters read aloud","say":"The story is told in letters, and one arrives too late.","words":0.45,"pace":"slow","likes":{"epistolary_and_documentary":4,"war":1.8,"romance":1.8}},
+{"id":"object","label":"An object tells it","say":"The thing everyone wants describes the people who hold it.","words":0.45,"pace":"even","weight":0.5,"needsObject":true,"likes":{"childrens":1.8,"philosophical":2,"playful":2}},
+{"id":"gossip","label":"Gossip","say":"A neighbour who saw some of it and guessed the rest.","words":0.55,"pace":"quick","likes":{"comedy":2.5,"kitchen":2,"workplace":2,"social_issue":1.3}},
+{"id":"few","label":"A few lines only","say":"One sentence at the start of each part, and silence after.","words":0.2,"pace":"slow","likes":{"quiet_film":2.5,"still":2,"samurai":1.8,"slow":2}},
+{"id":"cards","label":"Title cards","say":"Nobody speaks. Short written cards say what pictures can't.","words":0,"pace":"none","weight":0.7,"likes":{"silent":6,"slapstick":1.5}},
+{"id":"none","label":"No narration","say":"The pictures and the sound carry everything.","words":0,"pace":"none","weight":0.35,"likes":{"real":1.5,"found":2,"slow":1.6}}
+],
+"dialogue": [
+{"id":"none","label":"No dialogue","say":"Nobody speaks. Find an action for every line.","likes":{"silent":3,"none":0.15,"limited":1.5}},
+{"id":"reported","label":"Reported by the narrator","say":"The narrator says what was said, while we watch faces.","weight":2,"needs":"voice","likes":{"limited":1.4,"noir":1.4}},
+{"id":"spoken","label":"A few spoken lines","say":"At most eight lines in the film, each under ten words. Keep mouths turned away or in shadow.","bans":["cards"],"likes":{"real":1.6,"newwave":2,"kitchen":2,"silent":0.1}},
+{"id":"captions","label":"Captions","say":"Lines are written in the picture, near whoever says them.","weight":0.7,"likes":{"print":2.5,"silent":1.6,"cartoon":1.5,"pixel":2.5}},
+{"id":"murmur","label":"Murmur","say":"We hear the tune of voices but no words.","bans":["cards"],"weight":0.7,"likes":{"childrens":2,"clay":2,"playful":1.8,"surreal":1.8}}
+],
+"music": [
+{"id":"piano","label":"Upright piano","say":"One slightly tired piano with a tune of five notes.","arc":["The tune, whole.","The tune with a note missing.","Only the left hand.","The tune, whole, in another key."],"likes":{"silent":2.5,"kitchen":1.5,"romance":1.6,"slapstick":2}},
+{"id":"cello","label":"Solo cello","say":"Low and close enough to hear the bow.","arc":["Single long notes.","A tune starts and stops.","Plucked, not bowed.","The tune finishes."],"likes":{"quiet_film":1.8,"dark":1.5,"literary":1.8,"war":1.5}},
+{"id":"drone","label":"Drone","say":"One held sound that changes too slowly to catch.","arc":["Almost inaudible.","A second note joins, not quite in tune.","It stops dead.","It returns under a natural sound."],"likes":{"ghost":2.5,"horror":2,"slow":1.8,"paranoia":2,"playful":0.2}},
+{"id":"band","label":"Small brass band","say":"Six players, all doing their best.","arc":["A march.","The march at the wrong speed.","One player alone.","The march, tired and together."],"likes":{"comedy":2,"work_and_money":1.8,"kitchen":1.8,"sports":1.6,"historical":1.3}},
+{"id":"box","label":"Music box","say":"A thin tune that slows as the spring runs down.","arc":["Wound up.","Slowing.","Stopped in the middle.","Somebody winds it again."],"likes":{"fairytale":2.5,"childrens":2,"gothic":2,"clay":1.6}},
+{"id":"drums","label":"Drums","say":"Hand drums and wood blocks. No melody at all.","arc":["Sparse, far away.","A pattern that tightens.","Everything at once, then nothing.","One stroke."],"likes":{"samurai":3,"montage":2.5,"martial_arts_and_wuxia":2,"arena":2.5,"war":1.5}},
+{"id":"jazz","label":"Bass and brushes","say":"Double bass, brushed drums and gaps.","arc":["Bass alone.","Bass and brushes, a little faster.","Brushes alone.","Bass alone, slower."],"bans":["mythic"],"likes":{"noir":3,"heist":4,"newwave":3,"spy":1.8,"historical":0.6}},
+{"id":"synth","label":"Old synthesiser","say":"Slow warm chords and a simple pulse.","arc":["Chords.","The pulse comes in.","The pulse without the chords.","Chords again, brighter or darker."],"likes":{"cyberpunk":4,"pixel":3,"space":2,"future":2,"giallo":2,"historical":0.3}},
+{"id":"strings","label":"Full strings","say":"A sweeping tune that isn't ashamed of itself.","arc":["The tune, held back.","The tune, let go.","Strings trembling on one note.","The tune, once, quietly."],"likes":{"melodrama":4,"epic":3,"wuxia":1.8,"space":2.5,"real":0.4}},
+{"id":"guitar","label":"Guitar with too much echo","say":"A few low notes that hang in the air.","arc":["Two notes.","Four notes, a whistle.","The echo without the note.","Two notes."],"likes":{"western":5,"travelogue":3.5,"survival":1.6}},
+{"id":"voices","label":"Voices without words","say":"A few people humming, not all in tune.","arc":["One voice.","Three voices.","All of them, too close.","One voice, a different one."],"likes":{"religious_and_spiritual":3,"mythology":2.5,"neorealism":1.5,"family_saga":1.5,"supernatural":1.8}},
+{"id":"library","label":"Cheerful library music","say":"Bright, busy and unaware of what is happening.","arc":["Bright.","Bright, and slightly too loud.","The record sticks.","Bright, over something sad."],"likes":{"training":5,"workplace":2.5,"comedy":1.8,"speculative_society":2}},
+{"id":"none","label":"No music","say":"Only sounds from the scenes.","arc":["Room sound.","Fewer sounds than there should be.","Silence.","The first sound of the film again."],"weight":0.7,"likes":{"real":2.5,"found":4,"slow":2.5,"loud_film":0.2}},
+{"id":"reeds","label":"Reed pipe and strings","say":"A breathy pipe over two plucked strings.","arc":["Pipe alone.","Pipe and strings answer each other.","Strings alone, fast.","Pipe alone, lower."],"likes":{"mythic":2.5,"fantasy":2,"fairy_tale_and_folklore":2.2,"historical":1.5,"wuxia":2,"future":0.4}}
+],
+"sound": [
+{"id":"full","label":"Realistic","say":"Everything you see makes its proper sound.","likes":{"real":2.5,"depth":1.4}},
+{"id":"sparse","label":"Sparse","say":"One or two sounds in each scene, very clear.","likes":{"still":2,"quiet_film":2,"ink":2,"limited":1.4}},
+{"id":"repeat","label":"One sound returns","say":"The sound from the first scene comes back whenever the main danger is near.","likes":{"thriller":2,"horror":1.8,"ghost":1.8,"mystery":1.6}},
+{"id":"silence","label":"Silence before a turn","say":"Every sound drops out for two seconds before a twist.","likes":{"paranoia":1.8,"samurai":2,"giallo":1.6,"arena":1.5}},
+{"id":"mouth","label":"Made by hand","say":"Sounds are obviously made with paper, spoons, coconut shells and breath.","likes":{"handmade":1.6,"playful":2.5,"clay":2,"paper":2}},
+{"id":"wrongsound","label":"Swapped sounds","say":"Things make each other's sounds: doors sigh, footsteps tick.","weight":0.6,"likes":{"strange_film":3,"surreal":3,"strange":1.8}},
+{"id":"radio","label":"Heard from another room","say":"A wireless, neighbours and pipes. Life going on next door.","bans":["mythic"],"likes":{"kitchen":3,"noir":1.6,"neorealism":1.8,"present":1.3,"historical":0.6}},
+{"id":"musicmade","label":"Music makes the sounds","say":"Footsteps, falls and doors are played by the instruments.","likes":{"silent":2.5,"cartoon":2,"musical":2.5,"slapstick":2}}
+]
+}

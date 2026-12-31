@@ -1,10 +1,12 @@
 // The plot as a movie script: a title page, the story's facts, the characters, then the scenes.
-import { el, capital } from './dom.js';
+import { headings as slugs } from './engine/film.js';
+import { el, capital, loadBanks } from './dom.js';
 import { castCard, sceneTools } from './parts.js';
 import { menus, credits, view, still } from './shell.js';
 import { start, endingLabel } from './studio.js';
 
 let plot;
+let exterior;
 const story = el('main', { id: 'story' }, el('p', { class: 'loading' }, 'Loading…'));
 const list = el('nav', { class: 'list', 'aria-label': 'Scenes' });
 const headings = () => [...story.querySelectorAll('.scene')];
@@ -13,7 +15,7 @@ const onScreen = () => headings().filter(s => s.getBoundingClientRect().top < in
 
 const { bar, form, toast } = menus({
   home: './', showing: () => ({ plot, scene: onScreen() }),
-  links: [view('Ink', './'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')],
+  links: [view('Ink', './'), view('Film', 'film.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')],
 });
 document.body.append(bar, list, story, toast);
 
@@ -39,12 +41,12 @@ function speech(t, name) {
   return el('div', { class: 'speech' }, el('p', { class: 'cue' }, name[t.speaker]), el('p', { class: 'delivery' }, `(${t.text.slice(start.length).replace(/\.$/, '')})`));
 }
 
-function scene(s, before, name, subplot, introduce) {
+function scene(s, heading, before, name, subplot, introduce) {
   const note = (label, text, kind) => el('p', { class: `action ${kind}` }, el('strong', {}, label), ' ', introduce(text));
   return [
     s.label !== before?.label && el('h2', { class: 'part' }, s.label),
     el('article', { class: 'scene', id: `scene-${s.n + 1}` },
-      el('h3', { class: 'slug' }, el('span', { class: 'number' }, String(s.n + 1)), s.place, el('span', { class: 'number right', 'aria-hidden': 'true' }, String(s.n + 1))),
+      el('h3', { class: 'slug' }, el('span', { class: 'number' }, String(s.n + 1)), `${heading.where} ${s.place.replace(/^(the|an?) /, '')} - ${heading.time}`, el('span', { class: 'number right', 'aria-hidden': 'true' }, String(s.n + 1))),
       (s.weather || s.sound) && el('p', { class: 'action' }, s.weather ? `${s.weather}.` : `SOUND: ${s.sound}.`),
       s.events.map(e => {
         if (e.arc) return note(`Subplot, ${subplot[e.arc]}:`, e.text, 'subplot');
@@ -83,6 +85,7 @@ function draw(next, change) {
   const name = Object.fromEntries(plot.cast.map(c => [c.id, c.first]));
   const subplot = Object.fromEntries(plot.subplots.map(a => [a.id, a.label]));
   const introduce = introducer(plot.cast);
+  const where = slugs(plot, exterior);
   const cards = plot.cast.map(castCard);
   for (const d of cards.flatMap(c => [...c.querySelectorAll('details')])) d.open = true;
   story.replaceChildren(
@@ -90,7 +93,7 @@ function draw(next, change) {
     el('section', { class: 'sheet' }, el('h2', { class: 'part' }, 'The story'), facts()),
     el('section', { class: 'sheet' }, el('h2', { class: 'part' }, 'Characters'), el('div', { class: 'cast' }, cards)),
     el('section', { class: 'sheet' }, el('p', { class: 'action' }, 'FADE IN:'),
-      ...plot.scenes.flatMap((s, i) => scene(s, plot.scenes[i - 1], name, subplot, introduce)).filter(Boolean),
+      ...plot.scenes.flatMap((s, i) => scene(s, where[i], plot.scenes[i - 1], name, subplot, introduce)).filter(Boolean),
       el('p', { class: 'fade' }, 'FADE OUT.'), el('p', { class: 'end' }, 'The end')),
     credits());
   list.replaceChildren(el('ol', {}, plot.scenes.map(s => el('li', {},
@@ -100,6 +103,7 @@ function draw(next, change) {
 }
 
 try {
+  exterior = (await loadBanks(['cinema/scenes']))['cinema/scenes'].exterior;
   await start({ form, toast, draw });
 } catch (error) {
   console.error(error);

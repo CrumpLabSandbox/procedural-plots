@@ -1,0 +1,72 @@
+{
+"response": [
+{"id":"shorter","label":"Shots get shorter","say":"As tension rises, shots get shorter.","likes":{"fast":3,"still":0.4,"slow":0.05}},
+{"id":"closer","label":"Shots get closer","say":"As tension rises, the camera moves in.","likes":{"quiet_film":2,"embroidery":0.6}},
+{"id":"longer","label":"Shots get longer","say":"As tension rises, the film refuses to cut away.","weight":0.6,"likes":{"slow":4,"still":2.5,"fast":0.1}},
+{"id":"tilt","label":"Frames tilt","say":"As tension rises, frames lean further.","likes":{"expressionist":3,"hard":1.5,"pixel":0.1,"real":0.3}},
+{"id":"darker","label":"Frames get darker","say":"As tension rises, light leaves the frame from the edges.","likes":{"shadow":2.5,"bright":0.4,"blueprint":0.2}}
+],
+"turn": [
+{"id":"colour","label":"The colour changes","say":"From here the two strongest colours of the palette swap places, and stay swapped.","bans":["mono","blueprint"]},
+{"id":"light","label":"The light changes side","say":"From here the light comes from the opposite side in every scene."},
+{"id":"sound","label":"A sound disappears","say":"From here the background sound that has been there since the first shot is missing."},
+{"id":"height","label":"The camera changes height","say":"From here the camera stays lower than eye level.","bans":["child","above"]},
+{"id":"direction","label":"People change direction","say":"Until now people entered from the left. From here they enter from the right."},
+{"id":"facing","label":"Faces turn","say":"From here the main character is seen from behind until the climax."},
+{"id":"distance","label":"The distance changes","say":"From here the camera keeps one step further away from everyone except the main character."},
+{"id":"season","label":"The weather stays","say":"From here the weather of this scene never quite clears.","needsWeather":true}
+],
+"device": [
+{"id":"oneshot","label":"A scene in one shot","say":"Play this scene without a cut.","for":"tense","likes":{"slow":2,"depth":1.5,"fast":0.5}},
+{"id":"split","label":"Split screen","say":"Divide the frame in two and show both people at once.","for":"pair","likes":{"heist":2.5,"print":2}},
+{"id":"mirror","label":"A mirror","say":"Show the first half of this scene only as a reflection.","for":"pair","likes":{"melodrama":2,"ghost":2,"noir":1.8}},
+{"id":"offscreen","label":"Heard, not seen","say":"Keep the main event out of frame and show whoever hears it.","for":"tense","likes":{"real":1.6,"ghost":2}},
+{"id":"shadows","label":"Shadows only","say":"Play this scene as shadows on a wall.","for":"tense","likes":{"shadow":2.5}},
+{"id":"repeat","label":"The same shot again","say":"Repeat a shot from an earlier scene exactly. It now means something else.","for":"twist"},
+{"id":"freeze","label":"A held frame","say":"Stop the picture for two seconds while the sound goes on.","for":"twist","likes":{"newwave":2.5}},
+{"id":"object","label":"The object's view","say":"See this scene from where the object is.","for":"object","likes":{"playful":2}},
+{"id":"map","label":"A map or plan","say":"Show the action as marks moving on a map.","for":"any","likes":{"blueprint":3,"adventure":2,"war":2,"heist":2}},
+{"id":"title","label":"A chapter card","say":"Stop for a card that says something the characters don't know yet.","for":"any","bans":["cards"],"likes":{"silent":2,"playful":1.6}},
+{"id":"silent","label":"The sound goes","say":"Cut all sound for the middle of this scene.","for":"tense"},
+{"id":"backwards","label":"Backwards","say":"Run the last movement of this scene in reverse.","for":"twist","rare":true,"likes":{"surreal":3,"strange":2}},
+{"id":"othermedium","label":"Another medium","say":"Draw this scene as a rough pencil sketch, as if the film were unfinished.","for":"twist","rare":true},
+{"id":"crew","label":"The edge of the set","say":"Pull back far enough to show where the scenery stops.","for":"twist","rare":true,"likes":{"painted":2,"clay":2,"paper":2}},
+{"id":"look","label":"A look at us","say":"One character looks straight at the camera, once, and goes on.","for":"any","rare":true,"likes":{"newwave":2}},
+{"id":"blank","label":"An empty frame","say":"Hold a blank ground for three seconds where a picture should be.","for":"tense","rare":true,"likes":{"ink":2.5,"slow":2}},
+{"id":"upside","label":"Upside down","say":"Turn the picture over until somebody tells the truth.","for":"twist","rare":true,"likes":{"strange_film":2}},
+{"id":"background","label":"Wrong person in front","say":"Put a stranger's small errand in the foreground and the main event behind it.","for":"any","rare":true,"likes":{"neorealism":2,"slapstick":2}}
+],
+"silhouette": ["a tall narrow reed","a low wide box","a pear, heavy at the bottom","a wedge, wide at the shoulders","a leaning comma","a bundle, mostly coat","a straight post","a bell shape","a coiled spring","a stack of circles","a tent, cloth falling from the shoulders","a crooked branch"],
+"key": [
+{"text":"{A}'s hand closing around {possession}","for":"any"},
+{"text":"{A} alone at {place}, small, with room for somebody else beside them","for":"alone"},
+{"text":"{A} and {B} on either side of something neither will move","for":"pair","families":["conflict","rupture","bargain"]},
+{"text":"{A} watching {B} without being seen","for":"pair","families":["secret","inquiry","crime","deception"]},
+{"text":"the space where {B} was standing, still warm","for":"pair","families":["loss","rupture","journey"]},
+{"text":"{object}, in the light, with nobody near it","for":"object"},
+{"text":"{object} between {A} and {B}, both looking at it","for":"objectpair"},
+{"text":"{A} seen from behind, looking at {place}","for":"any"},
+{"text":"two shadows meeting before {A} and {B} do","for":"pair","families":["arrival","love","alliance"]},
+{"text":"{A}'s face as the news lands, and no picture of the news","for":"any","families":["discovery","twist"]},
+{"text":"everyone at {place} turned one way, and {A} the other","for":"group"},
+{"text":"a door at {place} with a line of light under it","for":"interior"},
+{"text":"the whole of {place} from far off, with one moving figure","for":"exterior"},
+{"text":"the feet of {A} and {B}, stopped a pace apart","for":"pair"},
+{"text":"{A}'s reflection, out of line with {A}","for":"any","families":["twist","uncanny","secret"]},
+{"text":"{B}'s hand on {A}'s shoulder, a moment too long","for":"pair","families":["love","deception","alliance","gift"]}
+],
+"motif": ["a bell two streets away","a kettle coming to the boil","a dog that barks twice","a loose shutter","one low note, hummed","coins on a table","a gate that needs oil","a match being struck","a clock with a limp","paper being folded","a bicycle freewheeling","water in a pipe","a spoon against a cup","wings leaving a roof","a chair dragged across boards"],
+"change": {
+"win": ["The empty part of the picture now has somebody in it.","The light comes from behind the person, not onto them.","The door that was shut is open.","The same person now faces the other way, towards us."],
+"lose": ["The person has gone, and everything else is as it was.","The light has moved off the person and onto the wall.","The thing in their hand is missing.","It is the same place, a season later, with nobody looking at it."],
+"mixed": ["Somebody else stands in the same spot.","The same person stands a step further away.","Half of the picture is as it was. The other half is bare.","The thing they held is there, and they aren't holding it."]
+},
+"moods": {
+"dark": ["bleak","ominous","menacing","sinister","grim","gritty","macabre","haunting","brutal","brooding","gothic","mournful","hard-boiled","claustrophobic","tense","suspenseful","eerie","furious","bitter","chilly","icy","acid","anxious","angry","cynical","sardonic","conspiratorial"],
+"light": ["warm","playful","sunny","breezy","comic","droll","whimsical","joyful","gleeful","cosy","hopeful","folksy","airy","brisk","impish","chatty","mischievous","farcical","tender","gentle","romantic","wry","sly","satirical"],
+"strange": ["dreamlike","absurd","surreal","hypnotic","feverish","magical","eerie","mythic","fable-like","macabre"],
+"quiet": ["melancholy","tender","restrained","austere","hushed","gentle","elegiac","reflective","spare","solemn","intimate","languid","lonely","wistful","detached","plain-spoken","philosophical","lyrical","stately","earthy","matter-of-fact","dry","deadpan","forensic","candid","earnest","graceful","nostalgic","bittersweet","elegant","ironic"],
+"loud": ["epic","boisterous","raucous","operatic","exuberant","breathless","fierce","farcical","brisk","defiant","bawdy","furious","feverish","lush","sensual","barbed","angry"]
+},
+"exterior": ["yard","pump","pumps","kerb","stairs","slipway","jungle","savannah","mountain","mountainside","hillside","hilltop","riverside","waterfront","seafront","wreck","gate","ground","garden","field","pit","bridge","road","landing","street","terrace","courtyard","camp","beach","pool","quarry","well","steps","hill","path","square","deck","lane","fire","lake","bay","fence","tree","orchard","spring","roof","crossing","shore","grove","village","park","corner","edge","balcony","dock","ford","meadow","pasture","slope","pen","cemetery","pond","ramp","harbour","place","causeway","wharf","ridge","farm","stop","alley","corral","track","graveyard","clearing","weir","plaza","crater","terraces","fields","jetty","rim","airstrip","pitch","veranda","hole","crossroads","moat","stone","quay","sluice","reservoir","cliff","pier","ditch","river","circle","rooftop","stones","strip","walkway","cairn","enclosure","island","paddock","scaffolding","fountain","promenade","avenue","port","plot","gateway","pits","stadium","rampart","canal","rock","walk","forest","lock","bank","gallows","market","marsh","dune","dunes","oasis","glacier","ledge","trail","pass","valley","reef","shoals","shallows","wall","walls","ruins","gardens","playground","verge","verges","ferry","raft","boat","platform","towpath","canyon","desert","moor","heath","woods","wood","swamp","delta","lagoon","estuary","breakwater","allotment","allotments","racecourse","fairground","ramparts","battlements","parapet","layby","junction","roundabout","cove","headland","plain","steppe","ice","volcano","spit","saltpans","paddies","paddy","vineyard","common","green","campsite","lookout","summit","peak","waterfall","riverbank","sea","coast","foreshore","mudflats","tip","scrapyard","graves"]
+}

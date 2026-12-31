@@ -184,7 +184,7 @@ The JSON export is the contract between the tool and the movie. It holds the see
 
 This Mac already has `ffmpeg`, Blender and the `say` voice tool. With those, the realistic result is a stylised animated short: illustrated or paper-cutout scenes with camera moves, narration and captions. Photorealistic or fully acted footage would need an outside video generation service, which means an account and cost. Better voices are likewise an optional paid upgrade.
 
-A second generator will choose how each film looks, moves, sounds and is cut, and write that up as instructions for Claude. [CINEMA.md](CINEMA.md) has the plan.
+A second generator chooses how each film looks, moves, sounds and is cut, and writes that up as instructions for Claude. A small version is on the site's Film page. [CINEMA.md](CINEMA.md) has the rest of the plan.
 
 ## 7. Files
 
