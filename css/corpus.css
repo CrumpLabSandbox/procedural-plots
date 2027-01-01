@@ -1,0 +1,57 @@
+/* The pages about the 24,775 plots, on top of the bank browser's styles. */
+.site nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.site nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.site [aria-current] { text-decoration-thickness: 2px; font-weight: 600; }
+.home { display: inline-flex; align-items: center; min-height: 2.75rem; }
+h1 { font: 500 clamp(2.5rem, 6vw, 5rem)/0.98 "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif; letter-spacing: -0.025em; text-wrap: balance; margin: 0; }
+#findings { max-width: 82rem; margin: auto; padding: 1.5rem max(1.5rem, env(safe-area-inset-right)) 4rem max(1.5rem, env(safe-area-inset-left)); }
+#findings section { margin-top: 4.5rem; }
+#findings h2 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.02; }
+#findings p { max-width: 42rem; }
+h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(24rem, 100%), 1fr)); gap: 2.5rem 4rem; margin-top: 1.5rem; }
+button.more { margin-top: 1rem; }
+
+/* Bars: a table whose middle cell is drawn. */
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
+th, td { text-align: left; font-weight: 400; padding: 0.4rem 0.75rem 0.4rem 0; vertical-align: top; }
+.bars tr + tr { border-top: 1px solid var(--line); }
+.bars th { width: 46%; }
+.bars .n { width: 3.5rem; text-align: right; padding-right: 0; }
+.bars td:not(.n) { vertical-align: middle; }
+.bar { display: block; height: 0.6rem; min-width: 2px; background: var(--ink); border-radius: 0 4px 4px 0; }
+.bars small { display: block; color: var(--soft); font-size: 0.85rem; line-height: 1.35; }
+
+.words thead th { position: sticky; top: 0; background: var(--ground); border-bottom: 1px solid var(--ink); padding: 0; }
+.words thead button { border: 0; padding: 0.4rem 0.75rem 0.4rem 0; text-align: inherit; width: 100%; white-space: nowrap; }
+.words [aria-sort] button { font-weight: 600; }
+.words td, .words tbody th { border-bottom: 1px solid var(--line); padding-block: 0.65rem; line-height: 1.4; }
+.words tbody th { padding-block: 0; }
+.words tbody a { display: block; padding-block: 0.65rem; text-decoration: none; overflow-wrap: break-word; }
+.words tbody a:hover { text-decoration: underline; }
+.words .num { text-align: right; }
+.words .num:last-child, .words .num:last-child button { padding-right: 0; }
+.words .kind { color: var(--soft); }
+
+article { border-top: 1px solid var(--line); padding: 1.75rem 0; max-width: 44rem; }
+article h3 { font: 500 1.9rem/1.08 "Bodoni Moda", Didot, "Bodoni 72", Georgia, serif; letter-spacing: -0.015em; text-wrap: balance; }
+article h3 a { text-decoration: none; }
+article h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+article .role { margin: 0 0 0.75rem; }
+article ul, article ol { margin: 0.75rem 0; padding-left: 1.4rem; }
+article ul { list-style: none; padding-left: 0; }
+article li { padding: 0.12rem 0; }
+article ol li::marker { color: var(--soft); font-size: 0.85em; }
+mark { background: none; color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+
+@media (max-width: 48rem) {
+  #findings { padding-inline: 1rem; }
+  #findings section { margin-top: 3rem; }
+  .words .share { display: none; }
+  .words thead button { white-space: normal; line-height: 1.2; }
+  .words thead th { vertical-align: bottom; }
+  .words th, .words td, .words thead button { padding-right: 0.5rem; }
+}
+#findings select { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 0; min-height: 2.75rem; padding: 0.3rem 0.6rem; max-width: 100%; }
+#objects .bars { max-width: 46rem; }

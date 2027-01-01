@@ -87,7 +87,7 @@ export async function show({ id, mode, art }) {
   const cast = drawer('people', 'Cast');
   const main = id === 'ink';
   // The site links to the banks, and the other designs to each other.
-  const versions = main ? [view('Script', 'script.html'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')] : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
+  const versions = main ? [view('Script', 'script.html'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), el('a', { class: 'link', href: 'banks.html' }, 'Banks'), el('a', { class: 'link', href: 'plots.html' }, '24,775 plots')] : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
     el('a', { href: key === 'ink' ? '../../' : `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
   // The address holds the plot, so every design can open the same one.
   if (!main) versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });

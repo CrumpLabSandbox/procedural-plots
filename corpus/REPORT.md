@@ -47,6 +47,25 @@ Of those, 737 were seen only once. The weights lean on the common steps, which a
 
 The rare events are what the large round was for, and they hardly repeat at all.
 
+## Themes
+
+One plot in every 12 or 13 was read for its themes: 1,962 in all, two for each subgenre of the full round. Each got one main theme and up to two others from a list of 41 (`corpus/THEMES.md`).
+
+| Theme | Share of plots | | Theme | Share of plots |
+|---|---|---|---|---|
+| Truth and lies | 24% | | Power and its abuse | 9% |
+| Family | 17% | | Justice | 9% |
+| Money and greed | 11% | | Community | 9% |
+| Guilt and making amends | 10% | | Love | 9% |
+
+Two separate readings of 150 plots chose the same main theme 74% of the time (kappa 0.73). Both readers were the same model. Plots about loyalty, war and money end in defeat about twice as often as the average.
+
+## Words
+
+The plots hold about 4.5 million words. The objects found in most plots are doors (14%), letters (9%), walls, paper, boats and books. Every word can be sorted and filtered on [the words page](https://crumplabsandbox.github.io/procedural-plots/words.html).
+
+Parts of speech were tagged by software, which makes some mistakes. Nouns in 20 or more plots were then sorted into kinds by hand (`corpus/kinds.json`), each by its commonest meaning, so an ambiguous word such as "watch" is counted once, whichever meaning was intended.
+
 ## How the generator uses it
 
 - `data/weights.json` holds what follows what, and `data/rarity.json` holds how rare each kind of event is. The generator uses the first beside its hand-set weights, and the second for the rare-events control.
