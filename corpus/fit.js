@@ -46,12 +46,13 @@ const events = Object.fromEntries(ids.map(t => {
 
 // Only nouns count, in the forms the object names use.
 const { objects, moreObjects } = JSON.parse(read('../data/things.json'));
+const added = JSON.parse(read('../data/more/lists.json')).things.objects;
 const all = JSON.parse(read('words/words.json'));
 const NOUNS = ['object', 'person', 'place', 'creature', 'food', 'body', 'nature', 'idea'];
 const number = new Map(all.words.flatMap(([w, kind, times], i) => (NOUNS.includes(kind) && times >= 30 ? [[w, i]] : [])));
 const SKIP = new Set(['will', 'scene', 'prize', 'nothing', 'nobody', 'one', 'someone', 'somebody', 'side', 'name', 'way', 'order', 'place', 'word', 'line', 'end', 'half', 'set', 'pair', 'piece', 'last', 'other', 'made', 'she', 'cannot', 'back', 'front', 'day', 'year']);
 const base = w => [w, w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ies$/, 'y'), w.replace(/ves$/, 'f')].find(x => number.has(x));
-const used = [...new Set([...objects, ...moreObjects].flatMap(o => o.toLowerCase().match(/[a-z]+/g)))].filter(w => w.length > 2 && !SKIP.has(w) && base(w) && !SKIP.has(base(w))).sort();
+const used = [...new Set([...objects, ...moreObjects, ...added].flatMap(o => o.toLowerCase().match(/[a-z]+/g)))].filter(w => w.length > 2 && !SKIP.has(w) && base(w) && !SKIP.has(base(w))).sort();
 const words = Object.fromEntries(genres.map(g => {
   const { tokens, counts } = JSON.parse(read(`words/genres/${slug(g.label)}.json`));
   const here = new Map(counts);

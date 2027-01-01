@@ -102,7 +102,7 @@ test('nothing in a plot is newer than its world', () => each(p => {
   assert.equal(typeof year, 'number', p.world.id);
   const ok = (list, text) => assert.ok(!(bank.from[list]?.[text] > year), `${text} in ${p.world.id} (${year})`);
   for (const o of p.objects) ok('objects', o.text);
-  for (const c of p.cast) { ok('fears', c.fear); ok('possessions', c.possession); ok('looks', c.look); }
+  for (const c of p.cast) { ok('wants', c.want); ok('fears', c.fear); ok('possessions', c.possession); ok('looks', c.look); ok('skills', c.skill); }
   for (const s of p.scenes) { ok('weathers', s.weather); ok('sounds', s.sound); }
 }));
 
@@ -155,20 +155,24 @@ test('every event is reachable and none dominates', { skip: SEEDS < 1000 }, () =
   const wide = bank.genres.flatMap(g => Array.from({ length: 40 }, (_, i) => generate(bank, { seed: `r${i}`, genre: g.id, length: 'long', rare: i % 4 / 3, chaos: 1 })));
   const seen = count([...plots, ...wide]);
   // Some events are rare enough to miss all of those, so look further for them.
-  const happens = ({ id, genres }) => Array.from({ length: 1500 }, (_, i) => i).some(i =>
-    generate(bank, { seed: `s${i}`, genre: genres?.[i % genres.length], length: 'long', rare: i % 4 / 3, chaos: i % 3 / 2 }).scenes.some(s => s.events.some(e => e.id === id)));
+  const threads = Object.fromEntries(bank.conflicts.map(c => [c.thread, c.id]));
+  const happens = ({ id, genres, closes, conflict = threads[closes.map(c => c.name).find(n => threads[n])] }) => Array.from({ length: 1500 }, (_, i) => i).some(i =>
+    generate(bank, { seed: `s${i}`, genre: genres?.[i % genres.length], conflict, length: 'long', rare: i % 4 / 3, chaos: i % 3 / 2 }).scenes.some(s => s.events.some(e => e.id === id)));
   assert.deepEqual(bank.events.filter(e => !seen[e.id] && !happens(e)).map(e => e.id), []);
 });
 
-test('subplots run to their end with the same people', () => each(p => {
-  for (const a of p.subplots) assert.ok(a.done, `${a.id} is unfinished`);
-  const beats = p.scenes.flatMap(s => s.events).filter(e => e.arc);
-  for (const a of p.subplots) {
-    const own = beats.filter(e => e.arc === a.id);
-    assert.ok(own.length >= 4 && own.at(-1).id.includes('.ending'), a.id);
-    for (const e of own) assert.deepEqual(Object.values(e.binding), a.characters);
+test('subplots run to their end with the same people', () => {
+  for (let i = 0; i < 60; i++) {
+    const p = generate(bank, { seed: `sub${i}`, length: lengths[i % 4], version: 9 });
+    for (const a of p.subplots) assert.ok(a.done, `${a.id} is unfinished`);
+    const beats = p.scenes.flatMap(s => s.events).filter(e => e.arc);
+    for (const a of p.subplots) {
+      const own = beats.filter(e => e.arc === a.id);
+      assert.ok(own.length >= 4 && own.at(-1).id.includes('.ending'), a.id);
+      for (const e of own) assert.deepEqual(Object.values(e.binding), a.characters);
+    }
   }
-}));
+});
 
 test('every theme is joined to themes the corpus measured', () => {
   assert.deepEqual(Object.keys(bank.themes).sort(), [...bank.things.themes].sort());
@@ -178,18 +182,62 @@ test('every theme is joined to themes the corpus measured', () => {
 
 test('themes suit the genre and steer the events', () => {
   const kind = Object.fromEntries(bank.events.map(e => [e.id, e.kind]));
-  const make = (classic, genre) => Array.from({ length: 80 }, (_, i) => generate(bank, { seed: `th${i}`, genre, length: 'short', classic }));
-  const now = make(false, 'romance');
+  const make = (version, genre) => Array.from({ length: 80 }, (_, i) => generate(bank, { seed: `th${i}`, genre, length: 'short', version }));
+  const now = make(undefined, 'romance');
   assert.ok(now.filter(p => p.about.includes('love')).length > 20);
   const betrayals = list => list.filter(p => p.scenes.some(s => s.events.some(e => kind[e.id] === 'betray'))).length;
-  assert.ok(betrayals(make(false, 'spy')) > betrayals(make(true, 'spy')));
+  assert.ok(betrayals(make(9, 'spy')) > betrayals(make(8, 'spy')));
 });
 
 test('objects suit the genre, and odd ones still turn up', () => {
-  const fits = (classic, genre) => Array.from({ length: 60 }, (_, i) => generate(bank, { seed: `ob${i}`, genre, length: 'short', classic })).flatMap(p => p.objects)
+  const fits = (version, genre) => Array.from({ length: 60 }, (_, i) => generate(bank, { seed: `ob${i}`, genre, length: 'short', version })).flatMap(p => p.objects)
     .filter(o => o.text.toLowerCase().match(/[a-z]+/g).some(w => bank.fit.words[genre][w] > 1.35)).length / 180;
   for (const genre of ['gothic', 'western', 'war']) {
-    assert.ok(fits(false, genre) > 1.5 * fits(true, genre), genre);
-    assert.ok(fits(false, genre) < 0.95, genre);
+    assert.ok(fits(undefined, genre) > 1.5 * fits(8, genre), genre);
+    assert.ok(fits(undefined, genre) < 0.95, genre);
   }
+});
+
+test('old links still give plots from the old banks', () => {
+  for (const version of [8, 9]) for (let i = 0; i < 20; i++) {
+    const p = generate(bank, { seed: `v${i}`, version });
+    assert.equal(p.version, version);
+    assert.ok(bank.before.conflicts.some(c => c.id === p.conflict.id) && bank.before.conflicts.length === 10);
+    for (const o of p.objects) assert.ok([...bank.before.things.objects, ...bank.before.things.moreObjects].includes(o.text), o.text);
+  }
+});
+
+test('the main conflict moves on in every stage of the story', () => {
+  const main = Object.fromEntries(bank.events.filter(e => e.conflict).map(e => [e.id, e.phases[0]]));
+  each(p => { for (const phase of ['rising', 'crisis']) assert.ok(p.scenes.some(s => s.events.some(e => main[e.id] === phase)), phase); });
+});
+
+test('every conflict has an opening, two steps in each stage and three endings', () => {
+  const shape = id => bank.events.filter(e => e.conflict === id).map(e => e.phases[0]);
+  assert.ok(bank.conflicts.length >= 100);
+  for (const c of bank.conflicts) {
+    for (const phase of ['setup', 'rising', 'crisis', 'climax']) assert.ok(shape(c.id).includes(phase) || (phase === 'climax' && bank.events.some(e => e.closes.some(x => x.name === c.thread))), `${c.id} ${phase}`);
+    assert.ok(bank.genres.some(g => g.conflicts[c.id] >= 1), c.id);
+  }
+});
+
+test('the banks have no repeats', () => {
+  const plain = s => s.toLowerCase().replace(/^(the|an?) /, '');
+  for (const [name, list] of [...Object.entries(bank.things), ...Object.entries(bank.characters)]) {
+    if (!list.every?.(x => typeof x === 'string') || name === 'moreObjects') continue;
+    const all = name === 'objects' ? [...list, ...bank.things.moreObjects] : list;
+    assert.equal(new Set(all.map(plain)).size, all.length, name);
+  }
+  for (const list of [bank.conflicts, bank.structures, bank.events, bank.moves]) assert.equal(new Set(list.map(x => x.id)).size, list.length);
+});
+
+test('supernatural details stay out of realistic plots', () => {
+  const odd = new Set(bank.things.uncanny);
+  each(p => {
+    const genre = bank.genres.find(g => g.id === p.genre.id);
+    const uncanny = { ...genre.families, ...bank.subgenreFamilies[p.genre.subgenre] }.uncanny > 0.5;
+    if (uncanny || ['fantasy', 'mythic'].includes(p.world.kind)) return;
+    for (const c of p.cast) for (const k of ['skill', 'look', 'possession', 'tell', 'speech']) assert.ok(!odd.has(c[k]), c[k]);
+    for (const o of p.objects) assert.ok(!odd.has(o.text), o.text);
+  });
 });

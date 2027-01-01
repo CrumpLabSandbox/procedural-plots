@@ -54,4 +54,16 @@ An array of worlds, one per line. A world is a time and kind of place that sever
 
 Each of the 40 genres has weights for worlds, event families, conflicts, structures and endings, and lists its 25 subgenres. An event family left out weighs 1, and 0 bans it. `subgenreWorlds` ties a subgenre to certain worlds or kinds of world, and `subgenreFamilies` changes its family weights.
 
+## `more/`
+
+Everything added in version 10. It is kept apart so that links made earlier still give the same plots, and the engine adds it to the banks above for new ones. Add new entries here, not to the older files, and raise `VERSION` in `js/engine/generate.js` if plots from saved links would change.
+
+- `lists.json`: more of the lists in `people.json` and `things.json`, in the same forms, with years for `eras.json`. `uncanny` also covers character details and objects here.
+- `conflicts.json`: 90 main conflicts, each with eight events: an opening, two steps while things get harder, two at the crisis and three endings (win, lose, mixed). `thread` must be a name that no other event opens or closes, or something unrelated could end the story. `third` names the part played by C, and `genres` gives the conflict's weight in each genre where it belongs.
+- `structures.json`: 46 story structures, with their weights in each genre.
+- `events.json`: 36 events about objects changing hands.
+- `moves.json`: 1,250 conversation moves and 15 new kinds of move. A move can name a detail of either speaker, such as `{A.skill}` or `{B.fear}`. Each detail comes up at most once in a plot.
+
+Secrets and character lists can use {their}, {them} and {they}. Follow {they} only with a verb that suits every pronoun, such as "would" or "had".
+
 Each list is unique within itself, ignoring case and a leading article.

@@ -4,16 +4,54 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, compileMoves, compileArcs, possible, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 9;
+export const VERSION = 10;
 
 const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life', 'odd-1', 'odd-2'].map(f => `events/${f}`);
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', ...WORLD_FILES];
+export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', 'more/lists', 'more/events', 'more/conflicts', 'more/moves', 'more/structures', ...WORLD_FILES];
 
 const SEA = /\b(sea|tide|pier|harbour|gulls)\b/i;
 const SHORE = /\b(sea|seaside|island|harbour|port|pier|quay|dock|docks|beach|coast|coastal|shore|ship|ferry|lighthouse|fishing|tide|tidal|jetty)\b/i;
 
+// The banks as they are now: those that older links use, and everything added since, in the files under data/more.
+export function grow(raw) {
+  const { people, things, from } = raw['more/lists'];
+  const { conflicts, events } = raw['more/conflicts'];
+  const { starts, acts, extra, moves } = raw['more/moves'];
+  const join = (a, b) => Object.fromEntries(Object.entries(a).map(([k, list]) => [k, b[k] ? [...list, ...b[k]] : list]));
+  const weigh = (a, b) => Object.fromEntries([...new Set([...Object.keys(a), ...Object.keys(b)])].map(k => [k, { ...a[k], ...b[k] }]));
+  const structures = raw['more/structures'];
+  return {
+    ...raw,
+    people: join(raw.people, people),
+    things: join(raw.things, things),
+    eras: { ...raw.eras, from: weigh(raw.eras.from, from) },
+    grammar: { ...raw.grammar, conflicts: [...raw.grammar.conflicts, ...conflicts], structures: [...raw.grammar.structures, ...structures], lengths: LENGTHS(raw.grammar.lengths) },
+    genres: { ...raw.genres, genres: raw.genres.genres.map(g => ({
+      ...g,
+      conflicts: { ...Object.fromEntries(conflicts.map(c => [c.id, c.genres[g.id] ?? 0])), ...g.conflicts },
+      structures: [...g.structures, ...structures.filter(s => s.genres.includes(g.id)).map(s => s.id)],
+    })) },
+    moves: {
+      starts: { ...raw.moves.starts, ...starts },
+      acts: { ...Object.fromEntries(Object.entries(raw.moves.acts).map(([k, act]) => [k, { ...act, next: { ...act.next, ...extra[k] } }])), ...acts },
+      moves: [...raw.moves.moves, ...moves],
+    },
+    arcs: [],
+    'events/core': [...raw['events/core'], ...raw['more/events'], ...events],
+  };
+}
+
+// There are no subplots now, so the main story has more scenes instead.
+const SCENES = { short: 7, standard: 15, long: 27, feature: 44 };
+const LENGTHS = lengths => Object.fromEntries(Object.entries(lengths).map(([id, l]) => [id, { ...l, scenes: SCENES[id], subplots: 0 }]));
+
 export function prepare(raw) {
+  let before;
+  return { ...build(grow(raw)), get before() { return (before ??= build(raw)); } };
+}
+
+function build(raw) {
   const worlds = { ...raw.worlds.worlds };
   for (const file of WORLD_FILES) for (const { id, ...world } of raw[file]) worlds[id] = world;
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
@@ -21,6 +59,9 @@ export function prepare(raw) {
   const events = EVENT_FILES.flatMap(f => raw[f]).map(e => ({ ...e, rarity: e.odd ? 1 : raw.rarity[e.code] }));
   return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, themes: raw.themes, fit: raw.fit, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
 }
+
+// What a conversation can mention about a person.
+const DETAILS = ['want', 'fear', 'skill', 'possession', 'look', 'belief', 'line', 'reputation', 'habit', 'tell', 'speech', 'wound'];
 
 // Above 1, a genre keeps more closely to its usual themes and objects. Odd ones stay possible.
 const THEME_FOCUS = 1.4;
@@ -49,8 +90,11 @@ function sampleWeighted(rng, list, n, weight) {
 
 // options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, subplots, castSize, chaos, rare,
 //   rerolls: { c2: 1, s5: 3 }, picks: { 5: candidateKey }. Anything left out is random.
-// classic: true gives the plots of version 8, where the theme and objects took no notice of the genre. Old links use it.
+// version: 8 or 9 gives the plot that version gave, from the banks it had. Old links use it.
 export function generate(bank, options = {}) {
+  const version = options.version ?? VERSION;
+  if (version < 10) bank = bank.before;
+  const classic = version < 9;
   const seed = String(options.seed ?? 'plot');
   const rerolls = options.rerolls ?? {};
   const picks = options.picks ?? {};
@@ -73,7 +117,8 @@ export function generate(bank, options = {}) {
   const moves = bank.moves.filter(belongs);
   // Impossible things need a world or a genre that allows them.
   const uncanny = ['fantasy', 'mythic'].includes(world.kind) || families.uncanny > 0.5;
-  const things = name => fitting(bank.things[name], name).filter(x => uncanny || !bank.things.uncanny.includes(x));
+  const odd = new Set(bank.things.uncanny);
+  const things = name => fitting(bank.things[name], name).filter(x => uncanny || !odd.has(x));
   const setting = stream('setting').pick(world.settings);
   const conflict = bank.conflicts.find(c => c.id === options.conflict) ??
     stream('conflict').weighted(bank.conflicts, c => genre.conflicts[c.id] ?? 0.1);
@@ -83,9 +128,9 @@ export function generate(bank, options = {}) {
   const length = bank.lengths[lengthId];
   const twistCount = options.twists ?? length.twists;
   // A genre leans towards the themes its plots had in the corpus, and the theme then leans towards its own events.
-  const theme = options.classic ? stream('theme').pick(bank.things.themes)
+  const theme = classic ? stream('theme').pick(bank.things.themes)
     : stream('theme').weighted(bank.things.themes, t => themeWeight(bank, genre.id, t));
-  const about = options.classic ? [] : bank.themes[theme];
+  const about = classic ? [] : bank.themes[theme];
   const tone = stream('tone').pick(bank.things.tones);
   // A structure such as tragedy shifts the genre's usual endings.
   const usual = genre.endings ?? { win: 1.3, mixed: 1.2, lose: 1 };
@@ -93,12 +138,12 @@ export function generate(bank, options = {}) {
     : Object.fromEntries(Object.entries(usual).map(([k, w]) => [k, w * (structure.endings?.[k] ?? 1)]));
 
   const castSize = options.castSize ?? length.cast;
-  const people = Object.fromEntries(Object.entries(bank.characters).map(([k, v]) => [k, fitting(v, k)]));
+  const people = Object.fromEntries(Object.entries(bank.characters).map(([k, v]) => [k, k in bank.from ? fitting(v, k).filter(x => uncanny || !odd.has(x)) : fitting(v, k)]));
   const cast = makeCast(people, world, conflict, castSize, stream);
   const [protagonist, antagonist] = [cast[0].id, cast[1].id];
-  const third = conflict.needs.some(n => ['victim', 'beloved', 'missing'].includes(n)) ? cast[2].id : null;
+  const third = conflict.needs.some(n => ['victim', 'beloved', 'missing', 'third'].includes(n)) ? cast[2].id : null;
 
-  const objects = (options.classic ? stream('objects').sample(things('objects'), 3)
+  const objects = (classic ? stream('objects').sample(things('objects'), 3)
     : sampleWeighted(stream('objects'), [...things('objects'), ...fitting(bank.things.moreObjects, 'objects')], 3, objectWeight(bank, genre.id))).map((text, i) => ({ id: `o${i}`, text }));
   const places = stream('places').sample(world.places, length.places);
 
@@ -110,6 +155,7 @@ export function generate(bank, options = {}) {
   add(`antagonist(${antagonist})`);
   for (const p of conflict.setup) add(p, roles);
   if (conflict.needs.includes('object')) add('mainObject(o0)');
+  if (conflict.third) add(`third(${third})`);
   for (const o of objects) if (![...state.facts].some(f => f.startsWith('has(') && f.endsWith(`,${o.id})`))) add(`unowned(${o.id})`);
 
   for (const a of cast) for (const b of cast) if (a.age - b.age >= 17) add(`elder(${a.id},${b.id})`);
@@ -141,7 +187,9 @@ export function generate(bank, options = {}) {
     for (const [v, id] of Object.entries(binding)) {
       if (id[0] === 'c') {
         out[v] = names[id];
-        out.pronouns[v] = cast.find(c => c.id === id).pronouns;
+        const person = cast.find(c => c.id === id);
+        out.pronouns[v] = person.pronouns;
+        for (const k of DETAILS) out[`${v}.${k}`] = person[k];
       }
       if (id[0] === 's') out[v] = secrets.find(s => s.id === id).text;
       if (id[0] === 'o') {
@@ -194,6 +242,7 @@ export function generate(bank, options = {}) {
   const scenes = [];
   const used = {};
   const told = new Set();
+  const mentioned = new Set(); // details of people that have come up in conversation
   const plants = [];
   let last = 'start';
   let lastCode = null;
@@ -204,19 +253,21 @@ export function generate(bank, options = {}) {
   const corpusRows = phase => [bank.weights.follows[lastCode], bank.weights.genres[genre.id], bank.weights.when[phase]].filter(Boolean);
 
   const context = (phase, extra = {}) => ({
-    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, corpus: corpusRows(phase), theme: about.map(t => bank.fit.events[t] ?? {}), target: tension ?? bank.tensionTargets[phase], ...extra,
+    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, corpus: corpusRows(phase), theme: about.map(t => bank.fit.events[t] ?? {}), target: tension ?? bank.tensionTargets[phase], props: version >= 10, ...extra,
   });
 
-  const runScene = (phase, label, { mode = 'open', count = 1, twist = false, target } = {}) => {
+  const runScene = (phase, label, { mode = 'open', count = 1, twist = false, target, late = false } = {}) => {
     tension = target;
     const n = scenes.length;
     const rng = stream(`s${n}`);
     if (!place || rng.chance(0.75)) place = rng.pick(places.filter(p => p !== place));
     const scene = { n, phase, label, place, events: [], talk: [], present: [], opened: [], closed: [], alternatives: [], clues: [] };
 
+    // Room for the main conflict beside a twist, and for freeing whoever it is waiting for.
+    if (lags(phase)) count = Math.max(count, 1 + twist + (late && stuck()));
     for (let k = 0; k < count; k++) {
       let list = twist && k === 0 ? candidates(events, state, story, context('crisis', { anyPhase: true, filter: e => e.family === 'twist' })) : [];
-      if (!list.length) list = optionsFor(mode, phase, scene, k);
+      if (!list.length) list = optionsFor(mode, phase, scene, k, late);
       if (!list.length) break;
       let choice = k === 0 && picks[n] ? list.find(c => c.key === picks[n]) : null;
       choice ??= rng.weighted(list, c => c.weight);
@@ -238,12 +289,26 @@ export function generate(bank, options = {}) {
     return scene;
   };
 
-  const optionsFor = (mode, phase, scene, k) => {
-    const blocked = id => story.key.includes(id) && ['captive', 'away'].some(u => state.has(`${u}(${id})`));
+  // Whether a stage of the story has yet to move the main conflict on.
+  const advanced = new Set();
+  const lags = phase => version >= 10 && ['rising', 'crisis'].includes(phase) && !advanced.has(phase);
+
+  const blocked = id => story.key.includes(id) && ['captive', 'away'].some(u => state.has(`${u}(${id})`));
+  const stuck = () => story.key.some(blocked);
+
+  const optionsFor = (mode, phase, scene, k, late) => {
     // Open on the main conflict, whenever it has someone free to act.
     if (scene.n === 0 && k === 0) {
       const opening = candidates(events, state, story, context('setup', { filter: e => e.conflict }));
       if (opening.length) return opening;
+    }
+    if (mode === 'open' && lags(phase)) {
+      const next = candidates(events, state, story, context(phase, { filter: e => e.conflict }));
+      if (next.length) return next;
+      if (late && stuck()) {
+        const freed = optionsFor('free', phase, scene, k);
+        if (freed.length) return freed;
+      }
     }
     if (mode === 'climax') return candidates(events, state, story, context('climax', { filter: e => e.closes.some(c => c.name === conflict.thread) }));
     if (mode === 'free') return candidates(events, state, story, context('crisis', {
@@ -324,6 +389,7 @@ export function generate(bank, options = {}) {
     });
     if (event.plant) plants.push({ scene: scene.n, text: rng.pick(event.plant), values, characters: present });
     used[event.id] = (used[event.id] ?? 0) + 1;
+    if (event.conflict) event.phases.forEach(x => advanced.add(x));
     last = event.family;
     lastCode = event.kind;
   };
@@ -344,6 +410,7 @@ export function generate(bank, options = {}) {
       scene.talk.push({ move: move.id, act: move.act, speaker: a, listener: b, text: fill(move.text[0], values) });
       state.apply(move.effects, binding);
       used[move.id] = (used[move.id] ?? 0) + 1;
+      for (const [v, k] of move.details) mentioned.add(`${binding[v]}.${k}`);
       said.add(move.act);
       acts = bank.acts[move.act].next;
       if (move.act === 'leave') break;
@@ -355,10 +422,11 @@ export function generate(bank, options = {}) {
   // particular to this story, so they are favoured when they fit.
   const moveOptions = (acts, said, a, b) => {
     const usable = possible(moves, state);
+    const fresh = (move, x) => !move.details.some(([v, k]) => mentioned.has(`${x[v]}.${k}`));
     return Object.entries(acts).filter(([act]) => !said.has(act)).flatMap(([act, weight]) => {
       const list = usable.filter(m => m.act === act).flatMap(move =>
-        bindings(move, state, story, { A: a, B: b }).filter(x => allowed(move, x, state, story, 'talk'))
-          .map((binding, _, all) => ({ move, binding, weight: (move.specific ? 4 : 1) * 0.1 ** (used[move.id] ?? 0) / all.length })));
+        bindings(move, state, story, { A: a, B: b }).filter(x => fresh(move, x) && allowed(move, x, state, story, 'talk'))
+          .map((binding, _, all) => ({ move, binding, weight: (move.specific ? 4 : move.details.length ? 2 : 1) * 0.1 ** (used[move.id] ?? 0) / all.length })));
       const total = list.reduce((sum, x) => sum + x.weight, 0);
       return list.map(x => ({ ...x, weight: x.weight / total * weight * mood(act, a, b) }));
     });
@@ -391,13 +459,13 @@ export function generate(bank, options = {}) {
     if (phase !== 'climax' && i > 0) advance(i - 1, phase, label);
     if (phase === 'climax') {
       const isLast = i === plan.length - 1;
-      if (!isLast) { runScene('crisis', label, { twist: twistScenes.has(i) }); return; }
+      if (!isLast) { runScene('crisis', label, { twist: twistScenes.has(i), late: true }); return; }
       for (let guard = 0; guard < 6 && runScene('crisis', label, { mode: 'free' }); guard++);
       runScene('climax', label, { mode: 'climax' });
       return;
     }
     const doubled = stream(`double${i}`).chance(length.double);
-    runScene(phase, label, { count: doubled ? 2 : 1, twist: twistScenes.has(i), target: planned });
+    runScene(phase, label, { count: doubled ? 2 : 1, twist: twistScenes.has(i), target: planned, late: plan.filter((q, j) => j > i && q.phase === phase).length < 3 });
   });
   // A subplot can keep a thread open until it ends, so the two take turns.
   for (let guard = 0; guard < 16; guard++) {
@@ -415,9 +483,9 @@ export function generate(bank, options = {}) {
     id && (v !== 'O' || story.mainObject) && (v !== 'S' || conflict.needs.includes('secret'))))));
 
   return {
-    version: VERSION,
+    version,
     options: { ...options, seed },
-    title: makeTitle(stream('title'), { cast, objects, story, places, world }),
+    title: makeTitle(stream('title'), { cast, objects, story, places, version }),
     genre: { id: genre.id, label: genre.label, subgenre },
     world: { id: worldId, kind: world.kind, label: world.label, setting },
     structure: { id: structure.id, label: structure.label },
@@ -457,13 +525,14 @@ function pickWorld(bank, genre, subgenre, rng) {
 function makeCast(bank, world, conflict, size, stream) {
   const taken = new Set();
   const used = new Set();
-  const role3 = { murder: 'victim', forbidden: 'beloved', missing: 'missing person' }[conflict.id];
+  const role3 = conflict.third ?? { murder: 'victim', forbidden: 'beloved', missing: 'missing person' }[conflict.id];
   const origins = stream('origins');
   // Ages have their own stream because the plot depends on them, and rerolling
   // a character should not change the plot.
   const years = stream('ages');
   const ages = Array.from({ length: size }, () => years.int(18, 78));
-  if (role3 === 'beloved') ages[2] = Math.max(18, ages[0] + years.int(-6, 6));
+  if (conflict.peers) ages[1] = Math.max(18, ages[0] + years.int(-6, 6));
+  if (role3 === 'beloved' || conflict.love) ages[2] = Math.max(18, ages[0] + years.int(-6, 6));
   const support = stream('roles').sample(bank.supportRoles, size);
   // Most people in a real place have names from there. Elsewhere names come from anywhere.
   const local = bank.names.filter(n => world.origins?.includes(n.origin));
@@ -476,7 +545,7 @@ function makeCast(bank, world, conflict, size, stream) {
     const own = name => {
       const text = rng.pick(bank[name].filter(x => !used.has(x)));
       used.add(text);
-      return text.replaceAll('{X}', first).replaceAll('{their}', possessive).replaceAll('{them}', object).replaceAll('{they}', subject);
+      return theirs(text, { subject, object, possessive }).replaceAll('{X}', first);
     };
     // First names in one plot start with different letters, so readers can tell people apart.
     const free = p => firstNames(p, subject).filter(f => !taken.has(initial(f)));
@@ -518,6 +587,8 @@ function lastName(last, origin, subject) {
   return from ? last.replace(from, to) : last;
 }
 
+const theirs = (text, { subject, object, possessive }) => text.replaceAll('{their}', possessive).replaceAll('{them}', object).replaceAll('{they}', subject);
+
 function makeSecrets(texts, conflict, cast, names, roles, state, rng) {
   const secrets = [];
   if (conflict.needs.includes('secret')) {
@@ -526,7 +597,7 @@ function makeSecrets(texts, conflict, cast, names, roles, state, rng) {
   }
   const owners = rng.sample(cast.filter(c => state.available(c.id) && !secrets.some(s => s.about === c.id)), 2);
   const chosen = rng.sample(texts.other, owners.length);
-  owners.forEach((c, i) => secrets.push({ id: `s${i + 1}`, main: false, about: c.id, text: raw(chosen[i], { X: names[c.id] }) }));
+  owners.forEach((c, i) => secrets.push({ id: `s${i + 1}`, main: false, about: c.id, text: raw(theirs(chosen[i], c.pronouns), { X: names[c.id] }) }));
   return secrets;
 }
 
@@ -578,12 +649,14 @@ function alternatives(list, choice, slots, place) {
   }));
 }
 
-function makeTitle(rng, { cast, objects, story, places }) {
+function makeTitle(rng, { cast, objects, story, places, version }) {
   const cap = s => s.replace(/(^|[ -])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()).replace(/(?<= )(Of|The|A|And|To|At|In|With|That|For)(?= )/g, m => m.toLowerCase());
   const place = places[0].replace(/^the /, '');
   const object = bare(objects[story.mainObject ? 0 : 1].text);
+  // A long object, or one that already has an owner, makes a clumsy title.
+  const owned = version < 10 || (!object.includes("'s") && object.split(' ').length <= 4);
   return cap(rng.pick([
     `the ${object}`, `the ${place}`, `what ${cast[0].first} knew`, `a stranger at the ${place}`, `the last of the ${cast[1].last}s`,
-    `${cast[0].first} and ${cast[1].first}`, `night at the ${place}`, `the ${cast[0].job}'s ${object}`, `before the ${place}`,
+    `${cast[0].first} and ${cast[1].first}`, `night at the ${place}`, owned ? `the ${cast[0].job}'s ${object}` : `${cast[1].first}'s word`, `before the ${place}`,
   ]));
 }

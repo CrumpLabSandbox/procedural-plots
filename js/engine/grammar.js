@@ -36,7 +36,7 @@ export function compileEvents(events) {
 
 // A move is an event between a speaker {A} and a listener {B}. It can depend on an open thread without closing it.
 export const compileMoves = moves => compileEvents(moves.map(m => ({ ...m, text: [m.text], closes: m.thread ? [m.thread] : [] })))
-  .map(m => ({ ...m, specific: m.closes.length > 0 || m.requires.some(p => !p.neg && p.name !== 'elder') }));
+  .map(m => ({ ...m, details: [...m.text[0].matchAll(/\{([A-Z])\.(\w+)\}/g)].filter(x => x[2] !== 'bare').map(x => [x[1], x[2]]), specific: m.closes.length > 0 || m.requires.some(p => !p.neg && p.name !== 'elder') }));
 
 // A subplot is a chain of beats with fixed characters, then one of several endings.
 export const compileArcs = arcs => arcs.map(arc => {
@@ -92,6 +92,8 @@ const GENRE = 7;
 const CORPUS_POWER = 0.5;
 const CORPUS_LIMIT = 2;
 const THEME_POWER = 1.2;
+const OBJECT = 7;
+const SECRET = 2.5;
 const SYMMETRIC = ['romance', 'rift'];
 
 // Rules that protect the main conflict until the climax settles it.
@@ -133,6 +135,9 @@ const corpusFit = (kind, rows) => {
 // The theme favours its own kinds of event. A theme that joins two takes the average of their pulls.
 const themeFit = (kind, rows) => (rows?.length ? rows.reduce((product, row) => product * (row[kind] ?? 1), 1) ** (THEME_POWER / rows.length) : 1);
 
+// Objects and secrets belong in the story, not only on the page that lists them.
+const propFit = event => Math.max(event.vars.includes('O') ? OBJECT : 1, event.vars.includes('S') ? SECRET : 1);
+
 export const candidateKey = (event, binding) =>
   `${event.id}|${event.vars.map(v => `${v}=${binding[v]}`).join(',')}`;
 
@@ -161,7 +166,7 @@ export function candidates(events, state, story, ctx) {
     const closing = event.closes.length ? { setup: 0.4, rising: 0.9, crisis: 1.8 }[ctx.phase] ?? 1 : 1;
     const novelty = 0.12 ** used;
     const outcome = event.outcome ? ctx.endings[event.outcome] ?? 1 : 1;
-    const raw = genre * transition * tension * (event.conflict ? 7 : 1) * closing * novelty * outcome * corpusFit(event.kind, ctx.corpus) * themeFit(event.kind, ctx.theme) * (event.odd ? ODD : 1) * (event.genres ? GENRE : 1);
+    const raw = genre * transition * tension * (event.conflict ? (ctx.props ? 12 : 7) : 1) * closing * novelty * outcome * corpusFit(event.kind, ctx.corpus) * themeFit(event.kind, ctx.theme) * (event.odd ? ODD : 1) * (event.genres ? GENRE : 1) * (ctx.props ? propFit(event) : 1);
     // Events that are uncommon in the corpus gain weight as rare goes up. At 0 nothing changes.
     const boost = RARE_BOOST ** (ctx.rare * (event.rarity ?? 0));
     const weight = Math.max(raw, 1e-9) ** (1.6 - 1.3 * ctx.chaos) * boost;

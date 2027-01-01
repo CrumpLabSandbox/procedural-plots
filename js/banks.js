@@ -1,5 +1,5 @@
 // The bank browser: every list the generator samples from.
-import { BANK_FILES } from './engine/generate.js';
+import { BANK_FILES, grow } from './engine/generate.js';
 import { FILM_FILES, prepareFilm } from './engine/film.js';
 import { DICE, STYLE_FILES, prepareStyle } from './engine/style.js';
 import { parse } from './engine/state.js';
@@ -58,11 +58,8 @@ function buildBanks(raw) {
     ['Story', [
       { id: 'events', label: 'Events', by: 'Family', items: () => events.filter(e => e.family !== 'twist').map(event) },
       { id: 'twists', label: 'Twists', items: () => events.filter(e => e.family === 'twist').map(e => ({ ...event(e), group: undefined, rules: [...rules(e), ...rule('Clues:', e.plant, plain)] })) },
-      { id: 'subplots', label: 'Subplots', by: 'Family', items: () => raw.arcs.map(a => ({
-        text: capital(a.label), group: capital(words(a.family)), more: a.beats.map(b => plain(b.text[0])), rules: a.endings.map(e => `Ending: ${plain(e.text[0])}`),
-      })) },
       { id: 'moves', label: 'Conversation moves', by: 'Kind', items: () => raw.moves.moves.map(m => ({ text: plain(m.text), group: capital(words(m.act)), rules: rules(m) })) },
-      { id: 'conflicts', label: 'Main conflicts', items: () => raw.grammar.conflicts.map(c => ({ text: c.label, more: [plain(c.premise)] })) },
+      { id: 'conflicts', label: 'Main conflicts', items: () => raw.grammar.conflicts.map(c => ({ text: c.label, more: [plain(c.premise)], rules: rule('Common in:', raw.genres.genres.filter(g => g.conflicts[c.id] >= 2).map(g => g.label.toLowerCase()), x => x) })) },
       { id: 'structures', label: 'Structures', items: () => raw.grammar.structures.map(s => ({ text: s.label, more: [s.phases.map(([, label]) => label).join(', ')] })) },
     ]],
     ['Setting', [
@@ -141,7 +138,7 @@ form.addEventListener('input', e => {
 window.addEventListener('hashchange', () => { shown = PAGE; readHash(); render(); });
 
 try {
-  banks = buildBanks(await loadBanks([...new Set([...BANK_FILES, ...FILM_FILES, ...STYLE_FILES])]));
+  banks = buildBanks(grow(await loadBanks([...new Set([...BANK_FILES, ...FILM_FILES, ...STYLE_FILES])])));
   field('bank').replaceChildren(...banks.map(([label, group]) => el('optgroup', { label }, group.map(b => el('option', { value: b.id }, b.label)))));
   readHash();
   render();

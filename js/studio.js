@@ -13,8 +13,8 @@ let bank;
 let plot;
 let rerolls = {};
 let picks = {};
-// A link made before version 9 says no version, and reopens the plot it had then.
-let classic = false;
+// A link opens the plot it had when it was made. Links from before version 9 don't say which version that was.
+let version = VERSION;
 
 // namedItem, because form.elements.length is the number of fields.
 const field = name => form.elements.namedItem(name);
@@ -53,12 +53,11 @@ function setupControls() {
   field('length').value = 'standard';
   fillSelect('ending', Object.entries(bank.endings));
   fillSelect('twists', [0, 1, 2, 3, 4].map(n => [n, n === 0 ? 'None' : `Up to ${n}`]), ['', 'Set by length']);
-  fillSelect('subplots', [0, 1, 2, 3].map(n => [n, n === 0 ? 'None' : `Up to ${n}`]), ['', 'Set by length']);
   fillSelect('castSize', [4, 5, 6, 7, 8, 9].map(n => [n, String(n)]), ['', 'Set by length']);
 }
 
 function options() {
-  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks, classic };
+  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks, version };
   for (const f of FIELDS) {
     const v = field(f).value;
     if (v !== '') o[f] = ['twists', 'subplots', 'castSize'].includes(f) ? Number(v) : v;
@@ -68,21 +67,21 @@ function options() {
 
 // The address holds every setting, so a copied link reopens the same plot.
 function writeHash() {
-  const q = new URLSearchParams({ ...(!classic && { v: VERSION }), seed: field('seed').value });
+  const q = new URLSearchParams({ ...(version > 8 && { v: version }), seed: field('seed').value });
   for (const f of FIELDS) if (field(f).value !== '') q.set(f, field(f).value);
   q.set('chaos', field('chaos').value);
   q.set('rare', field('rare').value);
   for (const [k, n] of Object.entries(rerolls)) q.append('reroll', `${k}.${n}`);
   for (const [k, key] of Object.entries(picks)) q.append('pick', `${k}.${key}`);
-  // The film page keeps its own settings in the address. Every page passes them on.
-  for (const [k, v] of new URLSearchParams(location.hash.slice(1))) if (k.startsWith('film.')) q.append(k, v);
+  // A film page keeps its own settings in the address. Every page passes them on.
+  for (const [k, v] of new URLSearchParams(location.hash.slice(1))) if (/^(film|style)\./.test(k)) q.append(k, v);
   history.replaceState(null, '', `#${q}`);
 }
 
 function readHash() {
   const q = new URLSearchParams(location.hash.slice(1));
   if (!q.get('seed')) return false;
-  classic = !q.has('v');
+  version = Math.min(Number(q.get('v')) || 8, VERSION);
   const set = (f, fallback) => {
     const select = field(f);
     const v = q.get(f) ?? fallback;
@@ -90,7 +89,8 @@ function readHash() {
   };
   set('genre', '');
   fillSubgenres();
-  for (const f of FIELDS.slice(1)) set(f, f === 'length' ? 'standard' : '');
+  for (const f of FIELDS.slice(1)) if (f !== 'subplots') set(f, f === 'length' ? 'standard' : '');
+  field('subplots').value = q.get('subplots') ?? '';
   field('chaos').value = q.get('chaos') ?? 0.5;
   field('rare').value = q.get('rare') ?? 0;
   field('seed').value = q.get('seed');
@@ -156,7 +156,8 @@ export function save(text, ext, type) {
 }
 
 function fresh() {
-  classic = false;
+  version = VERSION;
+  field('subplots').value = '';
   rerolls = {};
   picks = {};
 }

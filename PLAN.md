@@ -111,7 +111,7 @@ Weight of a candidate next event:
 - A **rare events** control multiplies the weight of events that are uncommon in the corpus. At its lowest setting plots follow the measured frequencies; higher settings bring in more unusual events. It differs from chaos, which also favours events that fit the moment badly: a rare event still has to meet its preconditions and suit the scene. `node corpus/analyse.js && node corpus/rarity.js` updates it as more of the corpus is coded.
 - Later phases favour events that close threads. Generation ends when the main conflict is resolved and required threads are closed.
 - The banks must include enough general-purpose events that something valid can always happen. The tests check this.
-- Subplots run as separate threads that share characters with the main plot. Each is a chain of beats with fixed people and one of several endings.
+- New plots have no subplots. The 64 that were written didn't read well, so the main story has more scenes instead. Links made before version 10 still show them.
 
 Length presets: short (about 9 scenes), standard (about 18), long (about 32) and feature (about 50).
 
@@ -185,7 +185,7 @@ The JSON export is the contract between the tool and the movie. It holds the see
 
 This Mac already has `ffmpeg`, Blender and the `say` voice tool. With those, the realistic result is a stylised animated short: illustrated or paper-cutout scenes with camera moves, narration and captions. Photorealistic or fully acted footage would need an outside video generation service, which means an account and cost. Better voices are likewise an optional paid upgrade.
 
-A second generator chooses how each film looks, moves, sounds and is cut, and writes that up as instructions for Claude. The main one is now the film style randomizer (`style.html`), which ignores the plot and outputs JSON for a separate renderer. [CINEMA.md](CINEMA.md) covers the earlier version, which plans a particular plot.
+A second generator chooses how each film looks, moves, sounds and is cut, and writes that up as instructions for Claude. The main one is now the film style randomizer (`style.html`), which ignores the plot and outputs JSON for a separate renderer. `roll.html` rolls both and puts them in one JSON file. [CINEMA.md](CINEMA.md) covers the earlier version, which plans a particular plot.
 
 ## 7. Files
 
@@ -211,7 +211,7 @@ The engine has no browser code, so the same files run in Node for tests and for 
 | 2. Site (**built**) | Generate, storyboard, reroll, pick the next event, export | Works on phone and desktop |
 | 3. Corpus study (**built**) | A codebook, 24,775 outlines and measured transitions | The subgenres are written, and four plots of each are coded |
 | 4. Big banks (**built**) | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
-| 5. Full grammar (**built**) | 1,728 events, 331 conversation moves, 34 structures, 64 subplots | Quality checks below pass |
+| 5. Full grammar (**built**) | 2,484 events, 100 main conflicts, 1,581 conversation moves, 80 structures | Quality checks below pass |
 | 6. Exploration tools (**built**) | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
 | 7. First movie (**animatic ready for approval**) | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |
 

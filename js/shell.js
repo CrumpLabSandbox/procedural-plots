@@ -22,7 +22,7 @@ const FORM = `
   <label>Length <select name="length"></select></label>
   <label>Ending <select name="ending"></select></label>
   <label>Twists <select name="twists"></select></label>
-  <label>Subplots <select name="subplots"></select></label>
+  <input type="hidden" name="subplots">
   <label>Cast size <select name="castSize"></select></label>
   <label>Chaos <input type="range" name="chaos" min="0" max="1" step="0.1" value="0.5">
     <span class="hint">Low follows the likeliest next event. High allows surprises.</span></label>
@@ -50,14 +50,15 @@ export const credits = () => { const p = el('p', { class: 'credits' }); p.innerH
 export const view = (label, href) => el('a', { class: 'link', href, onclick: e => { e.currentTarget.href = href + location.hash; } }, label);
 
 // The bar with its menus, and the settings, relationships and share drawers. showing() gives the plot and the scene on screen.
-export function menus({ home, tools = [], links, showing }) {
+// main is the button that stays in view, and json what Download JSON does.
+export function menus({ home, tools = [], links, showing, main = ['New plot', newPlot], json = () => download('json') }) {
   const toast = el('div', { id: 'toast', role: 'status' });
   const form = el('form', { id: 'controls', autocomplete: 'off' });
   form.innerHTML = FORM;
   const settings = drawer('settings', 'Settings', form);
   const ties = drawer('ties', 'Relationships');
   const share = drawer('share', 'Share',
-    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', () => download('json')), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
+    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', json), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
     credits());
   const showTies = () => {
     const { plot, scene } = showing();
@@ -69,7 +70,7 @@ export function menus({ home, tools = [], links, showing }) {
   const toggle = button('Menu', () => { toggle.setAttribute('aria-expanded', bar.classList.toggle('open')); }, { class: 'toggle', 'aria-expanded': 'false' });
   menu.addEventListener('click', () => { bar.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
   const bar = el('header', { class: 'bar' },
-    el('a', { class: 'home', href: home }, 'Procedural Plots'), menu, toggle, button('New plot', newPlot, { class: 'new' }));
+    el('a', { class: 'home', href: home }, 'Procedural Plots'), menu, toggle, button(...main, { class: 'new' }));
   return { bar, form, toast, share };
 }
 
@@ -87,7 +88,7 @@ export async function show({ id, mode, art }) {
   const cast = drawer('people', 'Cast');
   const main = id === 'ink';
   // The site links to the banks, and the other designs to each other.
-  const versions = main ? [view('Script', 'script.html'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), el('a', { class: 'link', href: 'banks.html' }, 'Banks'), el('a', { class: 'link', href: 'plots.html' }, '24,775 plots')] : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
+  const versions = main ? [view('Script', 'script.html'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), view('Plot + style', 'roll.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks'), el('a', { class: 'link', href: 'plots.html' }, '24,775 plots')] : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
     el('a', { href: key === 'ink' ? '../../' : `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
   // The address holds the plot, so every design can open the same one.
   if (!main) versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });

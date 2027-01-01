@@ -3,6 +3,7 @@ import { PARTS, DICE, STYLE_FILES, prepareStyle, rollStyle, styleJson, countStyl
 import { el, capital, loadBanks } from './dom.js';
 import { button, credits } from './shell.js';
 import { newSeed } from './studio.js';
+import { readStyle, writeStyle } from './stylehash.js';
 
 let prepared;
 let film;
@@ -24,22 +25,21 @@ const bar = el('header', { class: 'bar' }, el('a', { class: 'home', href: './' }
   el('div', { class: 'menu' }, link('Ink', './'), link('Script', 'script.html'), link('Banks', 'banks.html#bank=film-director')), toggle, button('Roll again', () => another(), { class: 'new' }));
 document.body.append(bar, story, toast);
 
-// The address holds the seed, the locks as die=choice, and the rerolls as r.die=times.
+// A style that came with a plot keeps the plot's address beside its own, and hands both back.
+let plot;
 function readHash() {
   const q = new URLSearchParams(location.hash.slice(1));
-  state = { seed: q.get('seed') || newSeed(), picks: {}, rolls: {} };
-  for (const [k, v] of q) {
-    if (k.startsWith('r.')) state.rolls[k.slice(2)] = Math.max(0, Math.floor(Number(v)) || 0);
-    else if (k !== 'seed') state.picks[k] = v;
-  }
+  state = readStyle(q);
+  state.seed ||= newSeed();
+  plot = q.get('plot');
 }
 
 function update() {
   film = rollStyle(prepared, state);
   const dropped = Object.keys(state.picks).filter(k => !(k in film.picks));
   state.picks = Object.fromEntries(Object.entries(state.picks).filter(([k]) => k in film.picks));
-  const q = new URLSearchParams({ seed: state.seed, ...state.picks });
-  for (const [k, n] of Object.entries(state.rolls)) if (n) q.set(`r.${k}`, n);
+  const q = writeStyle(new URLSearchParams(), state);
+  if (plot) q.set('plot', plot);
   history.replaceState(null, '', `#${q}`);
   render();
   const names = dropped.map(k => DICE.find(d => d.id === k)?.label.toLowerCase()).filter(Boolean);
@@ -57,6 +57,8 @@ function reroll(d) {
   if (!locked && !isNumber(d) && film.choices[d.id] === before) say('Only this one goes with the other choices');
 }
 const another = () => { state.seed = newSeed(); state.rolls = {}; update(); scrollTo({ top: 0 }); };
+
+const withPlot = () => `roll.html#${writeStyle(new URLSearchParams(plot ?? ''), state, 'style.')}`;
 
 const json = () => JSON.stringify(styleJson(film, location.href), null, 2);
 async function copy(text, done) {
@@ -96,7 +98,7 @@ function opening() {
     el('div', { class: 'row' },
       button('Roll again', another, { class: 'primary', id: 'again' }), button('Download JSON', download, { id: 'download' }),
       button('Copy JSON', () => copy(json(), 'JSON copied'), { id: 'copy' }), button('Copy link', () => copy(location.href, 'Link copied'), { id: 'copylink' })),
-    el('p', { class: 'hint' }, 'No plot is involved. Lock what you like and roll the rest, then give the JSON and any plot to a renderer.'),
+    el('p', { class: 'hint' }, 'No plot is involved. Lock what you like and roll the rest, then ', el('a', { href: withPlot() }, plot ? 'go back to your plot with this style' : 'add a plot to this style'), ' to get both in one file.'),
     el('p', { class: 'counts' }, el('strong', {}, `${big(counts.visual)} visual styles`), ` are possible, or ${big(counts.all)} with sound. Many would look alike. Changing only the director, the cartoon and the medium gives ${big(counts.base)}.`));
 }
 

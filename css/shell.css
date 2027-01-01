@@ -132,6 +132,9 @@ marker path { fill: var(--c); }
   .events { font-size: 1.1rem; }
   .logline { font-size: 1.12rem; }
 }
+/* The main page has the most links, so they sit closer together before they fold into the Menu button. */
+@media (min-width: 761px) and (max-width: 75rem) { .bar .menu, .bar { gap: 0; } .bar .menu .link, .bar .menu button { padding-inline: 0.45rem; font-size: 0.9rem; } }
+@media (min-width: 950px) { .bar .link, .bar button, .bar .home { white-space: nowrap; } }
 @media (max-width: 760px) { .track .back, .track .next { display: none; } .step .track .back, .step .track .next { display: block; } .step .count { min-width: 4rem; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition-duration: 0.01s !important; transition-delay: 0s !important; animation: none !important; } }
 @media print {
