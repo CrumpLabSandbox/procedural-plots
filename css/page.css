@@ -1,0 +1,15 @@
+/* The look of the whole site: typed white sheets on a grey desk, in one typeface. */
+:root {
+  --ground: #e4e6e8; --ink: #1b1c1e; --soft: #55595e; --line: #1b1c1e40; --accent: #1b1c1e; --on-accent: #fff; --panel: #fff; --twist: #a3182b;
+  --trusts: #1f6fb0; --loves: #b8327c; --resents: #b8452a; --owes: #8a6a10; --suspects: #6a52b8;
+  --display: "Courier Prime", "Courier New", Courier, monospace; --text: var(--display);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.4 var(--text); }
+a { color: inherit; }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 700; line-height: 1.25; letter-spacing: 0; }
+.sheet { background: var(--panel); min-width: 0; }
+.bar.open .menu { border: 1px solid var(--ink); }
+@media (min-width: 761px) { .bar.open .menu { border: 0; } }

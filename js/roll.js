@@ -3,7 +3,7 @@ import { PARTS, STYLE_FILES, prepareStyle, rollStyle, contrast, nameOf } from '.
 import { bothJson } from './engine/both.js';
 import { readStyle, writeStyle } from './stylehash.js';
 import { el, capital, loadBanks } from './dom.js';
-import { menus, button, credits, view } from './shell.js';
+import { menus, button, credits, view, pages } from './shell.js';
 import { start, newPlot, newSeed, copyLink, endingLabel, save, say } from './studio.js';
 
 let prepared;
@@ -76,7 +76,7 @@ function draw(next) {
       el('div', { class: 'heading' }, el('h2', {}, 'Plot'), button('Roll only the plot', newPlot, { id: 'plot' })),
       facts([['Genre', `${plot.genre.subgenre} (${plot.genre.label})`], ['World', `${capital(plot.world.label)}, in ${plot.world.setting}`], ['Main conflict', plot.conflict.label], ['Structure', plot.structure.label],
         ['Theme', capital(plot.theme)], ['Tone', capital(plot.tone)], ['Told by', capital(plot.narrator)], ['Cast', plot.cast.map(c => `${c.first} ${c.last}`).join(', ')], ['Length', `${plot.scenes.length} scenes`], ['Ending', endingLabel(plot.ending)]]),
-      el('div', { class: 'row' }, view('Read or change the plot', './'), view('Read it as a script', 'script.html'))),
+      el('div', { class: 'row' }, view('Read or change the plot', './'))),
     el('section', { class: 'part' },
       el('div', { class: 'heading' }, el('h2', {}, 'Film style'), button('Roll only the style', rollLook, { id: 'look' })),
       facts([...PARTS[0].dice.filter(d => choices[d.id]).map(d => [d.label, choices[d.id].label]),
@@ -89,7 +89,7 @@ function draw(next) {
 
 const { bar, form, toast } = menus({
   home: './', showing: () => ({ plot, scene: 1 }), main: ['Roll both', rollBoth], json: download,
-  links: [view('Ink', './'), view('Script', 'script.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')],
+  links: pages('roll.html'),
 });
 document.body.append(bar, story, toast);
 

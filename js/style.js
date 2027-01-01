@@ -1,7 +1,7 @@
 // The film style page: rolls a visual style, lets you lock or change any part of it, and writes it out as JSON.
 import { PARTS, DICE, STYLE_FILES, prepareStyle, rollStyle, styleJson, countStyles, contrast, nameOf } from './engine/style.js';
 import { el, capital, loadBanks } from './dom.js';
-import { button, credits } from './shell.js';
+import { button, credits, pages } from './shell.js';
 import { newSeed } from './studio.js';
 import { readStyle, writeStyle } from './stylehash.js';
 
@@ -19,10 +19,9 @@ function say(message) {
   timer = setTimeout(() => { toast.textContent = ''; }, 2500);
 }
 
-const link = (label, href) => el('a', { class: 'link', href }, label);
 const toggle = button('Menu', () => { toggle.setAttribute('aria-expanded', bar.classList.toggle('open')); }, { class: 'toggle', 'aria-expanded': 'false' });
 const bar = el('header', { class: 'bar' }, el('a', { class: 'home', href: './' }, 'Procedural Plots'),
-  el('div', { class: 'menu' }, link('Ink', './'), link('Script', 'script.html'), link('Banks', 'banks.html#bank=film-director')), toggle, button('Roll again', () => another(), { class: 'new' }));
+  el('div', { class: 'menu' }, pages('style.html', [])), toggle, button('Roll again', () => another(), { class: 'new' }));
 document.body.append(bar, story, toast);
 
 // A style that came with a plot keeps the plot's address beside its own, and hands both back.

@@ -7,7 +7,7 @@ import { relationshipMap } from './map.js';
 import { castCard, sceneText, sceneTools } from './parts.js';
 import { start, newPlot, copyLink, download, endingLabel } from './studio.js';
 
-export const DESIGNS = [['ascent', 'Ascent'], ['threads', 'Threads'], ['ink', 'Ink'], ['theatre', 'Paper Theatre'], ['titles', 'Title Sequence']];
+export const DESIGNS = [['ascent', 'Ascent'], ['threads', 'Threads'], ['theatre', 'Paper Theatre'], ['titles', 'Title Sequence']];
 export const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const narrow = () => innerWidth < 760;
 // Where the words go below the picture instead of beside it, as in shell.css.
@@ -49,6 +49,12 @@ export const credits = () => { const p = el('p', { class: 'credits' }); p.innerH
 // A link to another view of the same plot. The address holds the plot.
 export const view = (label, href) => el('a', { class: 'link', href, onclick: e => { e.currentTarget.href = href + location.hash; } }, label);
 
+const PAGES = [['./', 'Plot'], ['roll.html', 'Plot + style'], ['style.html', 'Film style'], ['banks.html', 'Banks'], ['plots.html', '24,775 plots']];
+
+// Links to the other pages. The pages that show a plot hand it on in the address.
+export const pages = (here, carry = ['./', 'roll.html']) => PAGES.filter(([href]) => href !== here).map(([href, label]) =>
+  (carry.includes(href) ? view(label, href) : el('a', { class: 'link', href }, label)));
+
 // The bar with its menus, and the settings, relationships and share drawers. showing() gives the plot and the scene on screen.
 // main is the button that stays in view, and json what Download JSON does.
 export function menus({ home, tools = [], links, showing, main = ['New plot', newPlot], json = () => download('json') }) {
@@ -86,15 +92,13 @@ export async function show({ id, mode, art }) {
 
   const story = el('main', { id: 'story' }, el('p', { class: 'loading' }, 'Loading…'));
   const cast = drawer('people', 'Cast');
-  const main = id === 'ink';
-  // The site links to the banks, and the other designs to each other.
-  const versions = main ? [view('Script', 'script.html'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), view('Plot + style', 'roll.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks'), el('a', { class: 'link', href: 'plots.html' }, '24,775 plots')] : el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
-    el('a', { href: key === 'ink' ? '../../' : `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
-  // The address holds the plot, so every design can open the same one.
-  if (!main) versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });
+  // Each design opens the same plot, because the address holds it.
+  const versions = el('nav', { class: 'versions', 'aria-label': 'Designs' }, DESIGNS.map(([key, label], i) =>
+    el('a', { href: `../${key}/`, title: label, 'aria-label': `Design ${i + 1}, ${label}`, ...(key === id && { 'aria-current': 'page' }) }, String(i + 1))));
+  versions.addEventListener('click', e => { if (e.target.href) e.target.href = e.target.href.split('#')[0] + location.hash; });
 
   const { bar, form, toast, share } = menus({
-    home: main ? './' : '../', tools: [button('Cast', cast.show)], links: versions, showing: () => ({ plot, scene: Math.round(place) }),
+    home: '../', tools: [button('Cast', cast.show)], links: versions, showing: () => ({ plot, scene: Math.round(place) }),
   });
 
   const count = el('output', { class: 'count' });

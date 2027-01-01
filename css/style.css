@@ -1,10 +1,10 @@
-/* The film style page. It shares the film page's dark room, and the opening card is set in the colours that were rolled. */
-.card { background: var(--paper); color: var(--type); display: grid; }
-.card .words { padding: clamp(1.25rem, 4vw, 3rem); display: grid; gap: 1.25rem; }
+/* The film style page. The opening card is a title page, set in the colours that were rolled. */
+.card { background: var(--paper); color: var(--type); display: grid; text-align: center; }
+.card .words { padding: clamp(1.25rem, 4vw, 3rem); display: grid; gap: 1.5rem; justify-items: center; }
 .card h1 { font-size: 1.15rem; }
-.card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.2em; font-size: clamp(1.6rem, 5vw, 3.9rem); line-height: 1.04; font-weight: 750; font-stretch: 118%; text-wrap: balance; }
+.card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.2em; font-size: clamp(1.3rem, 3vw, 2.1rem); line-height: 1.2; font-weight: 700; text-wrap: balance; }
 .card li, .card p { min-width: 0; overflow-wrap: break-word; }
-.card p { font-size: 1.15rem; margin: 0; }
+.card p { font-size: 1rem; margin: 0; max-width: 40rem; }
 .card .strip { height: clamp(1.5rem, 6vw, 4rem); }
 .opening > .row, .opening > p { margin: 0; }
 .counts { color: var(--soft); max-width: 46rem; }
@@ -14,11 +14,11 @@
 .choice h3.none { color: var(--soft); }
 .choice select { width: 100%; min-height: 2.75rem; padding: 0.3rem 0.6rem; font: inherit; font-size: 0.95rem; color: var(--ink); background: var(--ground); border: 1px solid var(--line); margin-top: 0.3rem; }
 .choice input { width: 100%; height: 2.75rem; margin: 0; accent-color: var(--ink); }
-#influences .choice h3 { font-size: 1.5rem; }
+#influences .choice h3 { font-size: 1.2rem; }
 .json { max-height: 32rem; overflow: auto; background: var(--panel); padding: 1rem; font-size: 0.85rem; line-height: 1.45; margin: 1rem 0 0; }
 @media (max-width: 760px) { .opening .row button { flex: 1 1 9rem; } }
 /* The page that rolls a plot and a style together. */
-.card h1.title { font-size: clamp(1.9rem, 6vw, 4.4rem); line-height: 1.04; font-weight: 750; font-stretch: 118%; text-wrap: balance; overflow-wrap: break-word; }
+.card h1.title { font-size: clamp(1.4rem, 3.4vw, 2.1rem); text-transform: uppercase; text-wrap: balance; overflow-wrap: break-word; }
 .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.1rem 2rem; margin: 0 0 1.5rem; }
 .facts dt { color: var(--soft); font-size: 0.9rem; }
 .facts dd { margin: 0; color: var(--ink); }

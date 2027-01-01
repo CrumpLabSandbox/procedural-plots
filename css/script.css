@@ -1,16 +1,9 @@
-/* A typed script: white sheets, one typeface, and the margins that scripts use. */
-:root {
-  --ground: #e4e6e8; --ink: #1b1c1e; --soft: #55595e; --line: #1b1c1e40; --accent: #1b1c1e; --on-accent: #fff; --panel: #fff; --twist: #a3182b;
-  --trusts: #1f6fb0; --loves: #b8327c; --resents: #b8452a; --owes: #8a6a10; --suspects: #6a52b8;
-  --display: "Courier Prime", "Courier New", Courier, monospace; --text: var(--display);
-  color-scheme: light;
-}
-body { font-size: 16px; line-height: 1.25; }
-h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; }
+/* A plot laid out as a script, with the margins that scripts use. */
+body { line-height: 1.25; }
 .bar { position: sticky; top: 0; background: var(--ground); }
 #story { width: min(51rem, 100%); margin: 0 auto; display: grid; gap: 1.5rem; padding-bottom: 3rem; }
 #story .credits { padding-inline: 1rem; margin: 0; }
-.sheet { background: var(--panel); padding: 6rem 6rem 6rem 9rem; min-width: 0; }
+.sheet { padding: 6rem 6rem 6rem 9rem; }
 .title { display: grid; align-content: center; justify-items: center; gap: 2rem; min-height: min(40rem, 80svh); text-align: center; padding-inline: 6rem; }
 .title h1 { font-size: 1.5rem; text-transform: uppercase; }
 .title p { max-width: 36rem; }

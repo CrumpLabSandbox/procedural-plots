@@ -1,21 +1,14 @@
-/* The film page: a dark grading room, so that the film's own palette is the only strong colour. */
-:root {
-  --ground: #17191c; --ink: #eceef0; --soft: #a9b0b8; --line: #ffffff2e; --accent: #eceef0; --on-accent: #17191c; --panel: #212428; --twist: #ffb08a;
-  --trusts: #79b8ee; --loves: #f08cc0; --resents: #f0917d; --owes: #d9b65a; --suspects: #b9a5f2;
-  --display: Archivo, "Helvetica Neue", sans-serif; --text: var(--display);
-}
-body { font-size: 17px; line-height: 1.5; }
-h1, h2, h3, h4 { font-weight: 700; font-stretch: 112%; }
+/* The film pages. On grey and white paper, the palette that was rolled is the only strong colour. */
 .bar { position: sticky; background: var(--ground); }
-#story { width: min(76rem, 100%); margin: 0 auto; padding: 0 max(1.5rem, env(safe-area-inset-right)) 4rem max(1.5rem, env(safe-area-inset-left)); display: grid; grid-template-columns: minmax(0, 1fr); gap: 4.5rem; }
-#story section { padding: 0; min-width: 0; }
-section > h2, .heading h2 { font-size: 1.9rem; }
-h3 { font-size: 1.15rem; line-height: 1.25; }
+#story { width: min(70rem, 100%); margin: 0 auto; padding: 0 max(1.5rem, env(safe-area-inset-right)) 4rem max(1.5rem, env(safe-area-inset-left)); display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+#story > section { background: var(--panel); padding: 3rem; min-width: 0; }
+section > h2, .heading h2 { font-size: 1.15rem; text-transform: uppercase; }
+h3 { font-size: 1.05rem; }
 .meta, .role, .hint { font-size: 0.92rem; }
 
-.opening { display: grid; gap: 1.5rem; padding-top: 1rem !important; }
+.opening { display: grid; gap: 1.5rem; }
 .frame { width: min(100%, calc(62svh * var(--w))); margin: 0 auto; display: grid; grid-template-rows: 1fr auto; overflow: hidden; container-type: inline-size; }
-.opening .frame h1 { align-self: center; justify-self: center; text-align: center; padding: 1rem; font-size: clamp(1.5rem, 8.5cqw, 5.5rem); font-stretch: 125%; }
+.opening .frame h1 { align-self: center; justify-self: center; text-align: center; text-transform: uppercase; padding: 1rem; font-size: clamp(1.5rem, 8.5cqw, 5.5rem); }
 .strip { display: flex; height: 1.4rem; }
 .frame .strip { height: clamp(1.2rem, 9cqw, 4.5rem); }
 .strip span { flex: 1; }
@@ -60,7 +53,8 @@ h3 { font-size: 1.15rem; line-height: 1.25; }
 .time { color: var(--soft); font-variant-numeric: tabular-nums; }
 
 @media (max-width: 760px) {
-  #story { padding-inline: 1rem; gap: 3.5rem; }
+  #story { padding-inline: 1rem; gap: 1rem; }
+  #story > section { padding: 1.5rem 1rem; }
   .filmed { grid-template: none / minmax(0, 1fr); }
   .filmed .shots { grid-column: 1; grid-row: auto; margin-top: 0.5rem; }
   .shots li { grid-template-columns: 3.4rem 1fr; }

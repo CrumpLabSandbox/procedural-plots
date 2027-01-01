@@ -7,7 +7,8 @@
 <meta name="description" content="Events, endings, twists, themes and objects in 24,775 invented plots.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/page.css">
 <link rel="stylesheet" href="css/banks.css">
 <link rel="stylesheet" href="css/corpus.css">
 <script type="module" src="js/findings.js"></script>
@@ -15,13 +16,20 @@
 <body>
 <header class="site">
   <a class="home" href="./">Procedural Plots</a>
-  <nav aria-label="The corpus">
-    <a href="plots.html">Read the plots</a>
-    <a href="findings.html" aria-current="page">Findings</a>
-    <a href="words.html">Words</a>
+  <nav aria-label="Site">
+    <a href="./">Plot</a>
+    <a href="roll.html">Plot + style</a>
+    <a href="style.html">Film style</a>
+    <a href="banks.html">Banks</a>
+    <a href="plots.html" aria-current="true">24,775 plots</a>
   </nav>
 </header>
-<main id="findings"><p>Loading…</p></main>
+<nav class="within" aria-label="The 24,775 plots">
+  <a href="plots.html">Read the plots</a>
+  <a href="findings.html" aria-current="page">Findings</a>
+  <a href="words.html">Words</a>
+</nav>
+<main class="sheet" id="findings"><p>Loading…</p></main>
 <footer>
   <p>These plots were written by an AI model, Claude, to train the <a href="./">plot generator</a>. They are fiction, and the patterns in them are the model’s habits, not those of published stories. <a href="https://github.com/CrumpLabSandbox/procedural-plots/tree/main/corpus">Data and code</a>.</p>
 </footer>

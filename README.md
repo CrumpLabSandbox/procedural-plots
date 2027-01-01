@@ -1,10 +1,10 @@
 # procedural-plots
 
-A procedural plot generator. It samples from banks of genres, characters, places and events under a grammar that decides what can happen next, and gives you a storyboard with a cast, scenes, conversations and planted twists.
+A procedural plot generator. It samples from banks of genres, characters, places and events under a grammar that decides what can happen next, and gives you a movie script with a cast, scenes, conversations and planted twists.
 
 **Try it:** https://crumplabsandbox.github.io/procedural-plots/
 
-Set what you care about and leave the rest random. You can reroll one character or everything from one scene on, choose a different next event, share a plot by link, read it as [a film script](https://crumplabsandbox.github.io/procedural-plots/script.html), and download it as JSON or Markdown.
+Set what you care about and leave the rest random. You can reroll one character or everything from one scene on, choose a different next event, share a plot by link, print it, and download it as JSON or Markdown.
 
 The banks hold 40 genres, 1,000 subgenres, 218 worlds, 112,000 names, 4,300 jobs, 2,019 objects, 100 main conflicts, 80 story structures, 2,484 events and 1,581 conversation moves, and about 1,000 entries for each thing a character has, from wants and fears to old wounds and ways of speaking. You can [browse them all](https://crumplabsandbox.github.io/procedural-plots/banks.html). The generator learned what tends to follow what from 24,775 plots written for it. You can [read and search them](https://crumplabsandbox.github.io/procedural-plots/plots.html), see [what they have in common](https://crumplabsandbox.github.io/procedural-plots/findings.html), and [sort every word by how often it is used](https://crumplabsandbox.github.io/procedural-plots/words.html). [PLAN.md](PLAN.md) covers what comes next, including turning a plot into a short movie.
 
@@ -26,8 +26,8 @@ node tests/print.js myseed 3 long  # print three long plots
 
 - `data/`: the banks. Add an entry to a list and the generator uses it.
 - `js/engine/`: the generators. They have no browser code, so they also run in Node. `style.js` rolls a film style, from the banks in `data/style/` and `data/cinema/`. `film.js` decides how a plot is filmed, from the banks in `data/cinema/`, and `brief.js` writes the brief.
-- `index.html`, `js/ink.js`, `css/ink.css`: the site, which tells each plot as ink in water.
-- `script.html`, `js/script.js`, `css/script.css`: the same plot laid out as a film script.
+- `index.html`, `js/script.js`, `css/script.css`: the main page, which lays each plot out as a film script. `script.html` sends old links there.
+- `css/page.css`: the look of every page, with its colours and type.
 - `style.html`, `js/style.js`, `css/style.css`: the film style randomizer.
 - `roll.html`, `js/roll.js`: rolls a plot and a film style together. `js/engine/both.js` joins them into one JSON file, with `plot` and `style` inside it.
 - `film.html`, `js/film.js`, `css/film.css`: how the plot would be filmed, and its brief.
@@ -36,4 +36,4 @@ node tests/print.js myseed 3 long  # print three long plots
 - `banks.html`, `js/banks.js`, `css/banks.css`: the bank browser.
 - `plots.html`, `findings.html`, `words.html`, `js/corpus.js`, `css/corpus.css`: the plots in `corpus/`, and the study of them.
 - `corpus/`: the plots and their codes. `words.py` counts the words (on a Mac) and builds the search index, and `themes.js` counts the themes. `fit.js` then works out which themes, events and objects suit each other and each genre, for the generator.
-- `designs/`: four other designs for the site, with a page to compare them.
+- `designs/`: four older designs, with a page to compare them. The site doesn't link to them.

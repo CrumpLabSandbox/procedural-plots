@@ -2,7 +2,7 @@
 import { headings as slugs } from './engine/film.js';
 import { el, capital, loadBanks } from './dom.js';
 import { castCard, sceneTools } from './parts.js';
-import { menus, credits, view, still } from './shell.js';
+import { menus, credits, pages, still } from './shell.js';
 import { start, endingLabel } from './studio.js';
 
 let plot;
@@ -15,7 +15,7 @@ const onScreen = () => headings().filter(s => s.getBoundingClientRect().top < in
 
 const { bar, form, toast } = menus({
   home: './', showing: () => ({ plot, scene: onScreen() }),
-  links: [view('Ink', './'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), view('Plot + style', 'roll.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')],
+  links: pages('./'),
 });
 document.body.append(bar, list, story, toast);
 

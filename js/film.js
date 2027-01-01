@@ -2,7 +2,7 @@
 import { generateFilm, prepareFilm, CHOICES, FILM_DEFAULTS, FILM_FILES } from './engine/film.js';
 import { writeBrief, describeShot, pixels } from './engine/brief.js';
 import { el, capital, loadBanks } from './dom.js';
-import { menus, credits, view, button } from './shell.js';
+import { menus, credits, pages, button } from './shell.js';
 import { start, newSeed, save, say } from './studio.js';
 
 let bank;
@@ -13,7 +13,7 @@ const story = el('main', { id: 'story' }, el('p', { class: 'loading' }, 'Loading
 
 const { bar, form, toast } = menus({
   home: './', showing: () => ({ plot, scene: 1 }),
-  links: [view('Ink', './'), view('Script', 'script.html'), el('a', { class: 'link', href: 'banks.html#bank=film-medium' }, 'Banks')],
+  links: pages('film.html'),
 });
 document.body.append(bar, story, toast);
 

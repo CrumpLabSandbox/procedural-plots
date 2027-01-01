@@ -158,7 +158,7 @@ A convincing live-action look needs an outside video service, which means an acc
 
 ## 6. On the site
 
-- A **Film** page next to Ink, Script and Banks. The approach is laid out like the script: the brief at the top, then each scene with its shots.
+- A **Film** page next to the script and Banks. The approach is laid out like the script: the brief at the top, then each scene with its shots.
 - A palette strip, picture shape and sample frame, so you can judge a look without reading everything. The gallery clips supply the samples.
 - Lock, reroll and alternatives for each choice.
 - Controls for realism, how far to stray from convention, and rare choices.
