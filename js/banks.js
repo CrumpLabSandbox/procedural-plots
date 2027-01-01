@@ -33,7 +33,7 @@ function buildBanks(raw) {
   }).map(([k, label]) => ({ id: k, label, items: () => (k === 'traits' ? list(raw.people.traits.map(t => t.join(' / '))) : list(raw.people[k])) }));
   const things = Object.entries({
     objects: 'Objects', themes: 'Themes', tones: 'Tones', narrators: 'Narrators', weathers: 'Weather', sounds: 'Sounds', secrets: 'Secrets',
-  }).map(([k, label]) => ({ id: k, label, items: () => list(raw.things[k]) }));
+  }).map(([k, label]) => ({ id: k, label, items: () => list([...raw.things[k], ...(k === 'objects' ? raw.things.moreObjects : [])]) }));
 
   const genreName = Object.fromEntries(raw.genres.genres.map(g => [g.id, g.label]));
   const events = BANK_FILES.filter(f => f.startsWith('events/')).flatMap(f => raw[f]);

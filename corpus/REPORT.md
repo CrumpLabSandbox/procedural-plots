@@ -69,6 +69,7 @@ Parts of speech were tagged by software, which makes some mistakes. Nouns in 20 
 ## How the generator uses it
 
 - `data/weights.json` holds what follows what, and `data/rarity.json` holds how rare each kind of event is. The generator uses the first beside its hand-set weights, and the second for the rare-events control.
+- `data/fit.json` holds how common each theme is in each genre, which events each theme's plots have more often, and which objects each genre mentions more often. The generator leans on all three, so a romance is more often about love and a love story more often has a declaration, but none of it is a rule.
 - 480 rare events, 12 for each genre, were developed from the corpus into `data/events/odd-1.json` and `odd-2.json`. With the older ones, the bank has 650 odd events.
 - At the default setting, about half of plots contain an odd event. With the control at its highest, all of them do, with six on average.
 

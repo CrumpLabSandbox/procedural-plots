@@ -91,6 +91,7 @@ const ODD = 0.05;
 const GENRE = 7;
 const CORPUS_POWER = 0.5;
 const CORPUS_LIMIT = 2;
+const THEME_POWER = 1.2;
 const SYMMETRIC = ['romance', 'rift'];
 
 // Rules that protect the main conflict until the climax settles it.
@@ -129,10 +130,13 @@ const corpusFit = (kind, rows) => {
   return Math.min(CORPUS_LIMIT, Math.max(1 / CORPUS_LIMIT, lift));
 };
 
+// The theme favours its own kinds of event. A theme that joins two takes the average of their pulls.
+const themeFit = (kind, rows) => (rows?.length ? rows.reduce((product, row) => product * (row[kind] ?? 1), 1) ** (THEME_POWER / rows.length) : 1);
+
 export const candidateKey = (event, binding) =>
   `${event.id}|${event.vars.map(v => `${v}=${binding[v]}`).join(',')}`;
 
-// ctx: phase, last family, used counts, families (their weights), chaos (0 to 1), rare (0 to 1), corpus (rows of weights), target tension, filter
+// ctx: phase, last family, used counts, families (their weights), chaos (0 to 1), rare (0 to 1), corpus (rows of weights), theme (rows of weights), target tension, filter
 export function candidates(events, state, story, ctx) {
   const out = [];
   for (const event of possible(events, state)) {
@@ -157,7 +161,7 @@ export function candidates(events, state, story, ctx) {
     const closing = event.closes.length ? { setup: 0.4, rising: 0.9, crisis: 1.8 }[ctx.phase] ?? 1 : 1;
     const novelty = 0.12 ** used;
     const outcome = event.outcome ? ctx.endings[event.outcome] ?? 1 : 1;
-    const raw = genre * transition * tension * (event.conflict ? 7 : 1) * closing * novelty * outcome * corpusFit(event.kind, ctx.corpus) * (event.odd ? ODD : 1) * (event.genres ? GENRE : 1);
+    const raw = genre * transition * tension * (event.conflict ? 7 : 1) * closing * novelty * outcome * corpusFit(event.kind, ctx.corpus) * themeFit(event.kind, ctx.theme) * (event.odd ? ODD : 1) * (event.genres ? GENRE : 1);
     // Events that are uncommon in the corpus gain weight as rare goes up. At 0 nothing changes.
     const boost = RARE_BOOST ** (ctx.rare * (event.rarity ?? 0));
     const weight = Math.max(raw, 1e-9) ** (1.6 - 1.3 * ctx.chaos) * boost;

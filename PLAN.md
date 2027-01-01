@@ -158,6 +158,7 @@ The full round has run, on 991 of the subgenres. It is there for the **rare even
 |---|---|
 | Plot-point categories | New events in `data/events/` |
 | What follows what, counted | Weights in `data/weights.json`, used beside the hand-set ones |
+| Themes and words, counted | `data/fit.json`, which leans themes and objects towards the genre, and events towards the theme |
 | What must already be true | Event preconditions |
 | How often each category occurs in each genre | Genre weights |
 | How rare each event is over the whole corpus | A `rarity` value on each event, used by the rare-events control |

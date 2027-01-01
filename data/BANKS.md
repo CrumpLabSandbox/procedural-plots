@@ -40,8 +40,8 @@ An array of worlds, one per line. A world is a time and kind of place that sever
 
 ## `things.json`
 
-- `objects`: starts with "a" or "an" and reads well after "the" once that is removed: "a ledger with a missing page". Small enough to hand over, steal or hide.
-- `themes`: completes "a story about ___". `tones`: one adjective.
+- `objects`: starts with "a" or "an" and reads well after "the" once that is removed: "a ledger with a missing page". Small enough to hand over, steal or hide. `moreObjects` is the same, added later and kept apart so that links made before version 9 still give the same plots. Run `node corpus/fit.js` after changing either list.
+- `themes`: completes "a story about ___". Each also needs a line in `themes.json`, giving the one or two corpus themes (`corpus/THEMES.md`) it belongs to, or none. `tones`: one adjective.
 - `narrators`: completes "told by ___": "a neighbour who saw half of it".
 - `weathers`: completes "___.", a short sentence for a scene: "Fog has come up off the river".
 - `sounds`: completes "Somewhere, ___": "a generator coughs and stops".

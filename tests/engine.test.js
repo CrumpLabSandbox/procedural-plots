@@ -22,7 +22,16 @@ test('every plot settles its main conflict and closes its threads', () => each(p
 test('nobody acts after dying or leaving for good', () => each(p => {
   p.scenes.forEach((s, i) => {
     const before = p.scenes[i - 1]?.status ?? [];
-    for (const id of s.present) for (const u of ['dead', 'gone']) assert.ok(!before.includes(`${u}(${id})`), `${id} is ${u} in scene ${i}`);
+    // A twist can reveal that someone is not dead after all. From then on they can act, even in the same scene.
+    const lost = new Set(before.filter(f => /^(dead|gone)\(/.test(f)));
+    for (const e of s.events) {
+      const event = bank.events.find(x => x.id === e.id);
+      for (const [v, id] of Object.entries(e.binding)) for (const u of ['dead', 'gone']) {
+        assert.ok(!lost.has(`${u}(${id})`) || !event || event.exempt[v], `${id} is ${u} in scene ${i}`);
+      }
+      for (const x of event?.effects ?? []) if (x.neg) lost.delete(`${x.name}(${e.binding[x.args[0]]})`);
+    }
+    for (const id of s.present) for (const u of ['dead', 'gone']) assert.ok(!lost.has(`${u}(${id})`), `${id} is ${u} in scene ${i}`);
   });
 }));
 
@@ -160,3 +169,27 @@ test('subplots run to their end with the same people', () => each(p => {
     for (const e of own) assert.deepEqual(Object.values(e.binding), a.characters);
   }
 }));
+
+test('every theme is joined to themes the corpus measured', () => {
+  assert.deepEqual(Object.keys(bank.themes).sort(), [...bank.things.themes].sort());
+  for (const ids of Object.values(bank.themes)) for (const id of ids) assert.ok(bank.fit.events[id], id);
+  for (const g of bank.genres) assert.ok(bank.fit.themes[g.id] && bank.fit.words[g.id], g.id);
+});
+
+test('themes suit the genre and steer the events', () => {
+  const kind = Object.fromEntries(bank.events.map(e => [e.id, e.kind]));
+  const make = (classic, genre) => Array.from({ length: 80 }, (_, i) => generate(bank, { seed: `th${i}`, genre, length: 'short', classic }));
+  const now = make(false, 'romance');
+  assert.ok(now.filter(p => p.about.includes('love')).length > 20);
+  const betrayals = list => list.filter(p => p.scenes.some(s => s.events.some(e => kind[e.id] === 'betray'))).length;
+  assert.ok(betrayals(make(false, 'spy')) > betrayals(make(true, 'spy')));
+});
+
+test('objects suit the genre, and odd ones still turn up', () => {
+  const fits = (classic, genre) => Array.from({ length: 60 }, (_, i) => generate(bank, { seed: `ob${i}`, genre, length: 'short', classic })).flatMap(p => p.objects)
+    .filter(o => o.text.toLowerCase().match(/[a-z]+/g).some(w => bank.fit.words[genre][w] > 1.35)).length / 180;
+  for (const genre of ['gothic', 'western', 'war']) {
+    assert.ok(fits(false, genre) > 1.5 * fits(true, genre), genre);
+    assert.ok(fits(false, genre) < 0.95, genre);
+  }
+});

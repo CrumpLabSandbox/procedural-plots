@@ -1,5 +1,5 @@
 // The generator behind every page: settings, the address, rerolls and downloads. A page supplies its form and how to draw a plot.
-import { generate, prepare, BANK_FILES } from './engine/generate.js';
+import { generate, prepare, BANK_FILES, VERSION } from './engine/generate.js';
 import { toMarkdown } from './engine/export.js';
 import { el, capital, loadBanks } from './dom.js';
 
@@ -13,6 +13,8 @@ let bank;
 let plot;
 let rerolls = {};
 let picks = {};
+// A link made before version 9 says no version, and reopens the plot it had then.
+let classic = false;
 
 // namedItem, because form.elements.length is the number of fields.
 const field = name => form.elements.namedItem(name);
@@ -56,7 +58,7 @@ function setupControls() {
 }
 
 function options() {
-  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks };
+  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks, classic };
   for (const f of FIELDS) {
     const v = field(f).value;
     if (v !== '') o[f] = ['twists', 'subplots', 'castSize'].includes(f) ? Number(v) : v;
@@ -66,7 +68,7 @@ function options() {
 
 // The address holds every setting, so a copied link reopens the same plot.
 function writeHash() {
-  const q = new URLSearchParams({ seed: field('seed').value });
+  const q = new URLSearchParams({ ...(!classic && { v: VERSION }), seed: field('seed').value });
   for (const f of FIELDS) if (field(f).value !== '') q.set(f, field(f).value);
   q.set('chaos', field('chaos').value);
   q.set('rare', field('rare').value);
@@ -80,6 +82,7 @@ function writeHash() {
 function readHash() {
   const q = new URLSearchParams(location.hash.slice(1));
   if (!q.get('seed')) return false;
+  classic = !q.has('v');
   const set = (f, fallback) => {
     const select = field(f);
     const v = q.get(f) ?? fallback;
@@ -153,6 +156,7 @@ export function save(text, ext, type) {
 }
 
 function fresh() {
+  classic = false;
   rerolls = {};
   picks = {};
 }

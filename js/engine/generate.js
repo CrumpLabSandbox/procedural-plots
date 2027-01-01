@@ -4,11 +4,11 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, compileMoves, compileArcs, possible, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 8;
+export const VERSION = 9;
 
 const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life', 'odd-1', 'odd-2'].map(f => `events/${f}`);
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'origins', ...WORLD_FILES];
+export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', ...WORLD_FILES];
 
 const SEA = /\b(sea|tide|pier|harbour|gulls)\b/i;
 const SHORE = /\b(sea|seaside|island|harbour|port|pier|quay|dock|docks|beach|coast|coastal|shore|ship|ferry|lighthouse|fishing|tide|tidal|jetty)\b/i;
@@ -19,11 +19,37 @@ export function prepare(raw) {
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
   for (const [id, year] of Object.entries(raw.eras.worlds)) worlds[id].year = year;
   const events = EVENT_FILES.flatMap(f => raw[f]).map(e => ({ ...e, rarity: e.odd ? 1 : raw.rarity[e.code] }));
-  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
+  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, themes: raw.themes, fit: raw.fit, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
+}
+
+// Above 1, a genre keeps more closely to its usual themes and objects. Odd ones stay possible.
+const THEME_FOCUS = 1.4;
+const OBJECT_POWER = 2;
+const OBJECT_LIMIT = 9;
+
+// A theme belongs to one or two of the corpus's themes, or to none. Those that share one divide its weight.
+function themeWeight(bank, genre, theme) {
+  const sharing = (bank.sharing ??= Object.values(bank.themes).flat().reduce((n, t) => ({ ...n, [t]: (n[t] ?? 0) + 1 }), {}));
+  const ids = bank.themes[theme];
+  return ids.length ? ids.reduce((sum, t) => sum + bank.fit.themes[genre][t] ** THEME_FOCUS / sharing[t], 0) / ids.length : 0.0002;
+}
+
+// How well an object suits a genre, from how often the genre's plots use the words in its name.
+const objectWeight = (bank, genre) => text => {
+  const lifts = (text.toLowerCase().match(/[a-z]+/g) ?? []).map(w => bank.fit.words[genre][w]).filter(Boolean);
+  return lifts.length ? Math.min(OBJECT_LIMIT, Math.exp(lifts.reduce((sum, x) => sum + Math.log(x), 0) / lifts.length) ** OBJECT_POWER) : 1;
+};
+
+function sampleWeighted(rng, list, n, weight) {
+  const pool = [...list];
+  const out = [];
+  while (out.length < n && pool.length) out.push(...pool.splice(pool.indexOf(rng.weighted(pool, weight)), 1));
+  return out;
 }
 
 // options: seed, genre, subgenre, world, conflict, structure, length, ending, twists, subplots, castSize, chaos, rare,
 //   rerolls: { c2: 1, s5: 3 }, picks: { 5: candidateKey }. Anything left out is random.
+// classic: true gives the plots of version 8, where the theme and objects took no notice of the genre. Old links use it.
 export function generate(bank, options = {}) {
   const seed = String(options.seed ?? 'plot');
   const rerolls = options.rerolls ?? {};
@@ -56,7 +82,10 @@ export function generate(bank, options = {}) {
   const lengthId = bank.lengths[options.length] ? options.length : 'standard';
   const length = bank.lengths[lengthId];
   const twistCount = options.twists ?? length.twists;
-  const theme = stream('theme').pick(bank.things.themes);
+  // A genre leans towards the themes its plots had in the corpus, and the theme then leans towards its own events.
+  const theme = options.classic ? stream('theme').pick(bank.things.themes)
+    : stream('theme').weighted(bank.things.themes, t => themeWeight(bank, genre.id, t));
+  const about = options.classic ? [] : bank.themes[theme];
   const tone = stream('tone').pick(bank.things.tones);
   // A structure such as tragedy shifts the genre's usual endings.
   const usual = genre.endings ?? { win: 1.3, mixed: 1.2, lose: 1 };
@@ -69,7 +98,8 @@ export function generate(bank, options = {}) {
   const [protagonist, antagonist] = [cast[0].id, cast[1].id];
   const third = conflict.needs.some(n => ['victim', 'beloved', 'missing'].includes(n)) ? cast[2].id : null;
 
-  const objects = stream('objects').sample(things('objects'), 3).map((text, i) => ({ id: `o${i}`, text }));
+  const objects = (options.classic ? stream('objects').sample(things('objects'), 3)
+    : sampleWeighted(stream('objects'), [...things('objects'), ...fitting(bank.things.moreObjects, 'objects')], 3, objectWeight(bank, genre.id))).map((text, i) => ({ id: `o${i}`, text }));
   const places = stream('places').sample(world.places, length.places);
 
   // Starting state
@@ -174,7 +204,7 @@ export function generate(bank, options = {}) {
   const corpusRows = phase => [bank.weights.follows[lastCode], bank.weights.genres[genre.id], bank.weights.when[phase]].filter(Boolean);
 
   const context = (phase, extra = {}) => ({
-    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, corpus: corpusRows(phase), target: tension ?? bank.tensionTargets[phase], ...extra,
+    phase, last, used, chaos, rare, conflict: conflict.id, endings, families, transitions: bank.transitions, corpus: corpusRows(phase), theme: about.map(t => bank.fit.events[t] ?? {}), target: tension ?? bank.tensionTargets[phase], ...extra,
   });
 
   const runScene = (phase, label, { mode = 'open', count = 1, twist = false, target } = {}) => {
@@ -392,7 +422,7 @@ export function generate(bank, options = {}) {
     world: { id: worldId, kind: world.kind, label: world.label, setting },
     structure: { id: structure.id, label: structure.label },
     conflict: { id: conflict.id, label: conflict.label },
-    theme, tone, premise,
+    theme, about, tone, premise,
     narrator: stream('narrator').pick(things('narrators')),
     logline: `${article(plain ? `${plain} ${cast[0].job}` : cast[0].job)} in ${setting}. ${premise}`.replace(/^./, c => c.toUpperCase()),
     ending: climax?.outcome ?? null,
