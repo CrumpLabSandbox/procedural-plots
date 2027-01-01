@@ -88,8 +88,25 @@ test('any mixture of locks gives a valid style, and the newest lock wins', () =>
     assert.equal(g.picks[entries[0][0]], entries[0][1]);
   });
   assert.deepEqual(roll({ picks: { medium: 'nothing', nonsense: 'x', hue: 'blue', mm: '' } }).picks, {});
-  assert.equal(roll({ picks: { director: 'none' } }).picks.director, undefined);
   assert.equal(roll({ picks: { game: 'none' }, rolls: { game: 2 } }).choices.game, undefined);
+});
+
+test('every choice can be none, and then it is left out and limits nothing', () => {
+  for (const d of DICE) for (let i = 0; i < 12; i++) {
+    const base = d.id === 'mix' ? { second: 'clay', medium: 'oil' } : ['manner', 'tempo'].includes(d.id) ? { music: 'piano' } : d.id === 'hue' ? { scheme: 'onehue' } : {};
+    const f = roll({ seed: `n${i}`, picks: { [d.id]: 'none', ...base } });
+    const out = styleJson(f);
+    obeys(f);
+    assert.equal(f.picks[d.id], 'none');
+    if (bank[d.id]?.some(e => e.id === 'none')) { assert.equal(f.choices[d.id].id, 'none'); continue; }
+    assert.equal(f.choices[d.id], undefined, d.id);
+    assert.ok(out.none.includes(d.label), d.id);
+    assert.equal(out[d.part]?.[d.id], undefined);
+    assert.equal(Boolean(out.palette), !['scheme', 'strength', 'ground', 'hue'].includes(d.id));
+  }
+  const blank = styleJson(roll({ picks: Object.fromEntries(DICE.map(d => [d.id, 'none'])) }));
+  assert.deepEqual([blank.inTheStyleOf, blank.palette, Object.keys(blank.sound)], [[], undefined, ['narration', 'dialogue', 'music']]);
+  for (let i = 0; i < 200; i++) assert.deepEqual(films[i].none, []);
 });
 
 test('every entry can be reached', () => {
@@ -114,4 +131,12 @@ test('the count matches a full listing of a small bank', () => {
   const optional = PARTS[0].dice.filter(d => d.chance).length;
   assert.equal(countStyles(small), BigInt(total) * 2n ** BigInt(optional) * 5n);
   assert.ok(countStyles(prepared, { heard: true }) > countStyles(prepared));
+});
+
+test('the frame is 16:9 until somebody locks or rerolls it', () => {
+  for (const f of films) assert.equal(f.choices.ratio.label, '16:9');
+  const seen = bank.ratio.map((_, i) => roll({ seed: 'r', rolls: { ratio: i } }).choices.ratio.id);
+  assert.equal(new Set(seen).size, bank.ratio.length);
+  assert.equal(roll({ picks: { ratio: 'square' } }).choices.ratio.id, 'square');
+  assert.equal(roll({ picks: { ratio: 'none' } }).choices.ratio, undefined);
 });

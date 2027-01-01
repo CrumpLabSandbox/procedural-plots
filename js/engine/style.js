@@ -3,7 +3,7 @@ import { makeRng } from './rng.js';
 
 export const STYLE_FILES = ['style/influences', 'style/media', 'style/dice', 'style/shared', 'cinema/media', 'cinema/traditions', 'cinema/camera', 'cinema/look', 'cinema/sound'];
 
-// Each die picks from a list, or a number when it has a range. "chance" is how often an optional die is used at all.
+// Each die picks from a list, or a number when it has a range. Any die can be locked to "none", but only an optional one rolls it. "chance" is how often an optional die is used at all. "usual" is the entry a die shows until somebody locks or rerolls it.
 // "from" names the bank in data/cinema/ whose entries join the ones in data/style/.
 export const PARTS = [
   { id: 'influences', label: 'In the style of', dice: [
@@ -17,7 +17,7 @@ export const PARTS = [
   ] },
   { id: 'materials', label: 'Materials', dice: [
     { id: 'medium', label: 'Medium', from: 'medium' },
-    { id: 'second', label: 'Second medium', chance: 0.5 },
+    { id: 'second', label: 'Second medium', chance: 0.5, when: f => f.medium },
     { id: 'mix', label: 'How the two media mix', when: f => f.second },
     { id: 'surface', label: 'Surface', from: 'surface' },
   ] },
@@ -33,7 +33,7 @@ export const PARTS = [
     { id: 'scheme', label: 'Colour scheme' },
     { id: 'strength', label: 'Colour strength' },
     { id: 'ground', label: 'Ground' },
-    { id: 'hue', label: 'Main hue', min: 0, max: 359, unit: 'degrees', when: f => f.scheme.id !== 'grey' },
+    { id: 'hue', label: 'Main hue', min: 0, max: 359, unit: 'degrees', when: f => f.scheme?.id !== 'grey' },
     { id: 'plan', label: 'What colour does', from: 'colour' },
   ] },
   { id: 'light', label: 'Light and air', dice: [
@@ -44,7 +44,7 @@ export const PARTS = [
   ] },
   { id: 'world', label: 'World', dice: [{ id: 'world', label: 'Places' }] },
   { id: 'camera', label: 'Camera', dice: [
-    { id: 'ratio', label: 'Frame', from: 'shape' },
+    { id: 'ratio', label: 'Frame', from: 'shape', usual: 'standard' },
     { id: 'lens', label: 'Lens', from: 'lens' },
     { id: 'mm', label: 'Focal length', min: 8, max: 300, log: true, unit: 'mm' },
     { id: 'camera', label: 'Camera movement', from: 'camera' },
@@ -70,8 +70,8 @@ export const PARTS = [
     { id: 'narration', label: 'Narration', from: 'narration' },
     { id: 'dialogue', label: 'Dialogue', from: 'dialogue' },
     { id: 'music', label: 'Music', from: 'music' },
-    { id: 'manner', label: 'How music is used', when: f => f.music.id !== 'none' },
-    { id: 'tempo', label: 'Tempo', min: 50, max: 180, unit: 'beats a minute', when: f => f.music.id !== 'none' },
+    { id: 'manner', label: 'How music is used', when: f => f.music && f.music.id !== 'none' },
+    { id: 'tempo', label: 'Tempo', min: 50, max: 180, unit: 'beats a minute', when: f => f.music && f.music.id !== 'none' },
     { id: 'sound', label: 'Sound effects', from: 'sound' },
   ] },
 ];
@@ -132,20 +132,25 @@ function settle(links, domains) {
 function solvable(links, domains) {
   const d = settle(links, domains);
   if (!d) return null;
-  const open = [...new Set(links.flat())].filter(id => !numeric(id) && d[id].length > 1).sort((a, b) => d[a].length - d[b].length)[0];
+  const open = [...new Set(links.flat())].filter(id => !numeric(id) && d[id]?.length > 1).sort((a, b) => d[a].length - d[b].length)[0];
   return !open || d[open].some(e => solvable(links, { ...d, [open]: [e] })) ? d : null;
 }
 
 const everything = bank => Object.fromEntries(DICE.map(d => [d.id, numeric(d.id) ? [d.min, d.max] : bank[d.id]]));
 
+// Narration, dialogue and music have an entry of their own for none, which says what to do without it.
+export const hasOwnNone = (bank, id) => Boolean(bank[id]?.some(e => e.id === 'none'));
+
 // Applies the locks, newest first. One that contradicts a newer lock, or doesn't exist, is left out.
 function applyPicks({ bank, links }, picks) {
   let domains = everything(bank);
   const locked = {};
+  // A die set to none limits nothing, so it goes before any settling.
+  for (const [id, value] of Object.entries(picks)) if (value === 'none' && DIE[id] && !hasOwnNone(bank, id)) delete domains[id];
   for (const [id, value] of Object.entries(picks)) {
     const d = DIE[id];
     if (!d) continue;
-    if (value === 'none' && d.chance) { locked[id] = 'none'; continue; }
+    if (!domains[id]) { locked[id] = 'none'; continue; }
     let only;
     if (numeric(id)) {
       const n = Number(value);
@@ -154,8 +159,8 @@ function applyPicks({ bank, links }, picks) {
     } else only = domains[id].filter(e => e.id === value);
     if (empty(only)) continue;
     const next = { ...domains, [id]: only };
-    if (id === 'second') next.medium = next.medium.filter(e => e.id !== value);
-    const settled = next.medium.length ? solvable(links, next) : null;
+    if (id === 'second' && next.medium) next.medium = next.medium.filter(e => e.id !== value);
+    const settled = next.medium?.length === 0 ? null : solvable(links, next);
     if (settled) { domains = settled; locked[id] = numeric(id) ? Number(value) : value; }
   }
   return { domains, locked };
@@ -176,12 +181,13 @@ export function rollStyle(prepared, { seed = '1', picks = {}, rolls = {} } = {})
   const film = {};
   const linked = new Set(links.flat());
   const names = new Set();
-  const named = INFLUENCES.filter(i => locked[i] && locked[i] !== 'none').map(i => [i, domains[i][0].label]);
+  const named = INFLUENCES.filter(i => i in locked && domains[i]).map(i => [i, domains[i][0].label]);
   for (const d of DICE) {
     const turn = rolls[d.id] ?? 0;
     const free = !(d.id in locked);
     if (d.when && !d.when(film)) continue;
-    if (d.chance && (locked[d.id] === 'none' || (free && !turn && !makeRng(`${seed}/use/${d.id}`).chance(d.chance)))) continue;
+    if (!domains[d.id]) continue;
+    if (d.chance && free && !turn && !makeRng(`${seed}/use/${d.id}`).chance(d.chance)) continue;
     if (numeric(d.id)) { film[d.id] = free ? rollNumber(d, domains[d.id], makeRng(`${seed}/${d.id}/${turn}`)) : locked[d.id]; continue; }
     // Two lists can hold the same name, and two media that are the same aren't two.
     let options = domains[d.id];
@@ -189,6 +195,7 @@ export function rollStyle(prepared, { seed = '1', picks = {}, rolls = {} } = {})
     if (INFLUENCES.includes(d.id)) options = options.filter(e => !names.has(e.label) && !named.some(([i, label]) => i !== d.id && label === e.label));
     const left = new Set(options.map(e => e.id));
     const order = makeRng(`${seed}/${d.id}`).sample(bank[d.id], bank[d.id].length).filter(e => left.has(e.id));
+    if (d.usual) order.sort((a, b) => (b.id === d.usual) - (a.id === d.usual));
     // Each reroll moves on to the next entry of the same shuffle, so nothing repeats until everything has been seen.
     for (let i = 0; i < order.length; i++) {
       const e = order[(i + turn) % order.length];
@@ -200,7 +207,8 @@ export function rollStyle(prepared, { seed = '1', picks = {}, rolls = {} } = {})
       break;
     }
   }
-  return { seed, picks: locked, rolls, choices: film, ...shareOut(film, seed), palette: makePalette(film) };
+  const none = DICE.filter(d => d.id in locked && !start[d.id] && !(d.when && !d.when(film))).map(d => d.id);
+  return { seed, picks: locked, rolls, none, choices: film, ...shareOut(film, seed), palette: makePalette(film) };
 }
 
 // Gives each influence its own side of the style to lead, as far as their strengths allow, and one of them everything that is left.
@@ -247,8 +255,10 @@ const CHROMA = { faded: [0.022, 0.05], muted: [0.05, 0.08], pastelcolour: [0.065
 // Lightness of the ground, middle, main, line and accents.
 const LIGHTNESS = { darkground: [0.17, 0.36, 0.6, 0.93, 0.74], paleground: [0.95, 0.8, 0.52, 0.22, 0.56], midground: [0.68, 0.54, 0.38, 0.14, 0.94] };
 
-function makePalette({ scheme, strength, ground, hue = 0 }) {
-  const hues = HUES[scheme.id](hue);
+// A palette needs all its colour choices. With one of them set to none there isn't one, and the renderer finds its own.
+function makePalette({ scheme, strength, ground, hue }) {
+  if (!scheme || !strength || !ground || (hue == null && scheme.id !== 'grey')) return [];
+  const hues = HUES[scheme.id](hue ?? 0);
   const grey = scheme.id === 'grey' || scheme.id === 'greyaccent';
   const [c, loud] = CHROMA[strength.id];
   const main = grey ? 0 : c;
@@ -274,13 +284,16 @@ function makePalette({ scheme, strength, ground, hue = 0 }) {
 const lower = s => s.replace(/^[A-Z](?=[a-z])/, x => x.toLowerCase());
 const join = list => (list.length < 2 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list.at(-1)}`);
 export const nameOf = (id, e) => (id === 'tradition' ? lower(e.label) : e.label);
+export const madeOf = ({ medium, second }) => (medium ? `${medium.label}${second ? ` with ${lower(second.label)}` : ''}` : '');
 export function summary({ choices }) {
-  const made = `${choices.medium.label}${choices.second ? ` with ${lower(choices.second.label)}` : ''}`;
+  const made = madeOf(choices);
   const names = INFLUENCES.filter(i => choices[i]).map(i => nameOf(i, choices[i]));
-  return names.length ? `${made}, in the style of ${join(names)}.` : `${made}.`;
+  if (!names.length) return made ? `${made}.` : 'No medium and no influences.';
+  return made ? `${made}, in the style of ${join(names)}.` : `In the style of ${join(names)}.`;
 }
 
 const KEEP = ['id', 'label', 'from', 'family', 'say', 'how', 'why', 'ratio', 'fps', 'arc', 'cannot', 'avoid', 'cliche'];
+const WITHOUT = 'Everything listed under none was set to none on purpose. Leave it out of the film. Where a film can\'t do without it, use the plainest version, so that nobody notices it.';
 const plain = e => Object.fromEntries(KEEP.filter(k => e[k] != null).map(k => [k, e[k]]));
 const INSTRUCTIONS = [
   'This file describes how a film looks, moves and sounds. It has no story in it. Use it with any plot.',
@@ -295,16 +308,19 @@ const INSTRUCTIONS = [
 
 /** The file to hand to a renderer. */
 export function styleJson(film, link) {
-  const { choices, leads, overall } = film;
+  const { choices, leads, overall, none, palette } = film;
+  const names = INFLUENCES.filter(i => choices[i]);
+  const instructions = INSTRUCTIONS.filter((x, i) => (names.length || i < 1 || i > 3) && (palette.length || i !== 6) && (choices.medium || i !== 5));
   const part = p => Object.fromEntries(p.dice.filter(d => choices[d.id] != null).map(d => {
     const v = choices[d.id];
     return [d.id, numeric(d.id) ? { label: d.label, value: v, ...(d.unit ? { unit: d.unit } : { scale: `${d.min} (${d.ends[0]}) to ${d.max} (${d.ends[1]})` }) } : { choice: d.label, ...plain(v) }];
   }));
   return {
-    format: 'film-style', version: 1, seed: film.seed, ...(link && { link }), summary: summary(film), instructions: INSTRUCTIONS,
-    inTheStyleOf: INFLUENCES.filter(i => choices[i]).map(i => ({ kind: DIE[i].label, name: choices[i].label, from: choices[i].from, leads: leads[i] ?? 'supporting', ...(i === overall && { overall: true }), style: choices[i].say })),
-    palette: film.palette,
-    ...Object.fromEntries(PARTS.slice(1).map(p => [p.id, part(p)])),
+    format: 'film-style', version: 1, seed: film.seed, ...(link && { link }), summary: summary(film), instructions: none.length ? [...instructions, WITHOUT] : instructions,
+    ...(none.length && { none: none.map(id => DIE[id].label) }),
+    inTheStyleOf: names.map(i => ({ kind: DIE[i].label, name: choices[i].label, from: choices[i].from, leads: leads[i] ?? 'supporting', ...(i === overall && { overall: true }), style: choices[i].say })),
+    ...(palette.length && { palette }),
+    ...Object.fromEntries(PARTS.slice(1).map(p => [p.id, part(p)]).filter(([, v]) => Object.keys(v).length)),
   };
 }
 

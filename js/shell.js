@@ -2,6 +2,7 @@
 // A design supplies art: { build(plot, change), frame(position, seconds, step), resize(width, height, ratio), colours }.
 // Colours belong to the characters in the order of the cast.
 // Position runs from 0 (the opening) through 1 to n (the scenes) to n + 1 (the ending).
+import { leave, toStyleHash } from './carry.js';
 import { el, capital } from './dom.js';
 import { relationshipMap } from './map.js';
 import { castCard, sceneText, sceneTools } from './parts.js';
@@ -47,24 +48,30 @@ export function drawer(id, title, ...content) {
 export const credits = () => { const p = el('p', { class: 'credits' }); p.innerHTML = CREDITS; return p; };
 
 // A link to another view of the same plot. The address holds the plot.
-export const view = (label, href) => el('a', { class: 'link', href, onclick: e => { e.currentTarget.href = href + location.hash; } }, label);
+const carried = (label, href, address) => {
+  const set = e => { e.currentTarget.href = address(); };
+  return el('a', { class: 'link', href, onpointerdown: set, onclick: e => { set(e); leave(); } }, label);
+};
+export const view = (label, href) => carried(label, href, () => href + location.hash);
 
 const PAGES = [['./', 'Plot'], ['roll.html', 'Plot + style'], ['style.html', 'Film style'], ['banks.html', 'Banks'], ['plots.html', '24,775 plots']];
 
-// Links to the other pages. The pages that show a plot hand it on in the address.
-export const pages = (here, carry = ['./', 'roll.html']) => PAGES.filter(([href]) => href !== here).map(([href, label]) =>
-  (carry.includes(href) ? view(label, href) : el('a', { class: 'link', href }, label)));
+// Links to the other pages. The plot and its film style go along, and pair() gives the two as they are now.
+export const pages = (here, pair = () => location.hash.slice(1)) => PAGES.filter(([href]) => href !== here).map(([href, label]) => {
+  if (href === 'style.html') return carried(label, href, () => `${href}#${toStyleHash(pair())}`);
+  return ['./', 'roll.html'].includes(href) ? carried(label, href, () => `${href}#${pair()}`) : el('a', { class: 'link', href }, label);
+});
 
 // The bar with its menus, and the settings, relationships and share drawers. showing() gives the plot and the scene on screen.
-// main is the button that stays in view, and json what Download JSON does.
-export function menus({ home, tools = [], links, showing, main = ['New plot', newPlot], json = () => download('json') }) {
+// main is the button that stays in view. files are the buttons for the plot and film style together.
+export function menus({ home, tools = [], links, showing, main = ['New plot', newPlot], files = [] }) {
   const toast = el('div', { id: 'toast', role: 'status' });
   const form = el('form', { id: 'controls', autocomplete: 'off' });
   form.innerHTML = FORM;
   const settings = drawer('settings', 'Settings', form);
   const ties = drawer('ties', 'Relationships');
   const share = drawer('share', 'Share',
-    el('div', { class: 'stack' }, button('Copy link', copyLink), button('Download JSON', json), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
+    el('div', { class: 'stack' }, button('Copy link', copyLink), files, button(files.length ? 'Download only the plot' : 'Download JSON', () => download('json')), button('Download Markdown', () => download('md')), button('Print', () => { share.close(); print(); })),
     credits());
   const showTies = () => {
     const { plot, scene } = showing();

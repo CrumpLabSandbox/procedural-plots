@@ -67,3 +67,10 @@ Everything added in version 10. It is kept apart so that links made earlier stil
 Secrets and character lists can use {their}, {them} and {they}. Follow {they} only with a verb that suits every pronoun, such as "would" or "had".
 
 Each list is unique within itself, ignoring case and a leading article.
+
+## `more/titles.json`
+
+- `conflicts`: about 16 titles for each main conflict, lower case except for names. Each fits every plot with that conflict, whoever is in it and however it ends. No title says how the story ends, or the sex of anybody.
+- `object` and `place`: titles for an object that the scenes keep coming back to, and for the place of the climax.
+- Slots: {A}, {B}, {C} and {V} are first names, {AL} and {BL} last names, {O} an object without its article, and {P} a place with its article. A title whose slots can't be filled is left out.
+- `since`: the earliest year for a title that would be out of place before it.

@@ -7,6 +7,9 @@ body { line-height: 1.25; }
 .title { display: grid; align-content: center; justify-items: center; gap: 2rem; min-height: min(40rem, 80svh); text-align: center; padding-inline: 6rem; }
 .title h1 { font-size: 1.5rem; text-transform: uppercase; }
 .title p { max-width: 36rem; }
+.title .row, .end + .row { justify-content: center; margin: 0; }
+.title .hint { max-width: 34rem; }
+@media print { .title .hint { display: none; } }
 .part, .end { font-size: 1rem; font-weight: 700; text-transform: uppercase; text-align: center; color: var(--ink); margin: 3rem 0 2rem; }
 .sheet > .part:first-child { margin-top: 0; }
 

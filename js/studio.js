@@ -2,6 +2,7 @@
 import { generate, prepare, BANK_FILES, VERSION } from './engine/generate.js';
 import { toMarkdown } from './engine/export.js';
 import { el, capital, loadBanks } from './dom.js';
+import { remember, resume } from './carry.js';
 
 const FIELDS = ['genre', 'subgenre', 'world', 'conflict', 'structure', 'length', 'ending', 'twists', 'subplots', 'castSize'];
 export const newSeed = () => Math.random().toString(36).slice(2, 8);
@@ -56,11 +57,17 @@ function setupControls() {
   fillSelect('castSize', [4, 5, 6, 7, 8, 9].map(n => [n, String(n)]), ['', 'Set by length']);
 }
 
-function options() {
-  const o = { seed: field('seed').value, chaos: Number(field('chaos').value), rare: Number(field('rare').value), rerolls, picks, version };
+const split = s => [s.slice(0, s.indexOf('.')), s.slice(s.indexOf('.') + 1)];
+
+// What an address asks the generator for.
+export function plotOptions(q) {
+  const o = {
+    seed: q.get('seed'), chaos: Number(q.get('chaos') ?? 0.5), rare: Number(q.get('rare') ?? 0), version: Math.min(Number(q.get('v')) || 8, VERSION),
+    rerolls: Object.fromEntries(q.getAll('reroll').map(split).map(([k, n]) => [k, Number(n) || 0])), picks: Object.fromEntries(q.getAll('pick').map(split)),
+  };
   for (const f of FIELDS) {
-    const v = field(f).value;
-    if (v !== '') o[f] = ['twists', 'subplots', 'castSize'].includes(f) ? Number(v) : v;
+    const v = q.get(f);
+    if (v) o[f] = ['twists', 'subplots', 'castSize'].includes(f) ? Number(v) : v;
   }
   return o;
 }
@@ -76,12 +83,13 @@ function writeHash() {
   // A film page keeps its own settings in the address. Every page passes them on.
   for (const [k, v] of new URLSearchParams(location.hash.slice(1))) if (/^(film|style)\./.test(k)) q.append(k, v);
   history.replaceState(null, '', `#${q}`);
+  remember(q.toString());
 }
 
 function readHash() {
   const q = new URLSearchParams(location.hash.slice(1));
   if (!q.get('seed')) return false;
-  version = Math.min(Number(q.get('v')) || 8, VERSION);
+  ({ version, rerolls, picks } = plotOptions(q));
   const set = (f, fallback) => {
     const select = field(f);
     const v = q.get(f) ?? fallback;
@@ -94,16 +102,13 @@ function readHash() {
   field('chaos').value = q.get('chaos') ?? 0.5;
   field('rare').value = q.get('rare') ?? 0;
   field('seed').value = q.get('seed');
-  const split = s => [s.slice(0, s.indexOf('.')), s.slice(s.indexOf('.') + 1)];
-  rerolls = Object.fromEntries(q.getAll('reroll').map(split).map(([k, n]) => [k, Number(n) || 0]));
-  picks = Object.fromEntries(q.getAll('pick').map(split));
   return true;
 }
 
 // change: 'new' for another plot, 'cast' for a new character, or the number of the scene that changed
 function update(change = 'new') {
-  plot = generate(bank, options());
   writeHash();
+  plot = generate(bank, plotOptions(new URLSearchParams(location.hash.slice(1))));
   draw(plot, change);
 }
 
@@ -134,14 +139,15 @@ export function say(message) {
   toastTimer = setTimeout(() => { toast.textContent = ''; }, 2500);
 }
 
-export async function copyLink() {
+export async function copyText(text, done, failed = 'Copying isn\'t allowed here') {
   try {
-    await navigator.clipboard.writeText(location.href);
-    say('Link copied');
+    await navigator.clipboard.writeText(text);
+    say(done);
   } catch {
-    say('Copy the link from the address bar');
+    say(failed);
   }
 }
+export const copyLink = () => copyText(location.href, 'Link copied', 'Copy the link from the address bar');
 
 export function download(ext) {
   if (ext === 'json') save(JSON.stringify(plot, null, 2), ext, 'application/json');
@@ -164,6 +170,7 @@ function fresh() {
 
 export async function start(page) {
   ({ form, toast, draw } = page);
+  resume();
   form.addEventListener('submit', e => {
     e.preventDefault();
     newPlot();

@@ -21,6 +21,7 @@ test('one file holds the whole plot and the whole style', () => {
     assert.deepEqual(both.style, { ...alone, instructions: alone.instructions.slice(1) });
     assert.ok(!JSON.stringify(both.style).includes('any plot'));
     assert.equal(both.title, plot.title);
+    assert.ok(both.script.length > 5 && both.script.some(x => x.includes('narrator')));
   }
 });
 

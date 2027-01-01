@@ -2,9 +2,10 @@
 import { PARTS, STYLE_FILES, prepareStyle, rollStyle, contrast, nameOf } from './engine/style.js';
 import { bothJson } from './engine/both.js';
 import { readStyle, writeStyle } from './stylehash.js';
+import { leave, pairLink, remember, styleOf, toStyleHash } from './carry.js';
 import { el, capital, loadBanks } from './dom.js';
 import { menus, button, credits, view, pages } from './shell.js';
-import { start, newPlot, newSeed, copyLink, endingLabel, save, say } from './studio.js';
+import { start, newPlot, newSeed, copyLink, copyText, endingLabel, save } from './studio.js';
 
 let prepared;
 let plot;
@@ -13,44 +14,31 @@ let showing = false;
 const story = el('main', { id: 'story' }, el('p', { class: 'loading' }, 'Loading…'));
 
 const params = () => new URLSearchParams(location.hash.slice(1));
-const keep = state => history.replaceState(null, '', `#${writeStyle(params(), state, 'style.')}`);
+const keep = state => {
+  const pair = writeStyle(params(), state, 'style.').toString();
+  history.replaceState(null, '', `#${pair}`);
+  remember(pair);
+};
 // Choices locked on the Film style page stay locked, as they do there.
 const nextStyle = () => keep({ seed: newSeed(), picks: readStyle(params(), 'style.').picks, rolls: {} });
 const rollBoth = () => { nextStyle(); newPlot(); scrollTo({ top: 0 }); };
 const rollLook = () => { nextStyle(); draw(plot); };
 
-const json = () => JSON.stringify(bothJson(plot, film, location.href), null, 2);
+const json = () => JSON.stringify(bothJson(plot, film, pairLink(params())), null, 2);
 const download = () => save(json(), 'plot-and-style.json', 'application/json');
-async function copy() {
-  try {
-    await navigator.clipboard.writeText(json());
-    say('JSON copied');
-  } catch {
-    say('Copying isn\'t allowed here');
-  }
-}
-
-// The Film style page has the address to itself, so the plot travels inside it and comes back with any changes.
-function styleLink() {
-  const q = params();
-  const style = writeStyle(new URLSearchParams(), readStyle(q, 'style.'));
-  for (const k of [...q.keys()]) if (k.startsWith('style.')) q.delete(k);
-  style.set('plot', q);
-  return `style.html#${style}`;
-}
+const copy = () => copyText(json(), 'JSON copied');
 
 const facts = rows => el('dl', { class: 'facts' }, rows.map(([k, v]) => el('div', {}, el('dt', {}, k), el('dd', {}, v))));
 
 function draw(next) {
   plot = next;
-  let state = readStyle(params(), 'style.');
-  if (!state.seed) state = { ...state, seed: newSeed() };
+  const state = styleOf(params());
   film = rollStyle(prepared, state);
   state.picks = Object.fromEntries(Object.entries(state.picks).filter(([k]) => k in film.picks));
   keep(state);
 
   const { choices, palette } = film;
-  const colour = role => palette.find(p => p.role === role).hex;
+  const colour = role => palette.find(p => p.role === role)?.hex ?? (role === 'ground' ? '#ffffff' : '#1a1a1a');
   const shades = palette.filter(p => p.role !== 'ground' && contrast(p.hex, colour('ground')) >= 3).map(p => p.hex);
   const names = PARTS[0].dice.filter(d => choices[d.id]).map(d => capital(nameOf(d.id, choices[d.id])));
   const locks = Object.keys(state.picks).length;
@@ -66,8 +54,8 @@ function draw(next) {
           el('p', {}, `${plot.genre.subgenre}. ${capital(plot.world.label)}.`),
           el('h1', { class: 'title' }, plot.title),
           el('p', {}, plot.logline),
-          el('p', {}, 'In the style of ', names.flatMap((n, i) => [i > 0 && (i === names.length - 1 ? ' and ' : ', '), el('strong', { style: `color: ${shades[i % shades.length]}` }, n)]), '.')),
-        el('div', { class: 'strip', role: 'img', 'aria-label': `Palette: ${palette.map(p => `${p.role} ${p.hex}`).join(', ')}` }, palette.slice(1).map(p => el('span', { style: `background: ${p.hex}`, title: `${p.role} ${p.hex}` })))),
+          names.length > 0 && el('p', {}, 'In the style of ', names.flatMap((n, i) => [i > 0 && (i === names.length - 1 ? ' and ' : ', '), el('strong', { style: `color: ${shades[i % shades.length]}` }, n)]), '.')),
+        palette.length > 0 && el('div', { class: 'strip', role: 'img', 'aria-label': `Palette: ${palette.map(p => `${p.role} ${p.hex}`).join(', ')}` }, palette.slice(1).map(p => el('span', { style: `background: ${p.hex}`, title: `${p.role} ${p.hex}` })))),
       el('div', { class: 'row' },
         button('Roll both', rollBoth, { class: 'primary', id: 'both' }), button('Download JSON', download, { id: 'download' }),
         button('Copy JSON', copy, { id: 'copy' }), button('Copy link', copyLink, { id: 'copylink' })),
@@ -82,13 +70,13 @@ function draw(next) {
       facts([...PARTS[0].dice.filter(d => choices[d.id]).map(d => [d.label, choices[d.id].label]),
         ...['medium', 'second', 'scheme', 'lighting', 'ratio', 'camera', 'editing', 'music'].filter(id => choices[id]).map(id => [PARTS.flatMap(p => p.dice).find(d => d.id === id).label, choices[id].label])]),
       locks > 0 && el('p', { class: 'hint' }, `${locks} ${locks === 1 ? 'choice is' : 'choices are'} locked, and will stay when you roll again.`),
-      el('div', { class: 'row' }, el('a', { class: 'link', href: styleLink() }, 'See or change the whole style'))),
+      el('div', { class: 'row' }, el('a', { class: 'link', href: `style.html#${toStyleHash(params())}`, onclick: leave }, 'See or change the whole style'))),
     el('section', {}, details, credits()));
   if (focus) document.getElementById(focus)?.focus({ preventScroll: true });
 }
 
 const { bar, form, toast } = menus({
-  home: './', showing: () => ({ plot, scene: 1 }), main: ['Roll both', rollBoth], json: download,
+  home: './', showing: () => ({ plot, scene: 1 }), main: ['Roll both', rollBoth], files: [button('Copy JSON', copy), button('Download JSON', download)],
   links: pages('roll.html'),
 });
 document.body.append(bar, story, toast);

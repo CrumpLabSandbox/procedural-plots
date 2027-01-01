@@ -4,11 +4,11 @@ import { State, parse, ground, threadArgs } from './state.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, compileMoves, compileArcs, possible, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
-export const VERSION = 10;
+export const VERSION = 11;
 
 const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life', 'odd-1', 'odd-2'].map(f => `events/${f}`);
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', 'more/lists', 'more/events', 'more/conflicts', 'more/moves', 'more/structures', ...WORLD_FILES];
+export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', 'more/lists', 'more/events', 'more/conflicts', 'more/moves', 'more/structures', 'more/titles', ...WORLD_FILES];
 
 const SEA = /\b(sea|tide|pier|harbour|gulls)\b/i;
 const SHORE = /\b(sea|seaside|island|harbour|port|pier|quay|dock|docks|beach|coast|coastal|shore|ship|ferry|lighthouse|fishing|tide|tidal|jetty)\b/i;
@@ -57,7 +57,7 @@ function build(raw) {
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
   for (const [id, year] of Object.entries(raw.eras.worlds)) worlds[id].year = year;
   const events = EVENT_FILES.flatMap(f => raw[f]).map(e => ({ ...e, rarity: e.odd ? 1 : raw.rarity[e.code] }));
-  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, themes: raw.themes, fit: raw.fit, things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
+  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, themes: raw.themes, fit: raw.fit, titles: raw['more/titles'], things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
 }
 
 // What a conversation can mention about a person.
@@ -485,7 +485,8 @@ export function generate(bank, options = {}) {
   return {
     version,
     options: { ...options, seed },
-    title: makeTitle(stream('title'), { cast, objects, story, places, version }),
+    title: version < 11 ? oldTitle(stream('title'), { cast, objects, story, places, version })
+      : makeTitle(stream('title'), bank.titles, { conflict, roles, cast, objects, story, scenes, year: world.year }),
     genre: { id: genre.id, label: genre.label, subgenre },
     world: { id: worldId, kind: world.kind, label: world.label, setting },
     structure: { id: structure.id, label: structure.label },
@@ -649,7 +650,7 @@ function alternatives(list, choice, slots, place) {
   }));
 }
 
-function makeTitle(rng, { cast, objects, story, places, version }) {
+function oldTitle(rng, { cast, objects, story, places, version }) {
   const cap = s => s.replace(/(^|[ -])(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()).replace(/(?<= )(Of|The|A|And|To|At|In|With|That|For)(?= )/g, m => m.toLowerCase());
   const place = places[0].replace(/^the /, '');
   const object = bare(objects[story.mainObject ? 0 : 1].text);
@@ -660,3 +661,30 @@ function makeTitle(rng, { cast, objects, story, places, version }) {
     `${cast[0].first} and ${cast[1].first}`, `night at the ${place}`, owned ? `the ${cast[0].job}'s ${object}` : `${cast[1].first}'s word`, `before the ${place}`,
   ]));
 }
+
+// Most titles are written for the main conflict. The rest name an object that the scenes keep coming back to, or the place where it all ends.
+function makeTitle(rng, { conflicts, object, place, since }, { conflict, roles, cast, objects, story, scenes, year }) {
+  const who = id => cast.find(c => c.id === id);
+  const told = scenes.flatMap(s => s.events.map(e => e.text)).join(' ');
+  const mentions = o => told.split(bare(o.text)).length - 1;
+  const main = story.mainObject && objects.find(o => o.id === story.mainObject);
+  const prop = main || [...objects].sort((a, b) => mentions(b) - mentions(a))[0];
+  const short = !prop.text.includes("'s") && bare(prop.text).split(' ').length <= 4;
+  const values = {
+    ...Object.fromEntries(['A', 'B', 'C', 'V'].filter(v => who(roles[v])).map(v => [v, who(roles[v]).first])),
+    AL: who(roles.A).last, BL: who(roles.B).last,
+    ...(short && { O: bare(prop.text) }),
+    P: (scenes.find(s => s.events.some(e => e.outcome)) ?? scenes.at(-1)).place,
+  };
+  const make = list => list.filter(t => !(since[t] > year) && [...t.matchAll(/\{(\w+)\}/g)].every(([, v]) => values[v]))
+    .map(t => [t.replace(/\{(\w+)\}/g, (_, v) => values[v]), t.includes('{') ? 2.5 : 1]).filter(([t]) => t.length <= 60);
+  const pools = [[conflicts[conflict.id], 0.84], [object, short && !main && mentions(prop) > 1 ? 0.1 : 0], [place, 0.06]];
+  // One with this story's own names in it is less likely to come up twice.
+  return titleCase(rng.weighted(make(rng.weighted(pools, p => p[1])[0]), t => t[1])[0]);
+}
+
+const SMALL = /^(a|an|the|and|but|or|nor|for|of|to|at|in|on|by|with|from|into|as)$/;
+const titleCase = text => text.split(' ').map((w, i, all) => {
+  const joined = i > 0 && i < all.length - 1 && !/[.?!:]$/.test(all[i - 1]) && SMALL.test(w);
+  return joined ? w : w.replace(/(^|-)(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase());
+}).join(' ');

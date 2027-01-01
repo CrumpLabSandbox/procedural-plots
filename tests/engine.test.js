@@ -241,3 +241,18 @@ test('supernatural details stay out of realistic plots', () => {
     for (const o of p.objects) assert.ok(!odd.has(o.text), o.text);
   });
 });
+
+test('titles come from the story, and seldom repeat', () => {
+  const { conflicts, object, place, since } = bank.titles;
+  assert.deepEqual(Object.keys(conflicts).sort(), bank.conflicts.map(c => c.id).sort());
+  for (const [id, list] of Object.entries(conflicts)) assert.ok(list.length >= 15 && new Set(list).size === list.length, id);
+  const known = new Set([...Object.values(conflicts).flat(), ...object, ...place]);
+  for (const t of Object.keys(since)) assert.ok(known.has(t), t);
+  const count = {};
+  for (const p of plots) count[p.title] = (count[p.title] ?? 0) + 1;
+  assert.ok(Object.keys(count).length > 0.6 * plots.length, `${Object.keys(count).length} titles for ${plots.length} plots`);
+});
+
+test('old links keep their old titles', () => {
+  for (const [seed, title] of [['j4xkai', 'The Catering Tent']]) assert.equal(generate(bank, { seed, version: 10 }).title, title);
+});

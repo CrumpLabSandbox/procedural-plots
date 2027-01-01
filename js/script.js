@@ -2,8 +2,11 @@
 import { headings as slugs } from './engine/film.js';
 import { el, capital, loadBanks } from './dom.js';
 import { castCard, sceneTools } from './parts.js';
-import { menus, credits, pages, still } from './shell.js';
-import { start, endingLabel } from './studio.js';
+import { STYLE_FILES, prepareStyle, rollStyle, summary } from './engine/style.js';
+import { bothJson } from './engine/both.js';
+import { leave, pairLink, styleOf, toStyleHash } from './carry.js';
+import { button, menus, credits, pages, still } from './shell.js';
+import { copyText, save, start, endingLabel } from './studio.js';
 
 let plot;
 let exterior;
@@ -13,9 +16,17 @@ const headings = () => [...story.querySelectorAll('.scene')];
 // The scene at the top of the window, counted from 1.
 const onScreen = () => headings().filter(s => s.getBoundingClientRect().top < innerHeight / 2).length;
 
+// The JSON always holds the plot and its film style, as they are now.
+let prepared;
+const address = () => location.hash.slice(1);
+const film = () => rollStyle(prepared, styleOf(address()));
+const json = () => JSON.stringify(bothJson(plot, film(), pairLink(address())), null, 2);
+const copy = () => copyText(json(), 'Plot and film style copied');
+const files = () => [button('Copy JSON', copy), button('Download JSON', () => save(json(), 'plot-and-style.json', 'application/json'))];
+
 const { bar, form, toast } = menus({
   home: './', showing: () => ({ plot, scene: onScreen() }),
-  links: pages('./'),
+  links: pages('./'), files: files(),
 });
 document.body.append(bar, list, story, toast);
 
@@ -89,12 +100,14 @@ function draw(next, change) {
   const cards = plot.cast.map(castCard);
   for (const d of cards.flatMap(c => [...c.querySelectorAll('details')])) d.open = true;
   story.replaceChildren(
-    el('section', { class: 'sheet title' }, el('h1', {}, plot.title), el('p', {}, plot.logline)),
+    el('section', { class: 'sheet title' }, el('h1', {}, plot.title), el('p', {}, plot.logline),
+      el('div', { class: 'row' }, files()),
+      el('p', { class: 'hint' }, 'The JSON holds the plot and its film style: ', summary(film()).replace(/\.$/, ''), '. ', el('a', { href: `style.html#${toStyleHash(address())}`, onclick: leave }, 'Change the film style'), '.')),
     el('section', { class: 'sheet' }, el('h2', { class: 'part' }, 'The story'), facts()),
     el('section', { class: 'sheet' }, el('h2', { class: 'part' }, 'Characters'), el('div', { class: 'cast' }, cards)),
     el('section', { class: 'sheet' }, el('p', { class: 'action' }, 'FADE IN:'),
       ...plot.scenes.flatMap((s, i) => scene(s, where[i], plot.scenes[i - 1], name, subplot, introduce)).filter(Boolean),
-      el('p', { class: 'fade' }, 'FADE OUT.'), el('p', { class: 'end' }, 'The end')),
+      el('p', { class: 'fade' }, 'FADE OUT.'), el('p', { class: 'end' }, 'The end'), el('div', { class: 'row' }, files())),
     credits());
   list.replaceChildren(el('ol', {}, plot.scenes.map(s => el('li', {},
     el('button', { type: 'button', onclick: () => headings()[s.n].scrollIntoView({ behavior: still ? 'instant' : 'smooth' }) }, capital(s.place))))));
@@ -103,7 +116,9 @@ function draw(next, change) {
 }
 
 try {
-  exterior = (await loadBanks(['cinema/scenes']))['cinema/scenes'].exterior;
+  const raw = await loadBanks(['cinema/scenes', ...STYLE_FILES]);
+  exterior = raw['cinema/scenes'].exterior;
+  prepared = prepareStyle(raw);
   await start({ form, toast, draw });
 } catch (error) {
   console.error(error);
