@@ -105,7 +105,6 @@ function choice([name, label]) {
     name === 'palette' && el('div', { class: 'strip', 'aria-hidden': 'true' }, e.colours.map(c => el('span', { style: `background: ${c}` }))),
     e.say && el('p', {}, e.say),
     e.why && el('p', { class: 'meta' }, e.why),
-    name === 'medium' && (e.tested ? el('a', { class: 'sample', href: '#', onclick: x => { x.preventDefault(); document.querySelector('#media').scrollIntoView(); } }, el('img', { src: `cinema/tests/${e.id}.jpg`, alt: '', width: 960, height: 540 }), 'Compare the media') : el('p', { class: 'meta' }, 'Not yet tried in this project.')),
     el('div', { class: 'row' },
       button(locked ? 'Unlock' : 'Lock', () => (locked ? unlock(name) : lock(name, e.id)), { class: 'small', 'aria-label': `${locked ? 'Unlock' : 'Lock'} ${label.toLowerCase()}` }),
       button('Reroll', () => reroll(name), { class: 'small', 'aria-label': `Reroll ${label.toLowerCase()}` })),
@@ -113,16 +112,12 @@ function choice([name, label]) {
       el('div', { class: 'options' }, others.map(s => button([el('span', {}, s.label), el('span', {}, percent(s.share))], () => lock(name, s.id))))));
 }
 
-// The test scene in every medium that has been tried. One clip plays at a time.
-function media() {
-  const quiet = e => { for (const v of document.querySelectorAll('.media video')) if (v !== e.target) v.pause(); };
-  return el('section', { id: 'media' }, el('h2', {}, 'One scene in every medium'),
-    el('p', { class: 'meta' }, 'The same 15 seconds each time: a room, a jetty, one line of narration. Play a few, and lock the one you want for this film.'),
-    el('div', { class: 'media' }, bank.medium.filter(e => e.tested).map(e => el('article', { class: film.medium.id === e.id ? 'chosen' : '' },
-      el('video', { src: `cinema/tests/${e.id}.mp4`, poster: `cinema/tests/${e.id}.jpg`, preload: 'none', controls: '', playsinline: '', width: 960, height: 540, 'aria-label': `The test scene in ${e.label.toLowerCase()}`, onplay: quiet }),
-      el('div', { class: 'row' }, el('h3', {}, e.label),
-        options.picks.medium === e.id ? button('Unlock', () => unlock('medium'), { class: 'small', 'aria-label': `Unlock ${e.label}` }) : button('Use this', () => lock('medium', e.id), { class: 'small', 'aria-label': `Use ${e.label}` }))))));
-}
+// Every medium, to lock one without waiting for it to come up.
+const media = () => el('section', { id: 'media' }, el('h2', {}, 'Every medium'),
+  el('div', { class: 'media' }, bank.medium.map(e => el('article', { class: film.medium.id === e.id ? 'chosen' : '' },
+    el('div', { class: 'row' }, el('h3', {}, e.label),
+      options.picks.medium === e.id ? button('Unlock', () => unlock('medium'), { class: 'small', 'aria-label': `Unlock ${e.label}` }) : button('Use this', () => lock('medium', e.id), { class: 'small', 'aria-label': `Use ${e.label}` })),
+    el('p', { class: 'meta' }, e.say)))));
 
 // Every shot as a block as wide as it is long, so that the rhythm shows.
 const rhythm = () => el('div', { class: 'rhythm', 'aria-hidden': 'true' }, film.scenes.map(s =>

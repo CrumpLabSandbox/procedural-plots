@@ -1,3 +1,11 @@
 .DS_Store
 node_modules/
 film-engine-plan/
+
+# Film rendering and finished films stay off this repo
+/films/
+/previews/
+/engines/
+/cinema/
+/movie/
+/designs/

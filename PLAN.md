@@ -1,8 +1,8 @@
 # Plan: procedural plot generator
 
-Generate new storyboards by sampling from large banks (genres, names, traits, occupations, places, events) under a transition grammar that decides what can happen next. The tool is a static website. Any plot can be exported as a file and handed to Claude to make a movie of about 5 minutes.
+Generate new storyboards by sampling from large banks (genres, names, traits, occupations, places, events) under a transition grammar that decides what can happen next. The tool is a static website. Any plot can be exported as a file.
 
-**Status:** phases 1 to 6 are built. The corpus study in section 5 is [written up here](corpus/REPORT.md). The movie comes next. Site: https://crumplabsandbox.github.io/procedural-plots/
+**Status:** phases 1 to 6 are built. The corpus study in section 5 is [written up here](corpus/REPORT.md). Site: https://crumplabsandbox.github.io/procedural-plots/
 
 ## 1. The main design decision
 
@@ -126,7 +126,7 @@ Plain HTML, CSS and JavaScript modules with no framework or build step, served b
 - **Cast view**: character sheets, and a relationship map that changes by scene
 - **Bank browser**: search and browse every list
 - **Seeds**: the same seed, settings and data version always give the same plot, with a shareable link
-- **Export**: JSON (for the movie), Markdown, and print
+- **Export**: JSON, Markdown, and print
 
 Large name files will be split by region and loaded only when needed, to keep the first load small.
 
@@ -173,19 +173,11 @@ The full round has run, on 991 of the subgenres. It is there for the **rare even
 
 Outputs live in `corpus/`: the outlines, the codebook, the coded data and a short report. The finished generator can be coded the same way, to compare its variety with the corpus.
 
-## 6. From plot to movie
+## 6. From plot to film
 
-The JSON export is the contract between the tool and the movie. It holds the seed, cast with visual descriptions, places, scenes, beats, tension and tone.
+The JSON export holds the seed, cast with visual descriptions, places, scenes, beats, tension and tone. Making a film from it is outside this project.
 
-1. **Script**: Claude turns the storyboard into narration and dialogue. Five minutes is about 700 words, so a movie uses 8 to 12 scenes.
-2. **Shot list**: 40 to 60 shots with framing, movement, duration and characters.
-3. **Design sheet**: one fixed look per character and place, so they stay recognisable.
-4. **Animatic**: rough timing with narration, for your review before full rendering.
-5. **Visuals, sound, edit**: render the shots, add voices, music and captions, assemble an MP4.
-
-This Mac already has `ffmpeg`, Blender and the `say` voice tool. With those, the realistic result is a stylised animated short: illustrated or paper-cutout scenes with camera moves, narration and captions. Photorealistic or fully acted footage would need an outside video generation service, which means an account and cost. Better voices are likewise an optional paid upgrade.
-
-A second generator chooses how each film looks, moves, sounds and is cut, and writes that up as instructions for Claude. The main one is now the film style randomizer (`style.html`), which ignores the plot and outputs JSON for a separate renderer. `roll.html` rolls both and puts them in one JSON file. [CINEMA.md](CINEMA.md) covers the earlier version, which plans a particular plot.
+A second generator chooses how each film looks, moves, sounds and is cut, and writes that up as instructions for Claude. The main one is now the film style randomizer (`style.html`), which ignores the plot and outputs JSON. `roll.html` rolls both and puts them in one JSON file. [CINEMA.md](CINEMA.md) covers the earlier version, which plans a particular plot.
 
 ## 7. Files
 
@@ -197,11 +189,10 @@ data/                 the banks, as JSON
 corpus/               generated outlines, codebook and analysis (phase 3)
 sources/              scripts that download and clean open data (phase 4)
 tests/                run with node
-movie/                script, shot list and render tools (phase 7)
 SOURCES.md            origin and licence of every bank (phase 4)
 ```
 
-The engine has no browser code, so the same files run in Node for tests and for the movie step.
+The engine has no browser code, so the same files run in Node for tests.
 
 ## 8. Build order
 
@@ -213,7 +204,6 @@ The engine has no browser code, so the same files run in Node for tests and for 
 | 4. Big banks (**built**) | Names, traits, occupations, genres, places, objects at target size | Validation passes and licences are recorded |
 | 5. Full grammar (**built**) | 2,484 events, 100 main conflicts, 1,581 conversation moves, 80 structures | Quality checks below pass |
 | 6. Exploration tools (**built**) | Bank browser, relationship map, weights shown for each choice | Every bank is browsable |
-| 7. First movie (**animatic ready for approval**) | A movie of about 5 minutes from one exported plot | You approve the animatic, then the final cut |
 
 The engine comes before the big banks because it fixes the format that every event must follow. Writing 1,000 events first would risk redoing them.
 
@@ -240,7 +230,7 @@ Avoid [name-dataset](https://github.com/philipperemy/name-dataset): it is large,
 
 - **Plots read as random.** The largest risk. Preconditions, thread closing and the reading rounds address it.
 - **Repetitive wording.** Several text variants per event, and novelty weighting.
-- **Flat prose.** The site produces outlines, not finished stories. Claude writes the full prose or script at the movie step.
+- **Flat prose.** The site produces outlines, not finished stories.
 - **Name data is uneven across countries.** Sample country first, then name, so large countries do not dominate.
 
 ## 12. Decisions
@@ -249,4 +239,3 @@ Avoid [name-dataset](https://github.com/philipperemy/name-dataset): it is large,
 - **Made:** run the full 25,000-plot round, for the rare events, and add a control that makes them more frequent.
 - **Made:** carry on through all the phases.
 - **Open:** the choices at the end of [CINEMA.md](CINEMA.md).
-- **Open:** approval of the movie's animatic and final cut.

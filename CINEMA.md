@@ -2,9 +2,9 @@
 
 A second generator that decides how a plot is filmed. The plot generator says what happens. This one says how it looks, moves, sounds and is cut, and writes that up as instructions Claude can follow to make a film of about five minutes.
 
-**Changed since this plan was written:** the main generator is now the [film style randomizer](https://crumplabsandbox.github.io/procedural-plots/style.html), which ignores the plot and outputs only JSON (`js/engine/style.js`, `data/style/`). The renderer will be a separate project. The rest of this file describes the earlier version, which plans a particular plot.
+**Changed since this plan was written:** the main generator is now the [film style randomizer](https://crumplabsandbox.github.io/procedural-plots/style.html), which ignores the plot and outputs only JSON (`js/engine/style.js`, `data/style/`). Making films is outside this project. The rest of this file describes the earlier version, which plans a particular plot.
 
-Status: the small generator is built (phase C), with 18 media, 30 traditions and a few entries in most other banks. It is on [the Film page](https://crumplabsandbox.github.io/procedural-plots/film.html). The test scene is rendered in all 18 media (phase B), and the clips are on that page to pick favourites from. The film corpus and the research cards haven't been started.
+Status: the small generator is built (phase B), with 18 media, 30 traditions and a few entries in most other banks. It is on [the Film page](https://crumplabsandbox.github.io/procedural-plots/film.html). The film corpus and the research cards haven't been started.
 
 ## 1. What comes out
 
@@ -16,7 +16,7 @@ You generate a plot, then a film approach for it, and hand Claude one file. It h
 
 A shortened brief might read:
 
-> **Look.** Charcoal on grey paper, in the tradition of 1940s crime films. Two tones, plus one colour: the yellow of the ferry lamp. Use the recipe `charcoal`.
+> **Look.** Charcoal on grey paper, in the tradition of 1940s crime films. Two tones, plus one colour: the yellow of the ferry lamp.
 >
 > **Light.** One hard source per scene, low and to the side. Faces are half dark until scene 9, when Ines learns who sent the letter. After that she is fully lit and everyone else is not.
 >
@@ -123,86 +123,47 @@ This repeats the method that worked for plots. Claude writes short treatments fo
 
 Traditions and techniques found by A and missing from B are gaps. Pairings common in B and absent from film history are either clichés to reduce or good new ideas. A person has to say which.
 
-## 5. Rendering tests
-
-This is the most important part, and the one that keeps the generator honest. An instruction is only useful if Claude can carry it out here.
-
-Three ways of drawing are available on this Mac at no cost:
-
-| Route | Good for | Limits |
-|---|---|---|
-| **2D in the browser** (used for the first film) | Paper, ink, silhouettes, woodcut, pixel art, cartoons | Every character is drawn by code, so acting is simple |
-| **Blender** | Depth, real light and shadow, camera moves, clay-like and low-poly looks | Slower to render. Realistic people are out of reach |
-| **The two together** | 3D sets with drawn characters and textures | More work for each film |
-
-The tests:
-
-1. Write one fixed test scene of 15 seconds: two characters, one interior, one exterior, one line of narration, one emotional turn.
-2. Render it in every medium, one frame first. Drop or fix the weak ones, then render the full 15 seconds for the rest.
-3. Save each working method as a **recipe** in `cinema/recipes/`: code, settings, render time, what it does badly.
-4. Test light, lens, camera and transitions on three very different media.
-5. Mark every bank entry as *tested*, *possible* or *needs outside tools*. The generator uses tested entries unless you ask for more.
-
-You see the results as a gallery of clips and mark the ones you like. That becomes your weighting.
-
-**Done so far:** steps 1 to 3 for the 18 media in the bank. They use the browser only: 16 draw in 2D, and low-poly and clay use three.js. Blender hasn't been used. Each 15-second clip took between 3 and 22 seconds to render at 960 pixels wide. To render them again:
-
-```
-node cinema/tests/render.mjs frames <folder> [media]
-node cinema/tests/render.mjs clips <folder> <sound.wav> [media]
-```
-
-What the clips do badly: walking is only hinted at, faces barely move, and thin lines in the typewriter, print and blueprint looks get lost on a small screen. Step 4 (light, lens, camera and transitions) is still to do.
-
-A convincing live-action look needs an outside video service, which means an account and a cost for each film. The brief is written so that a version for such a service can be added later.
-
-## 6. On the site
+## 5. On the site
 
 - A **Film** page next to the script and Banks. The approach is laid out like the script: the brief at the top, then each scene with its shots.
-- A palette strip, picture shape and sample frame, so you can judge a look without reading everything. The gallery clips supply the samples.
+- A palette strip and picture shape, so you can judge a look without reading everything.
 - Lock, reroll and alternatives for each choice.
 - Controls for realism, how far to stray from convention, and rare choices.
 - **Copy film brief** and **Download**, giving the single file to hand to Claude.
 - The link holds the plot and the film approach together.
 
-## 7. Files
+## 6. Files
 
 ```
 cinema/
   codebook.md         how treatments are coded
   cards/              research cards, one per tradition
   treatments/         the corpus
-  recipes/            tested ways of rendering each look
-  tests/              the test scene and its clips
 data/cinema/          the banks
 js/engine/film.js     the generator, no browser code
 js/engine/brief.js    writes the brief
 film.html             the page
 ```
 
-## 8. Build order
+## 7. Build order
 
 | Phase | Result | Done when |
 |---|---|---|
 | A. Format | One complete brief written by hand for one plot, and the data format behind it | You read it and say it is what you want to hand over |
-| B. First rendering tests | The test scene in 12 media | You have seen the clips and picked favourites |
-| C. Small generator | About 15 media, 25 traditions and a few entries in each other bank, with a Film page | 1,000 seeds pass the checks, and a brief copies out in one click |
-| D. Trial film | One new film made only from a generated brief | You approve it, and we list what the brief failed to say |
-| E. Research | Cards for all traditions, and the pilot treatments | Every card has sources and the codebook is stable |
-| F. Full banks | Banks at target size, weights from the corpus, rare choices | Every entry is reachable and marked for how it was tested |
-| G. Reading round | 50 briefs read, and 3 more films | The films are clearly different from each other |
-
-The trial film comes before the big research because it shows which instructions matter. Researching 120 traditions first would risk recording the wrong things.
+| B. Small generator | About 15 media, 25 traditions and a few entries in each other bank, with a Film page | 1,000 seeds pass the checks, and a brief copies out in one click |
+| C. Research | Cards for all traditions, and the pilot treatments | Every card has sources and the codebook is stable |
+| D. Full banks | Banks at target size, weights from the corpus, rare choices | Every entry is reachable |
+| E. Reading round | 50 briefs read | The briefs are clearly different from each other |
 
 ### Risks
 
-- **Films that all look alike underneath.** Different surfaces over the same shots. Camera, editing and performance are therefore banks of equal standing, and phase G checks for it.
+- **Films that all look alike underneath.** Different surfaces over the same shots. Camera, editing and performance are therefore banks of equal standing, and phase E checks for it.
 - **A look that fights the story.** Allowed once per film, on purpose, and stated in the brief.
 - **Instructions too vague to follow.** Every entry carries values such as seconds, sizes and colours, as well as words.
 - **Copying living artists.** Banks describe techniques and traditions. They name no living director or studio as something to imitate.
 - **Characters that change between shots.** Every brief includes a fixed design sheet for each character.
 
-## 9. Working assumptions
+## 8. Working assumptions
 
 These hold until you change them.
 

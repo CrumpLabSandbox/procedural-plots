@@ -80,9 +80,3 @@ test('rerolling the last choice leaves the others alone', () => {
   for (const a of after) assert.deepEqual(a.slice(0, -1), before.slice(0, -1));
   assert.ok(after.some(a => a.at(-1) !== before.at(-1)));
 });
-
-test('every medium marked as tried has a recipe, a clip and a still', () => {
-  for (const { id } of cinema.medium.filter(e => e.tested)) {
-    for (const f of [`recipes/${id}.js`, `tests/${id}.mp4`, `tests/${id}.jpg`]) assert.ok(existsSync(new URL(`../cinema/${f}`, import.meta.url)), f);
-  }
-});
