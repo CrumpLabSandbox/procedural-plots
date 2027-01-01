@@ -2,6 +2,8 @@
 
 A second generator that decides how a plot is filmed. The plot generator says what happens. This one says how it looks, moves, sounds and is cut, and writes that up as instructions Claude can follow to make a film of about five minutes.
 
+**Changed since this plan was written:** the main generator is now the [film style randomizer](https://crumplabsandbox.github.io/procedural-plots/style.html), which ignores the plot and outputs only JSON (`js/engine/style.js`, `data/style/`). The renderer will be a separate project. The rest of this file describes the earlier version, which plans a particular plot.
+
 Status: the small generator is built (phase C), with 18 media, 30 traditions and a few entries in most other banks. It is on [the Film page](https://crumplabsandbox.github.io/procedural-plots/film.html). The test scene is rendered in all 18 media (phase B), and the clips are on that page to pick favourites from. The film corpus and the research cards haven't been started.
 
 ## 1. What comes out

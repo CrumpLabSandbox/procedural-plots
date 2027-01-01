@@ -15,7 +15,7 @@ const onScreen = () => headings().filter(s => s.getBoundingClientRect().top < in
 
 const { bar, form, toast } = menus({
   home: './', showing: () => ({ plot, scene: onScreen() }),
-  links: [view('Ink', './'), view('Film', 'film.html'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')],
+  links: [view('Ink', './'), el('a', { class: 'link', href: 'style.html' }, 'Film style'), el('a', { class: 'link', href: 'banks.html' }, 'Banks')],
 });
 document.body.append(bar, list, story, toast);
 

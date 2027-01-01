@@ -1,0 +1,51 @@
+{
+"medium": {
+"paper":{"family":"Made by hand"},
+"ink":{"family":"Drawn","limits":{"scheme":["grey","greyaccent","onehue"]}},
+"cartoon":{"family":"Drawn"},
+"silhouette":{"family":"Made by hand"},
+"woodcut":{"family":"Printed","limits":{"scheme":["grey","greyaccent","onehue","duo"]}},
+"charcoal":{"family":"Drawn","limits":{"scheme":["grey","greyaccent","onehue"]}},
+"watercolour":{"family":"Painted"},
+"collage":{"family":"Made by hand"},
+"pixel":{"family":"Digital"},
+"chalk":{"family":"Drawn","limits":{"ground":["darkground"]}},
+"embroidery":{"family":"Made by hand"},
+"blueprint":{"family":"Drawn","limits":{"scheme":["onehue"],"ground":["darkground"],"hue":[235,265]}},
+"engraving":{"family":"Printed","limits":{"scheme":["grey","greyaccent","onehue"]}},
+"glass":{"family":"Made by hand","limits":{"ground":["darkground"]}},
+"print":{"family":"Printed","limits":{"scheme":["duo"]}},
+"typewriter":{"family":"Printed","limits":{"scheme":["grey","greyaccent","onehue","duo"]}},
+"lowpoly":{"family":"Digital"},
+"clay":{"family":"Made by hand"}
+},
+"plan": {
+"accent":{"limits":{"scheme":["greyaccent","onehue","duo","analogous","complement","split","earth"]}},
+"opposed":{"limits":{"scheme":["complement","split","tetrad","warmcool","duo"]}},
+"draining":{"limits":{"scheme":{"not":["grey"]}}},
+"filling":{"limits":{"scheme":{"not":["grey"]}}},
+"people":{"limits":{"scheme":["analogous","triad","tetrad","rainbow","split"]}},
+"places":{"limits":{"scheme":["analogous","triad","tetrad","rainbow","split"]}},
+"twotime":{"limits":{"scheme":["complement","split","tetrad","warmcool"]}},
+"wrong":{"limits":{"scheme":["triad","tetrad","rainbow","complement","split"]}},
+"limited":{"limits":{"scheme":["duo","analogous","complement","split","triad","greyaccent"]}},
+"natural":{"limits":{"scheme":["analogous","complement","split","earth","warmcool","tetrad"]}}
+},
+"lens": {
+"wideclose":{"limits":{"mm":[14,24]}},
+"longflat":{"limits":{"mm":[100,300]}},
+"deep":{"limits":{"mm":[18,28]}},
+"thin":{"limits":{"mm":[50,135]}},
+"stage":{"limits":{"mm":[35,60]}},
+"above":{"limits":{"mm":[24,50]}},
+"small":{"limits":{"mm":[60,120]}}
+},
+"editing": {
+"long":{"limits":{"asl":[12,40]}},
+"quick":{"limits":{"asl":[1.5,4]}},
+"tableau":{"limits":{"asl":[10,30]}},
+"plain":{"limits":{"asl":[3,10]}},
+"collide":{"limits":{"asl":[1.5,5]}},
+"jump":{"limits":{"asl":[2,7]}}
+}
+}

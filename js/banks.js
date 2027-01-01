@@ -1,6 +1,7 @@
 // The bank browser: every list the generator samples from.
 import { BANK_FILES } from './engine/generate.js';
-import { CHOICES, FILM_FILES, prepareFilm } from './engine/film.js';
+import { FILM_FILES, prepareFilm } from './engine/film.js';
+import { DICE, STYLE_FILES, prepareStyle } from './engine/style.js';
 import { parse } from './engine/state.js';
 import { el, capital, loadBanks } from './dom.js';
 
@@ -44,9 +45,11 @@ function buildBanks(raw) {
   const names = kind => () => raw.names.flatMap(n => (kind === 'last' ? n.last : [...n.first.she, ...n.first.he, ...n.first.any]).map(text => ({ text, group: n.origin })));
 
   const film = prepareFilm(raw);
-  const cinema = [...CHOICES, ['device', 'Special devices']].map(([id, label]) => ({
-    id: `film-${id}`, label, items: () => film[id].map(e => ({
-      text: e.label, more: [e.say, e.how, e.why].filter(Boolean), tags: e.tags,
+  const lists = [...Object.entries(prepareStyle(raw).bank).filter(([id]) => id !== 'second').map(([id, entries]) => [id, DICE.find(d => d.id === id).label, entries]),
+    ['palette', 'Palettes', film.palette], ['device', 'Special devices', film.device]];
+  const cinema = lists.map(([id, label, entries]) => ({
+    id: `film-${id}`, label, by: id === 'medium' ? 'Family' : 'From', items: () => entries.map(e => ({
+      text: e.label, group: e.family ?? e.from, more: [e.say, e.how, e.why].filter(Boolean), tags: e.tags,
       rules: [...rule('By part:', e.arc, x => x.replace(/\.$/, '')), ...rule('Colours:', e.colours, x => x), ...rule('Avoid:', [e.avoid ?? e.cliche].filter(Boolean), x => x)],
     })),
   }));
@@ -138,7 +141,7 @@ form.addEventListener('input', e => {
 window.addEventListener('hashchange', () => { shown = PAGE; readHash(); render(); });
 
 try {
-  banks = buildBanks(await loadBanks([...BANK_FILES, ...FILM_FILES]));
+  banks = buildBanks(await loadBanks([...new Set([...BANK_FILES, ...FILM_FILES, ...STYLE_FILES])]));
   field('bank').replaceChildren(...banks.map(([label, group]) => el('optgroup', { label }, group.map(b => el('option', { value: b.id }, b.label)))));
   readHash();
   render();
