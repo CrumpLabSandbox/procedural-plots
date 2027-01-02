@@ -38,6 +38,16 @@ An array of worlds, one per line. A world is a time and kind of place that sever
 - `possessions` completes "always carries ___": "a dead radio".
 - `reputations` completes "is known for ___": "a wedding that ended in court".
 
+## `voices.json`
+
+How each character sounds. `speech` in `people.json` is what they tend to say, and this is the voice they say it in. Every line in a plot is spoken in English.
+
+- `accents`: for each origin in `names.json`, one or more accents, each completing "speaks English with ___": "a Glaswegian accent". Name a place or a language, never a quality such as "funny" or "thick". The generator adds "strong" or "slight".
+- `pitch`: completes "the voice is ___", with a weight for each pronoun and a `level`, low or high.
+- `texture`: completes "the voice is ___": "gravelly". `from` and `to` are ages, `for` is a pronoun, and `not` is a level of pitch it would contradict.
+- `pace` completes "speaks ___". `manner` completes "sounds ___". `rhythm` and `sound` complete "___", as habits do. `rhythm` goes into the description, and `sound` is for now and then.
+- `when`: for each feeling, completes "when angry, ___". It is about sound, not words or gestures, so that an actor or a speech model can follow it.
+
 ## `things.json`
 
 - `objects`: starts with "a" or "an" and reads well after "the" once that is removed: "a ledger with a missing page". Small enough to hand over, steal or hide. `moreObjects` is the same, added later and kept apart so that links made before version 9 still give the same plots. Run `node corpus/fit.js` after changing either list.

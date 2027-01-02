@@ -71,11 +71,11 @@ export function writeBrief(film, plot, address) {
     `- **Music: ${film.music.label}.** ${film.music.say} By part, ${arc(film.music.arc)}.`,
     `- **Sound: ${film.sound.label}.** ${film.sound.say}`,
     ...film.motifs.map(m => `- **A sound for "${m.label}":** ${m.sound}, in scenes ${m.scenes.map(n => n + 1).join(', ')}.`),
-    '- Voices: use a free local speech model, such as Kokoro. Give each speaker one voice and keep it.');
+    '- Voices: use a speech model that can make a voice from a description, and take each one from People below. Make one clip for each person, and keep that voice throughout.');
   if (film.devices.length) add('## Special devices', '', 'Once each, and nowhere else.', '', ...film.devices.map(d => `- **${d.label}**, in scene ${d.scene + 1}. ${d.say}`));
 
   add('## People', '', 'Draw each person from the same sheet in every shot. They should be recognisable from the outline alone.', '',
-    ...film.people.map(p => `- **${p.name}** (${p.role}), ${p.age}, ${p.job}. Outline: ${p.silhouette}. Colour: ${p.colour}. ${capital(p.look)}. Carries ${p.possession}. Habit: ${p.habit}. When lying: ${p.tell}.`));
+    ...film.people.map(p => `- **${p.name}** (${p.role}), ${p.age}, ${p.job}. Outline: ${p.silhouette}. Colour: ${p.colour}. ${capital(p.look)}. Carries ${p.possession}. Habit: ${p.habit}. When lying: ${p.tell}. Voice: ${p.voice.description}`));
 
   add('## Scenes', '', `Titles take ${film.seconds.titles} seconds at the start and credits ${film.seconds.credits} at the end.${film.seconds.transition ? ` Each change of scene takes ${film.seconds.transition} seconds.` : ''}`);
   let at = film.seconds.titles;

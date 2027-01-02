@@ -150,7 +150,7 @@ function sheets(bank, plot, film, kept, rng) {
   const shapes = rng.sample(bank.silhouette, bank.silhouette.length);
   return plot.cast.filter(c => seen.has(c.id)).map((c, i) => ({
     id: c.id, name: `${c.first} ${c.last}`, role: c.role, age: c.age, job: c.job, silhouette: shapes[i], colour: colours[i],
-    look: c.look, possession: c.possession, habit: c.habit, tell: c.tell, voice: c.speech,
+    look: c.look, possession: c.possession, habit: c.habit, tell: c.tell, speech: c.speech, voice: c.voice,
   }));
 }
 

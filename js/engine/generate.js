@@ -1,6 +1,7 @@
 // Builds a complete plot from the banks and a set of options.
 import { makeRng } from './rng.js';
 import { State, parse, ground, threadArgs } from './state.js';
+import { makeVoice } from './voice.js';
 import { fill, article, definite, bare } from './text.js';
 import { compileEvents, compileMoves, compileArcs, possible, bindings, allowed, candidates, candidateKey } from './grammar.js';
 
@@ -8,7 +9,7 @@ export const VERSION = 11;
 
 const EVENT_FILES = ['core', 'everyday', 'bonds', 'hidden', 'trouble', 'twists', 'endings', 'clues', 'heart', 'wonder', 'dark', 'past', 'future', 'work', 'life', 'odd-1', 'odd-2'].map(f => `events/${f}`);
 const WORLD_FILES = ['worlds/present', 'worlds/historical', 'worlds/invented'];
-export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', 'more/lists', 'more/events', 'more/conflicts', 'more/moves', 'more/structures', 'more/titles', ...WORLD_FILES];
+export const BANK_FILES = [...EVENT_FILES, 'arcs', 'moves', 'grammar', 'genres', 'worlds', 'characters', 'people', 'voices', 'things', 'eras', 'names', 'jobs', 'rarity', 'weights', 'themes', 'fit', 'origins', 'more/lists', 'more/events', 'more/conflicts', 'more/moves', 'more/structures', 'more/titles', ...WORLD_FILES];
 
 const SEA = /\b(sea|tide|pier|harbour|gulls)\b/i;
 const SHORE = /\b(sea|seaside|island|harbour|port|pier|quay|dock|docks|beach|coast|coastal|shore|ship|ferry|lighthouse|fishing|tide|tidal|jetty)\b/i;
@@ -57,7 +58,7 @@ function build(raw) {
   for (const [id, origins] of Object.entries(raw['origins'])) worlds[id].origins = origins;
   for (const [id, year] of Object.entries(raw.eras.worlds)) worlds[id].year = year;
   const events = EVENT_FILES.flatMap(f => raw[f]).map(e => ({ ...e, rarity: e.odd ? 1 : raw.rarity[e.code] }));
-  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, themes: raw.themes, fit: raw.fit, titles: raw['more/titles'], things: raw.things, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
+  return { ...raw.worlds, ...raw.genres, worlds, ...raw.grammar, moveStarts: raw.moves.starts, acts: raw.moves.acts, moves: compileMoves(raw.moves.moves), arcs: compileArcs(raw.arcs), from: raw.eras.from, weights: raw.weights, themes: raw.themes, fit: raw.fit, titles: raw['more/titles'], things: raw.things, voices: raw.voices, characters: { ...raw.characters, ...raw.people, names: raw.names, jobs: Object.values(raw.jobs) }, events: compileEvents(events) };
 }
 
 // What a conversation can mention about a person.
@@ -140,6 +141,12 @@ export function generate(bank, options = {}) {
   const castSize = options.castSize ?? length.cast;
   const people = Object.fromEntries(Object.entries(bank.characters).map(([k, v]) => [k, k in bank.from ? fitting(v, k).filter(x => uncanny || !odd.has(x)) : fitting(v, k)]));
   const cast = makeCast(people, world, conflict, castSize, stream);
+  // Voices have their own streams, so links made before there were any still give the same plots. A new character gets a new voice.
+  const heard = new Set();
+  const voice = (c, n) => makeVoice(bank.voices, c, part => makeRng(`${seed}:v${c.id.slice(1)}:${part}:${rerolls[c.id] ?? 0}:${n}`), heard);
+  for (const c of cast) c.voice = voice(c, 0);
+  // Rerolled voices come after everyone's first ones, so that they leave the others alone.
+  for (const c of cast) if (rerolls[`v${c.id.slice(1)}`]) c.voice = voice(c, rerolls[`v${c.id.slice(1)}`]);
   const [protagonist, antagonist] = [cast[0].id, cast[1].id];
   const third = conflict.needs.some(n => ['victim', 'beloved', 'missing', 'third'].includes(n)) ? cast[2].id : null;
 

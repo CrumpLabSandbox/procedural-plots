@@ -1,4 +1,5 @@
 // The bank browser: every list the generator samples from.
+import { FEELINGS } from './engine/voice.js';
 import { BANK_FILES, grow } from './engine/generate.js';
 import { FILM_FILES, prepareFilm } from './engine/film.js';
 import { DICE, STYLE_FILES, prepareStyle } from './engine/style.js';
@@ -34,6 +35,14 @@ function buildBanks(raw) {
   const things = Object.entries({
     objects: 'Objects', themes: 'Themes', tones: 'Tones', narrators: 'Narrators', weathers: 'Weather', sounds: 'Sounds', secrets: 'Secrets',
   }).map(([k, label]) => ({ id: k, label, items: () => list([...raw.things[k], ...(k === 'objects' ? raw.things.moreObjects : [])]) }));
+
+  const { accents, when, ...sounds } = raw.voices;
+  const PARTS = { pitch: 'Pitch', texture: 'Texture', pace: 'Pace', rhythm: 'Rhythm', manner: 'Manner', sound: 'Sounds they make' };
+  const voices = [
+    { id: 'accents', label: 'Accents', by: 'Country', items: () => Object.entries(accents).flatMap(([country, texts]) => list(texts, country)) },
+    { id: 'voices', label: 'Voices', by: 'Part', items: () => Object.entries(sounds).flatMap(([k, entries]) => list(entries.map(e => e.text ?? e), PARTS[k])) },
+    { id: 'feelings', label: 'Voices with feeling', by: 'Feeling', items: () => Object.entries(when).flatMap(([k, texts]) => list(texts, FEELINGS[k])) },
+  ];
 
   const genreName = Object.fromEntries(raw.genres.genres.map(g => [g.id, g.label]));
   const events = BANK_FILES.filter(f => f.startsWith('events/')).flatMap(f => raw[f]);
@@ -74,6 +83,7 @@ function buildBanks(raw) {
       { id: 'last', label: 'Last names', by: 'Country', items: names('last') },
       { id: 'jobs', label: 'Jobs', by: 'Field', items: () => Object.entries(raw.jobs).flatMap(([group, jobs]) => list(jobs, capital(group))) },
       ...people,
+      ...voices,
     ]],
     ['Film', [...cinema, { id: 'film-key', label: 'Key pictures', items: () => list(film.key.map(k => k.text.replace(/\{(\w+)\}/g, '$1'))) }]],
   ];
@@ -109,7 +119,7 @@ function render() {
     el('h2', {}, bank.label),
     el('p', { class: 'meta', role: 'status' }, found.length === items.length ? `${count} entries` : `${count} of ${items.length.toLocaleString('en-GB')} entries`),
     el('ul', { class: long ? 'entries long' : 'entries' }, found.slice(0, shown).map(entry)),
-    found.length > shown && el('button', { type: 'button', onclick: () => { shown += PAGE * 5; render(); } }, 'Show more'),
+    ...(found.length > shown ? [el('button', { type: 'button', onclick: () => { shown += PAGE * 5; render(); } }, 'Show more')] : []),
   );
   history.replaceState(null, '', `#${new URLSearchParams({ bank: bank.id, ...(group && { group }), ...(wanted && { search: field('search').value.trim() }) })}`);
 }

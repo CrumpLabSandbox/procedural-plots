@@ -9,6 +9,7 @@ const SCRIPT = [
   'In every scene somebody wants something and somebody resists, and something has changed by the end.',
   'People dodge, interrupt and answer a different question. They don\'t explain the plot or say exactly what they feel.',
   'Build each person\'s lines from their own way of speaking, habit, fear and old wound. The conversations in the plot are intentions to play, not lines to read out.',
+  'Give each person one voice, made from `voice.description` in the cast, and keep it for the whole film. For a strong line, direct that same voice with what `voice.when` says about the feeling. Use `voice.sound` now and then, not in every line.',
   'Bring small details back later, when they mean something else.',
   'Don\'t use a narrator by default. If the style asks for narration, for few or no spoken words, or for something in place of voices, ask the person which should win. If nobody can answer, use spoken dialogue and no narrator.',
   'Write the pauses in. Record a read-through first, and time the pictures to it.',

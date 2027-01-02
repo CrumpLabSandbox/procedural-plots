@@ -29,6 +29,7 @@ function pronounce(template, pronouns) {
   }).join(' ');
 }
 
+export const capital = text => text.replace(/^./u, x => x.toUpperCase());
 export const article = noun => (/^[aeiou]/i.test(noun) && !/^(uni|eu)/i.test(noun) ? 'an ' : 'a ') + noun;
 export const definite = object => object.replace(/^an? /, 'the ');
 export const bare = object => object.replace(/^an? /, '');

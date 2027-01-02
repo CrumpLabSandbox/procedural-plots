@@ -1,5 +1,6 @@
 // The pieces of a plot that every page shows: a character's sheet, what happens in a scene, and the ways to change it.
 import { article } from './engine/text.js';
+import { FEELINGS } from './engine/voice.js';
 import { el, capital } from './dom.js';
 import { reroll, pick } from './studio.js';
 
@@ -12,8 +13,12 @@ export function castCard(c) {
     el('dl', {}, row('Wants', c.want), row('Fears', c.fear), row('Looks', c.look), row('Carries', c.possession), row('Known for', c.reputation)),
     el('details', {},
       el('summary', {}, 'More'),
-      el('dl', {}, row('Years ago', c.wound), row('Believes', `that ${c.belief}`), row('Will never', c.line), row('Skill', c.skill), row('Habit', c.habit), row('Under stress', c.tell), row('Voice', c.speech))),
-    el('button', { type: 'button', class: 'small', 'aria-label': `Reroll ${c.first}`, onclick: () => reroll(c.id) }, 'Reroll character'));
+      el('dl', {}, row('Years ago', c.wound), row('Believes', `that ${c.belief}`), row('Will never', c.line), row('Skill', c.skill), row('Habit', c.habit), row('Under stress', c.tell), row('Way of speaking', c.speech))),
+    el('details', { class: 'voice' },
+      el('summary', {}, 'Voice'),
+      el('dl', {}, row('Voice', c.voice.description), row('Now and then', c.voice.sound), Object.entries(FEELINGS).flatMap(([k, label]) => row(label, c.voice.when[k])))),
+    el('button', { type: 'button', class: 'small', 'aria-label': `Reroll ${c.first}`, onclick: () => reroll(c.id) }, 'Reroll character'), ' ',
+    el('button', { type: 'button', class: 'small', 'aria-label': `Reroll ${c.first}'s voice`, onclick: () => reroll(`v${c.id.slice(1)}`) }, 'Reroll voice'));
 }
 
 const percent = share => (share < 0.01 ? 'under 1%' : `${Math.round(share * 100)}%`);
